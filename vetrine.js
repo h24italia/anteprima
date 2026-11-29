@@ -30296,7 +30296,7 @@ window.VETRINE = {
     "logo-V-14": "https://images.squarespace-cdn.com/content/v1/67cab5e8b8138e14a93fc10f/1741338114036-P3OP500H6ZUSGE5SS1GO/Kopie+van+full_trimmed_white_base.png",
     "prod-V-14-0": "img/v14-aurea.jpg",
     "prod-V-14-1": "img/v14-serenitas.jpg",
-    "prod-V-14-2": "img/v14-eredita.jpg",
+    "prod-V-14-2": "img/v14-eredita-2.jpg",
     "prod-V-14-3": "img/v14-colle-dell-assedio.jpg",
     "prod-V-14-4": "img/v14-concordia.jpg",
     "logo-V-15": "https://www.vozzivini.it/web/wp-content/uploads/2023/09/log-vozz.png",
