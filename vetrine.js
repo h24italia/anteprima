@@ -30045,6 +30045,455 @@ window.VETRINE = {
         "https://www.soloprodottiitaliani.it/pages/winearchy-il-regno-del-vino.html",
         "https://www.soloprodottiitaliani.it/catalogo.php?IdRegioni=69"
       ]
+    },
+    {
+      "id": "V-72",
+      "n": "Olio Tabarani · F.lli D'Angelo",
+      "cat": "olio",
+      "cat2": "misti",
+      "reg": "Sicilia",
+      "city": "Collesano (PA)",
+      "lat": 37.918,
+      "lng": 13.935,
+      "y": 1915,
+      "certs": [
+        "Bio"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Azienda agricola biologica di Collesano, sulle colline delle Madonie in provincia di Palermo, fondata nel 1915 da nonno Antonino D'Angelo. Oggi sono i due fratelli D'Angelo a portare avanti il suo lavoro, con lo stesso amore e la stessa tecnica: curano circa 3.000 ulivi, i più giovani di 18 anni e i più antichi di circa 300. Con il marchio Olio Tabarani producono quattro oli extravergini di oliva biologici monocultivar, uno per ciascuna delle grandi varietà siciliane: Cerasuola, Nocellara del Belice, Nocellara Etnea e Biancolilla. Le olive sono raccolte a mano e frante a freddo entro poche ore dalla raccolta, per conservare profumi e polifenoli; ogni olio è disponibile in bottiglia di vetro da 100 a 750 ml e in latta da mezzo litro fino a 25 litri. Accanto all'olio, l'azienda coltiva agrumi biologici (arance Tarocco, Sanguinello, Navel, Vaniglia e la varietà antica Partual piantata dai nonni sessant'anni fa, limoni e mandarini), mandorle, nespole, carciofi Thema e olive da tavola Giarraffa, che segue il ritmo delle stagioni.",
+        "en": "An organic farm in Collesano, in the Madonie hills of the province of Palermo, founded in 1915 by grandfather Antonino D'Angelo. Today the two D'Angelo brothers carry on his work with the same love and the same methods, tending around 3,000 olive trees, the youngest 18 years old and the oldest around 300. Under the Olio Tabarani brand they make four organic single-variety extra virgin olive oils, one from each of Sicily's great cultivars: Cerasuola, Nocellara del Belice, Nocellara Etnea and Biancolilla. The olives are hand picked and cold pressed within a few hours of harvest to keep their aromas and polyphenols; each oil comes in glass bottles from 100 to 750 ml and in tins from half a litre up to 25 litres. Alongside the oil, the farm grows organic citrus (Tarocco, Sanguinello, Navel and Vaniglia oranges, the old Partual variety planted by the grandparents sixty years ago, lemons and mandarins), almonds, loquats, Thema artichokes and Giarraffa table olives, following the rhythm of the seasons.",
+        "de": "Ein Bio-Landgut in Collesano, in den Hügeln der Madonie in der Provinz Palermo, 1915 von Großvater Antonino D'Angelo gegründet. Heute führen die beiden Brüder D'Angelo seine Arbeit mit derselben Liebe und denselben Methoden fort und pflegen rund 3.000 Olivenbäume, die jüngsten 18 Jahre alt, die ältesten rund 300. Unter der Marke Olio Tabarani erzeugen sie vier sortenreine Bio-Olivenöle extra vergine, je eines aus den großen sizilianischen Sorten: Cerasuola, Nocellara del Belice, Nocellara Etnea und Biancolilla. Die Oliven werden von Hand gelesen und wenige Stunden nach der Ernte kalt gepresst, damit Duft und Polyphenole erhalten bleiben; jedes Öl gibt es in Glasflaschen von 100 bis 750 ml und in Kanistern von einem halben Liter bis 25 Liter. Neben dem Öl baut der Betrieb Bio-Zitrusfrüchte an (Orangen Tarocco, Sanguinello, Navel und Vaniglia, die alte Sorte Partual, von den Großeltern vor sechzig Jahren gepflanzt, Zitronen und Mandarinen), außerdem Mandeln, Mispeln, Thema-Artischocken und Tafeloliven Giarraffa, ganz im Rhythmus der Jahreszeiten."
+      },
+      "sub": [
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine biologico monocultivar",
+            "en": "Organic single-variety extra virgin olive oil",
+            "de": "Sortenreines Bio-Olivenöl extra vergine"
+          }
+        },
+        {
+          "k": "agrumi",
+          "cat": "misti",
+          "n": {
+            "it": "Agrumi di Sicilia",
+            "en": "Sicilian citrus fruit",
+            "de": "Sizilianische Zitrusfrüchte"
+          }
+        },
+        {
+          "k": "frutta",
+          "cat": "misti",
+          "n": {
+            "it": "Mandorle e frutta",
+            "en": "Almonds and fruit",
+            "de": "Mandeln und Obst"
+          }
+        },
+        {
+          "k": "ortaggi",
+          "cat": "misti",
+          "n": {
+            "it": "Carciofi e olive da tavola",
+            "en": "Artichokes and table olives",
+            "de": "Artischocken und Tafeloliven"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Olio extravergine di oliva biologico, monocultivar Cerasuola",
+          "bottiglia da 100, 250, 500 e 750 ml · latta da 0,5, 1, 3, 5 e 25 litri",
+          "evo"
+        ],
+        [
+          "Olio extravergine di oliva biologico, monocultivar Nocellara del Belice",
+          "bottiglia da 100, 250, 500 e 750 ml · latta da 0,5, 1, 3, 5 e 25 litri",
+          "evo"
+        ],
+        [
+          "Olio extravergine di oliva biologico, monocultivar Nocellara Etnea",
+          "bottiglia da 100, 250, 500 e 750 ml · latta da 0,5, 1, 3, 5 e 25 litri",
+          "evo"
+        ],
+        [
+          "Olio extravergine di oliva biologico, monocultivar Biancolilla",
+          "bottiglia da 100, 250, 500 e 750 ml · latta da 0,5, 1, 3, 5 e 25 litri",
+          "evo"
+        ],
+        [
+          "Arance Tarocco",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Arance Sanguinello",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Arance Navel",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Arance Partual",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Arance Vaniglia",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Limoni biologici",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Mandarini biologici",
+          "cassetta da 10 kg",
+          "agrumi"
+        ],
+        [
+          "Mandorle sgusciate",
+          "confezione da 1 kg",
+          "frutta"
+        ],
+        [
+          "Nespole siciliane",
+          "cassetta da 5 kg",
+          "frutta"
+        ],
+        [
+          "Carciofi Thema (Violetto di Sicilia)",
+          "confezioni da 5 a 100 carciofi",
+          "ortaggi"
+        ],
+        [
+          "Olive nere da tavola Giarraffa",
+          "olive da tavola",
+          "ortaggi"
+        ]
+      ],
+      "pd": {
+        "V-72-0": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "Bottiglia 100 ml 4,06 € · 250 ml 6,45 € · 500 ml 10,40 € · 750 ml 14,25 € · Latta 0,5 L 9,98 € · 1 L 17,89 € · 3 L 46,38 € · 5 L 73,74 € · 25 L 351,94 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La Cerasuola è una delle varietà più antiche della Sicilia e dà un olio dal carattere deciso. Colore verde oro, fruttato medio intenso con sentori di erba appena tagliata, carciofo e pomodoro; amaro e piccante armonici, più accentuati quando la raccolta è precoce, e un finale persistente e pulito. Olive da agricoltura biologica, estratte a freddo entro poche ore dalla raccolta: un olio ricchissimo di polifenoli e di acido oleico.",
+            "en": "Cerasuola is one of Sicily's oldest olive varieties and gives an oil with a bold character. Green gold in colour, medium to intense fruitiness with notes of freshly cut grass, artichoke and tomato; bitterness and pungency are well balanced, stronger with an early harvest, with a long, clean finish. Organically grown olives, cold extracted within a few hours of harvest: an oil very rich in polyphenols and oleic acid.",
+            "de": "Die Cerasuola ist eine der ältesten Olivensorten Siziliens und ergibt ein Öl mit ausgeprägtem Charakter. Grüngolden, mittel bis intensiv fruchtig mit Noten von frisch gemähtem Gras, Artischocke und Tomate; Bitterkeit und Schärfe harmonisch, bei früher Ernte kräftiger, mit langem, sauberem Abgang. Oliven aus biologischem Anbau, wenige Stunden nach der Ernte kalt extrahiert: ein Öl sehr reich an Polyphenolen und Ölsäure."
+          },
+          "a": {
+            "it": "Ideale per piatti strutturati: zuppe di legumi e minestroni, carni rosse alla brace e arrosti, bruschette e pane casereccio, caponata e pasta con le sarde. Conservare al fresco e al riparo dalla luce.",
+            "en": "Made for hearty dishes: bean soups and minestrone, grilled red meat and roasts, bruschetta and rustic bread, caponata and pasta con le sarde. Store in a cool place away from light.",
+            "de": "Ideal zu kräftigen Gerichten: Hülsenfruchtsuppen und Minestrone, gegrilltes rotes Fleisch und Braten, Bruschetta und Landbrot, Caponata und Pasta con le sarde. Kühl und lichtgeschützt lagern."
+          }
+        },
+        "V-72-1": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "Bottiglia 100 ml 4,06 € · 250 ml 6,45 € · 500 ml 10,40 € · 750 ml 14,25 € · Latta 0,5 L 9,98 € · 1 L 17,89 € · 3 L 46,38 € · 5 L 73,74 € · 25 L 351,94 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La Nocellara del Belice è la varietà più celebre della Sicilia occidentale. Colore dal verde intenso al giallo con riflessi dorati, fruttato medio intenso con sentori di erba appena tagliata, carciofo, pomodoro verde, mela e mandorla. Amaro e piccante appena accentuati e molto piacevoli, segno di un buon contenuto di polifenoli. Olive biologiche raccolte a mano ed estratte a freddo entro 6-12 ore dalla raccolta.",
+            "en": "Nocellara del Belice is western Sicily's best known olive variety. Colour from deep green to yellow with golden glints, medium to intense fruitiness with notes of freshly cut grass, artichoke, green tomato, apple and almond. Gentle, very pleasant bitterness and pungency, a sign of good polyphenol content. Organic olives, hand picked and cold extracted within 6 to 12 hours of harvest.",
+            "de": "Die Nocellara del Belice ist die bekannteste Olivensorte Westsiziliens. Farbe von tiefgrün bis gelb mit goldenen Reflexen, mittel bis intensiv fruchtig mit Noten von frisch gemähtem Gras, Artischocke, grüner Tomate, Apfel und Mandel. Dezente, sehr angenehme Bitterkeit und Schärfe, Zeichen eines guten Polyphenolgehalts. Bio-Oliven, von Hand gelesen und 6 bis 12 Stunden nach der Ernte kalt extrahiert."
+          },
+          "a": {
+            "it": "Dà il meglio a crudo: bruschette, insalate di arance, zuppe di legumi, carni grigliate e pesce arrosto, e tutti i piatti della cucina siciliana.",
+            "en": "Best used raw: on bruschetta, orange salads, bean soups, grilled meat and roast fish, and across Sicilian cooking.",
+            "de": "Am besten roh: auf Bruschetta, Orangensalat, Hülsenfruchtsuppen, gegrilltem Fleisch und gebratenem Fisch und in der ganzen sizilianischen Küche."
+          }
+        },
+        "V-72-2": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "Bottiglia 100 ml 4,06 € · 250 ml 6,45 € · 500 ml 10,40 € · 750 ml 14,25 € · Latta 0,5 L 9,98 € · 1 L 17,89 € · 3 L 46,38 € · 5 L 73,74 € · 25 L 351,94 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La Nocellara Etnea, varietà tipica delle pendici dell'Etna, qui coltivata negli uliveti collinari della provincia di Palermo, dove acquista freschezza e sapidità. Al naso erba appena tagliata, foglia di pomodoro, cardo, carciofo e mandorla bianca; al palato è fluido e avvolgente, con amaro e piccante delicati e ben equilibrati e un finale pulito e aromatico. Biologico, estratto a freddo poche ore dopo la raccolta.",
+            "en": "Nocellara Etnea, the classic variety of the slopes of Mount Etna, here grown in hillside groves in the province of Palermo, where it gains freshness and savouriness. On the nose freshly cut grass, tomato leaf, cardoon, artichoke and white almond; on the palate it is smooth and rounded, with delicate, well balanced bitterness and pungency and a clean, aromatic finish. Organic, cold extracted a few hours after harvest.",
+            "de": "Die Nocellara Etnea, typische Sorte der Ätna-Hänge, hier in Hügellagen der Provinz Palermo angebaut, wo sie Frische und Würze gewinnt. In der Nase frisch gemähtes Gras, Tomatenblatt, Kardone, Artischocke und weiße Mandel; am Gaumen fließend und rund, mit zarter, ausgewogener Bitterkeit und Schärfe und einem sauberen, aromatischen Abgang. Bio, wenige Stunden nach der Ernte kalt extrahiert."
+          },
+          "a": {
+            "it": "Versatile: pesce e tartare, insalate di stagione e verdure grigliate, formaggi freschi e carni bianche, vellutate e zuppe delicate.",
+            "en": "Versatile: fish and tartare, seasonal salads and grilled vegetables, fresh cheese and white meat, delicate soups and veloutés.",
+            "de": "Vielseitig: Fisch und Tatar, Salate der Saison und gegrilltes Gemüse, Frischkäse und helles Fleisch, feine Cremesuppen."
+          }
+        },
+        "V-72-3": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "Bottiglia 100 ml 4,06 € · 250 ml 6,45 € · 500 ml 10,40 € · 750 ml 14,25 € · Latta 0,5 L 9,98 € · 1 L 17,89 € · 3 L 46,38 € · 5 L 73,74 € · 25 L 351,94 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La Biancolilla è l'olio più delicato della famiglia: giallo paglierino con riflessi dorati, molto fluido e setoso, profuma di erba fresca e chiude con un persistente ricordo di carciofo e mandorla verde. Da sole olive Biancolilla coltivate in biologico, lavorate meccanicamente a freddo per preservare polifenoli e antiossidanti. Accompagna i piatti senza mai coprirli.",
+            "en": "Biancolilla is the gentlest oil of the range: straw yellow with golden glints, very fluid and silky, with a scent of fresh grass and a lingering finish of artichoke and green almond. Made only from organically grown Biancolilla olives, mechanically cold processed to preserve polyphenols and antioxidants. It accompanies food without ever overpowering it.",
+            "de": "Die Biancolilla ist das feinste Öl der Reihe: strohgelb mit goldenen Reflexen, sehr fließend und seidig, mit Duft von frischem Gras und einem anhaltenden Nachklang von Artischocke und grüner Mandel. Nur aus biologisch angebauten Biancolilla-Oliven, mechanisch kalt verarbeitet, damit Polyphenole und Antioxidantien erhalten bleiben. Begleitet die Speisen, ohne sie zu überdecken."
+          },
+          "a": {
+            "it": "Pesce crudo e crostacei, spigola al vapore, insalate e pinzimoni; ottimo in pasticceria al posto del burro per torte soffici.",
+            "en": "Raw fish and shellfish, steamed sea bass, salads and crudités; excellent in baking in place of butter for soft cakes.",
+            "de": "Roher Fisch und Krustentiere, gedämpfter Wolfsbarsch, Salate und Rohkost; hervorragend beim Backen anstelle von Butter für lockere Kuchen."
+          }
+        },
+        "V-72-4": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "25,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "L'arancia pigmentata più famosa della Sicilia: buccia arancio sfumata di rosso granato e polpa rosso intenso, che si colora sempre di più con l'avanzare della stagione. Dolce, profumata e succosa. Raccolta in pieno inverno e spedita in cassetta da 10 kg.",
+            "en": "Sicily's most famous blood orange: orange peel flushed with garnet red and deep red flesh that colours more as the season advances. Sweet, fragrant and juicy. Picked in midwinter and shipped in 10 kg crates.",
+            "de": "Die berühmteste Blutorange Siziliens: orangefarbene Schale mit granatroten Flecken und tiefrotes Fruchtfleisch, das sich im Lauf der Saison immer stärker färbt. Süß, duftend und saftig. Im Hochwinter geerntet und in 10-kg-Kisten versandt."
+          },
+          "a": {
+            "it": "Da tavola e da spremuta; perfetta nell'insalata di arance siciliana con finocchi, olive e un filo di olio extravergine.",
+            "en": "For eating and juicing; perfect in a Sicilian orange salad with fennel, olives and a drizzle of extra virgin olive oil.",
+            "de": "Zum Essen und Pressen; perfekt im sizilianischen Orangensalat mit Fenchel, Oliven und etwas Olivenöl extra vergine."
+          }
+        },
+        "V-72-5": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "16,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arancia siciliana con buccia arancione e zone dalle sfumature rosso vinose. Tra le arance di Sicilia si distingue per il colore vivace della polpa e per un gusto più intenso, dolce con una piacevole nota acidula. Cassetta da 10 kg.",
+            "en": "A Sicilian orange with orange peel and patches of wine red. Among Sicily's oranges it stands out for its vivid flesh and a more intense flavour, sweet with a pleasant tang. 10 kg crate.",
+            "de": "Sizilianische Orange mit orangefarbener Schale und weinroten Partien. Unter den Orangen Siziliens fällt sie durch ihr lebhaft gefärbtes Fruchtfleisch und einen intensiveren Geschmack auf, süß mit angenehmer Säure. 10-kg-Kiste."
+          },
+          "a": {
+            "it": "Ottima da spremuta, per sorbetti e granite e in cucina con pesce e insalate.",
+            "en": "Excellent for juice, sorbets and granita, and in cooking with fish and salads.",
+            "de": "Hervorragend für Saft, Sorbets und Granita sowie in der Küche zu Fisch und Salaten."
+          }
+        },
+        "V-72-6": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "20,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arancia bionda senza semi, dal gusto dolce e poco acido. La buccia è sottile e presenta il caratteristico \"ombelico\" (navel in inglese), da cui il nome di arancia ombelicata. Si sbuccia facilmente. Cassetta da 10 kg.",
+            "en": "A seedless blond orange with a sweet, low-acid flavour. The peel is thin and has the characteristic \"navel\" that gives it its name. Easy to peel. 10 kg crate.",
+            "de": "Kernlose blonde Orange mit süßem, säurearmem Geschmack. Die Schale ist dünn und trägt den typischen \"Nabel\" (navel), der ihr den Namen gibt. Leicht zu schälen. 10-kg-Kiste."
+          },
+          "a": {
+            "it": "Perfetta da tavola e per macedonie e dolci.",
+            "en": "Perfect for eating fresh, in fruit salads and desserts.",
+            "de": "Ideal zum Frischverzehr, für Obstsalate und Desserts."
+          }
+        },
+        "V-72-7": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "18,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Varietà antica di arancia, in versione bionda e rossa, coltivata dagli alberi che i nonni D'Angelo piantarono circa sessant'anni fa. Un agrume ormai raro, testimone della storia agricola dell'azienda. Cassetta da 10 kg.",
+            "en": "An old orange variety, in both blond and red forms, picked from trees the D'Angelo grandparents planted some sixty years ago. A now rare citrus and a living piece of the farm's history. 10 kg crate.",
+            "de": "Eine alte Orangensorte, in blonder und roter Form, von Bäumen, die die Großeltern D'Angelo vor rund sechzig Jahren gepflanzt haben. Eine heute seltene Zitrusfrucht und ein Stück Geschichte des Hofs. 10-kg-Kiste."
+          },
+          "a": {
+            "it": "Da tavola e da spremuta.",
+            "en": "For eating and juicing.",
+            "de": "Zum Essen und Pressen."
+          }
+        },
+        "V-72-8": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "16,64 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "L'arancia Vaniglia di Sicilia, apirena, nata a Ribera: polpa dolcissima e gusto delicato, con acidità molto bassa. Si riconosce facilmente perché non ha l'ombelico tipico delle Navel. Cassetta da 10 kg.",
+            "en": "The seedless Sicilian Vaniglia orange, first grown in Ribera: very sweet flesh and a delicate flavour with very low acidity. Easy to recognise because it lacks the navel of Navel oranges. 10 kg crate.",
+            "de": "Die kernlose sizilianische Vaniglia-Orange aus Ribera: sehr süßes Fruchtfleisch und zarter Geschmack mit sehr wenig Säure. Leicht zu erkennen, da ihr der Nabel der Navel-Orangen fehlt. 10-kg-Kiste."
+          },
+          "a": {
+            "it": "Ideale per chi ama le arance dolci e per i bambini; ottima da tavola.",
+            "en": "Ideal for those who love sweet oranges, and for children; best eaten fresh.",
+            "de": "Ideal für alle, die süße Orangen lieben, und für Kinder; am besten frisch."
+          }
+        },
+        "V-72-9": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "12,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Limoni biologici dal profumo intenso e dalla resa in succo altissima. Frutti di media pezzatura, colore brillante e buccia a grana fine; non essendo trattati con sostanze chimiche, la scorza si può usare in cucina senza pensieri. Cassetta da 10 kg.",
+            "en": "Organic lemons with an intense scent and a very high juice yield. Medium-sized fruit, bright in colour with fine-grained peel; as no chemicals are used, the zest can be used freely in cooking. 10 kg crate.",
+            "de": "Bio-Zitronen mit intensivem Duft und sehr hoher Saftausbeute. Mittelgroße Früchte, leuchtende Farbe und feinporige Schale; da keine Chemie eingesetzt wird, kann die Schale bedenkenlos in der Küche verwendet werden. 10-kg-Kiste."
+          },
+          "a": {
+            "it": "Succo e scorza per pesce, dolci, granite e liquori fatti in casa.",
+            "en": "Juice and zest for fish, desserts, granita and homemade liqueurs.",
+            "de": "Saft und Schale für Fisch, Desserts, Granita und hausgemachte Liköre."
+          }
+        },
+        "V-72-10": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "12,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Mandarino biologico siciliano, molto dolce, con spicchi piccoli e succosi e polpa arancio chiaro intensamente profumata. Cassetta da 10 kg.",
+            "en": "Organic Sicilian mandarin, very sweet, with small juicy segments and pale orange, highly fragrant flesh. 10 kg crate.",
+            "de": "Sizilianische Bio-Mandarine, sehr süß, mit kleinen saftigen Spalten und hellorangem, stark duftendem Fruchtfleisch. 10-kg-Kiste."
+          },
+          "a": {
+            "it": "Da tavola e in pasticceria: creme, granite, sorbetti, salse, torte, crostate e pasticcini.",
+            "en": "For eating fresh and in pastry: creams, granita, sorbets, sauces, cakes, tarts and petits fours.",
+            "de": "Zum Frischverzehr und in der Patisserie: Cremes, Granita, Sorbets, Saucen, Kuchen, Tartes und Gebäck."
+          }
+        },
+        "V-72-11": {
+          "c": [],
+          "pr": "16,64 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Mandorle siciliane coltivate in azienda e già sgusciate. Il mandorlo, arrivato nel Mediterraneo dall'Asia in tempi antichissimi, fiorisce in Sicilia tra dicembre e marzo e trova sulle colline dell'isola uno dei suoi territori d'elezione. Confezione da 1 kg.",
+            "en": "Sicilian almonds grown on the farm, sold shelled. The almond tree reached the Mediterranean from Asia in ancient times, blossoms in Sicily between December and March and thrives on the island's hills. 1 kg pack.",
+            "de": "Sizilianische Mandeln aus eigenem Anbau, bereits geschält. Der Mandelbaum kam in uralter Zeit aus Asien in den Mittelmeerraum, blüht auf Sizilien zwischen Dezember und März und gedeiht prächtig auf den Hügeln der Insel. 1-kg-Packung."
+          },
+          "a": {
+            "it": "Al naturale o tostate, per pasta di mandorle, biscotti, latte di mandorla, granite e pesto alla trapanese.",
+            "en": "Plain or toasted, for almond paste, biscuits, almond milk, granita and pesto alla trapanese.",
+            "de": "Natur oder geröstet, für Marzipan, Gebäck, Mandelmilch, Granita und Pesto alla trapanese."
+          }
+        },
+        "V-72-12": {
+          "c": [],
+          "pr": "5,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Nespole siciliane naturali, frutto tipico della primavera sull'isola. Buccia gialla a volte puntinata di scuro, polpa dolce con una piacevole punta acidula, ricca di vitamina A, vitamine del gruppo B e vitamina C. Disponibili in stagione, in cassetta da 5 kg.",
+            "en": "Natural Sicilian loquats, a classic spring fruit on the island. Yellow skin sometimes dotted with dark spots, sweet flesh with a pleasant tang, rich in vitamin A, B vitamins and vitamin C. Available in season, in 5 kg crates.",
+            "de": "Naturbelassene sizilianische Mispeln, eine typische Frühlingsfrucht der Insel. Gelbe, manchmal dunkel gesprenkelte Schale, süßes Fruchtfleisch mit angenehmer Säure, reich an Vitamin A, B-Vitaminen und Vitamin C. In der Saison erhältlich, in 5-kg-Kisten."
+          },
+          "a": {
+            "it": "Da gustare fresche, in macedonia o in confettura.",
+            "en": "Enjoy fresh, in fruit salad or as jam.",
+            "de": "Frisch, im Obstsalat oder als Konfitüre."
+          }
+        },
+        "V-72-13": {
+          "c": [],
+          "pr": "5 carciofi 2,50 € · 10 carciofi 5,00 € · 50 carciofi 25,00 € · 100 carciofi 50,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il carciofo Thema, detto anche Violetto di Sicilia: forma allungata e conica, colore viola intenso con sfumature verdi e gialle, brattee carnose e tenere. Sapore delicato e poco amaro. Prodotto invernale, disponibile da ottobre ad aprile, in confezioni da 5 a 100 carciofi.",
+            "en": "The Thema artichoke, also called Violetto di Sicilia: long conical shape, deep purple with green and yellow tinges, fleshy, tender bracts. Delicate, only slightly bitter flavour. A winter crop, available from October to April, in packs of 5 to 100 artichokes.",
+            "de": "Die Thema-Artischocke, auch Violetto di Sicilia genannt: länglich-konische Form, tiefviolett mit grünen und gelben Nuancen, fleischige, zarte Hüllblätter. Feiner, kaum bitterer Geschmack. Ein Wintergemüse, von Oktober bis April erhältlich, in Packungen von 5 bis 100 Artischocken."
+          },
+          "a": {
+            "it": "Al forno, alla brace, in umido o ripieni; ottimi anche crudi a fettine sottili con olio e limone.",
+            "en": "Baked, grilled, braised or stuffed; also excellent raw in thin slices with oil and lemon.",
+            "de": "Aus dem Ofen, gegrillt, geschmort oder gefüllt; auch roh in dünnen Scheiben mit Öl und Zitrone hervorragend."
+          }
+        },
+        "V-72-14": {
+          "c": [],
+          "d": {
+            "it": "La Giarraffa è una varietà siciliana dal frutto grande e ovoidale, che maturando passa dal violaceo al nero. Olive da tavola dalla polpa carnosa e dal sapore pieno e deciso, raccolte a maturazione nera.",
+            "en": "Giarraffa is a Sicilian variety with large, oval fruit that turn from purple to black as they ripen. Table olives with fleshy pulp and a full, bold flavour, picked fully black.",
+            "de": "Die Giarraffa ist eine sizilianische Sorte mit großen, ovalen Früchten, die beim Reifen von violett zu schwarz werden. Tafeloliven mit fleischigem Fruchtfleisch und vollem, kräftigem Geschmack, schwarz geerntet."
+          },
+          "a": {
+            "it": "Da preparare in salamoia o al forno; ottime nell'antipasto e nella cucina mediterranea.",
+            "en": "For brining or oven curing; excellent as an antipasto and in Mediterranean cooking.",
+            "de": "Zum Einlegen in Salzlake oder zum Backen; ideal als Antipasto und in der Mittelmeerküche."
+          }
+        }
+      },
+      "fonti": [
+        "https://oliotabarani.com/shop/list",
+        "https://oliotabarani.com/home",
+        "https://oliotabarani.com/shop/products/olio-extravergine-di-oliva-biologico-cerasuola-monocultivar",
+        "https://oliotabarani.com/shop/products/olio-evo-bio-monocultivar-di-cerasuola-100-italiano"
+      ]
     }
   ],
   "IMG": {
@@ -31407,6 +31856,22 @@ window.VETRINE = {
     "prod-V-71-24": "https://www.soloprodottiitaliani.it/upload_pc/prodotti/61918_immagine_0.png",
     "prod-V-71-25": "https://www.soloprodottiitaliani.it/upload_pc/prodotti/2661_immagine_0.jpg",
     "prod-V-71-26": "https://www.soloprodottiitaliani.it/upload_pc/prodotti/61922_immagine_0.png",
-    "prod-V-71-27": "https://www.soloprodottiitaliani.it/upload_pc/prodotti/61924_immagine_0.jpg"
+    "prod-V-71-27": "https://www.soloprodottiitaliani.it/upload_pc/prodotti/61924_immagine_0.jpg",
+    "logo-V-72": "https://files.supersite.aruba.it/media/38166_b892b0ebbade3c110858746e7f6856ed68761fa2.jpeg/v1/w_600,h_0/a654da21-41fc-48ac-9185-41d8ef29a653.jpg",
+    "prod-V-72-0": "https://files.supersite.aruba.it/media/38166_9ac40fb1db9b22bd90911ef0a1b2841791070dd2.jpeg/v1/w_800,h_0/tc-5629-benedetto-tarantino.jpeg",
+    "prod-V-72-1": "https://files.supersite.aruba.it/media/38166_bfdaba221a2e46c0224cedf2f720a91df02ba1b2.jpeg/v1/w_800,h_0/btfj5579-benedetto-tarantino.jpeg",
+    "prod-V-72-2": "https://files.supersite.aruba.it/media/38166_38ebe37cb790fd0e3164b592a9fbb4bebb9e7a64.jpeg/v1/w_800,h_0/btfj5628-benedetto-tarantino.jpeg",
+    "prod-V-72-3": "https://files.supersite.aruba.it/media/38166_ab3641228d2e85e8f5bf61759edb70c1615ab970.jpeg/v1/w_800,h_0/tc-5590-benedetto-tarantino.jpeg",
+    "prod-V-72-4": "https://files.supersite.aruba.it/media/38166_ff3b5a129bcf49d4da7dc9660bad0c2298e9d1bd.jpeg/v1/w_800,h_0/bd6590e5-08cb-4e99-b9d7-95625d33a3de.jpg",
+    "prod-V-72-5": "https://files.supersite.aruba.it/media/38166_de85e8032eb3fc0a57eaa223a3de3b990832d2f7.jpeg/v1/w_800,h_0/bafd05e1-ec85-4cef-afb1-609f1396e193.jpeg",
+    "prod-V-72-6": "https://files.supersite.aruba.it/media/38166_4b72e391272cba0576ab3fecfccc79f112078847.jpeg/v1/w_800,h_0/e409a7dc-8424-4816-b674-ca07508fe7bc.jpeg",
+    "prod-V-72-7": "https://files.supersite.aruba.it/media/38166_4b72e391272cba0576ab3fecfccc79f112078847.jpeg/v1/w_800,h_0/e409a7dc-8424-4816-b674-ca07508fe7bc.jpeg",
+    "prod-V-72-8": "https://files.supersite.aruba.it/media/38166_4b72e391272cba0576ab3fecfccc79f112078847.jpeg/v1/w_800,h_0/e409a7dc-8424-4816-b674-ca07508fe7bc.jpeg",
+    "prod-V-72-9": "https://files.supersite.aruba.it/media/38166_d976c156901d84a4f75bf04b5611d15943525daa.jpeg/v1/w_800,h_0/7905cd32-f87b-412c-b824-ed30b603d18a.jpeg",
+    "prod-V-72-10": "https://files.supersite.aruba.it/media/38166_58480cfe38a180ed35fd33f4305c010f340c2bc8.jpeg/v1/w_800,h_0/34099090-13f4-49d9-89d8-6ee300a45a50.jpeg",
+    "prod-V-72-11": "https://files.supersite.aruba.it/media/38166_889bd5b00859eb8c0175b2cb7852371ae7cb7723.jpeg/v1/w_800,h_0/8822b5db-825d-4c00-8cc8-d70f791033b2.jpeg",
+    "prod-V-72-12": "https://files.supersite.aruba.it/media/38166_50d7e3757310f32e09b021d4de9225b5782b33cc.jpeg/v1/w_800,h_0/b733684f-3772-42a1-95e0-bb813d40aa41.jpg",
+    "prod-V-72-13": "https://files.supersite.aruba.it/media/38166_fbf4656fe9b5fa4ec0083e70cb79f9728f3186a2.jpeg/v1/w_800,h_0/b7d28ab7-2203-4182-a781-af0f4369e19a.jpeg",
+    "prod-V-72-14": "https://files.supersite.aruba.it/media/38166_c07f45c9306a44cc72ea4a48f33056c7f3003dcc.jpeg/v1/w_800,h_0/8c168c25-6071-4f7d-800b-fc6ccc2d910d.jpg"
   }
 };
