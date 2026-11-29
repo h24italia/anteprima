@@ -30494,6 +30494,69 @@ window.VETRINE = {
         "https://oliotabarani.com/shop/products/olio-extravergine-di-oliva-biologico-cerasuola-monocultivar",
         "https://oliotabarani.com/shop/products/olio-evo-bio-monocultivar-di-cerasuola-100-italiano"
       ]
+    },
+    {
+      "id": "V-73",
+      "n": "Irpinia Colline dell'Ufita DOP",
+      "cat": "olio",
+      "reg": "Campania",
+      "city": "Colline dell'Ufita (AV)",
+      "lat": 41.07,
+      "lng": 15.06,
+      "y": null,
+      "certs": [
+        "DOP"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#1F4D2B",
+      "d": {
+        "it": "Olio extravergine di oliva Irpinia Colline dell'Ufita DOP, prodotto sulle colline della valle dell'Ufita, nell'entroterra della provincia di Avellino, al confine tra Campania e Puglia. La denominazione, riconosciuta in Italia nel 2005 e dall'Unione Europea nel 2010, comprende 38 comuni, da Ariano Irpino a Grottaminarda, Flumeri, Frigento e Taurasi. Il cuore dell'olio è la Ravece, cultivar autoctona coltivata quasi soltanto in questo territorio almeno dal Cinquecento, che per disciplinare deve rappresentare almeno il 60% delle olive, insieme ad altre varietà locali come Ogliarola, Marinese e Olivella. L'olivo è presente in Irpinia dall'epoca romana: alla fine del Settecento Ariano contava già dodici frantoi. Le olive sono raccolte entro il 31 dicembre e molite entro due giorni; l'olio deve avere acidità non superiore allo 0,5% e superare il panel test con un punteggio di almeno 7.",
+        "en": "Irpinia Colline dell'Ufita PDO extra virgin olive oil, produced in the hills of the Ufita valley, inland in the province of Avellino on the border between Campania and Apulia. The designation, recognised in Italy in 2005 and by the European Union in 2010, covers 38 municipalities, from Ariano Irpino to Grottaminarda, Flumeri, Frigento and Taurasi. At the heart of the oil is Ravece, a native cultivar grown almost only in this area since at least the 16th century, which by regulation must make up at least 60% of the olives, together with other local varieties such as Ogliarola, Marinese and Olivella. Olive trees have grown in Irpinia since Roman times: by the late 18th century Ariano already had twelve olive mills. The olives are harvested by 31 December and milled within two days; the oil must have acidity no higher than 0.5% and pass the panel test with a score of at least 7.",
+        "de": "Natives Olivenöl extra Irpinia Colline dell'Ufita g.U., erzeugt in den Hügeln des Ufita-Tals im Hinterland der Provinz Avellino, an der Grenze zwischen Kampanien und Apulien. Die Herkunftsbezeichnung, 2005 in Italien und 2010 von der Europäischen Union anerkannt, umfasst 38 Gemeinden, von Ariano Irpino über Grottaminarda, Flumeri und Frigento bis Taurasi. Herzstück des Öls ist die Ravece, eine autochthone Sorte, die seit mindestens dem 16. Jahrhundert fast nur in diesem Gebiet angebaut wird und laut Produktionsvorschrift mindestens 60% der Oliven ausmachen muss, ergänzt durch lokale Sorten wie Ogliarola, Marinese und Olivella. Olivenbäume wachsen in Irpinien seit der Römerzeit: Ende des 18. Jahrhunderts zählte Ariano bereits zwölf Ölmühlen. Die Oliven werden bis zum 31. Dezember geerntet und innerhalb von zwei Tagen gemahlen; das Öl darf höchstens 0,5% Säure aufweisen und muss im Panel-Test mindestens 7 Punkte erreichen."
+      },
+      "sub": [
+        {
+          "k": "dop",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine DOP",
+            "en": "PDO extra virgin olive oil",
+            "de": "Olivenöl extra vergine g.U."
+          }
+        }
+      ],
+      "p": [
+        [
+          "Olio extravergine di oliva Irpinia Colline dell'Ufita DOP",
+          "latta da 5 litri",
+          "dop"
+        ]
+      ],
+      "pd": {
+        "V-73-0": {
+          "c": [
+            "DOP"
+          ],
+          "pr": "13,00 € al litro · latta da 5 litri 65,00 €",
+          "d": {
+            "it": "Olio extravergine di oliva a Denominazione di Origine Protetta, ottenuto in prevalenza da olive Ravece insieme alle varietà tradizionali delle colline dell'Ufita. Colore dal verde, quando è giovane, al giallo paglierino; profumo fruttato con note erbacee e un caratteristico sentore di pomodoro acerbo; al gusto armonico, con amaro e piccante intensi ma equilibrati, segno di un elevato contenuto di polifenoli. Acidità non superiore allo 0,5%. Proposto in latta da 5 litri, che protegge l'olio da luce e aria.",
+            "en": "Protected Designation of Origin extra virgin olive oil, made mainly from Ravece olives together with the traditional varieties of the Ufita hills. Colour from green when young to straw yellow; fruity aroma with grassy notes and a characteristic hint of unripe tomato; harmonious on the palate, with intense yet balanced bitterness and pungency, a sign of high polyphenol content. Acidity no higher than 0.5%. Supplied in a 5 litre tin, which protects the oil from light and air.",
+            "de": "Natives Olivenöl extra mit geschützter Ursprungsbezeichnung, überwiegend aus Ravece-Oliven und den traditionellen Sorten der Ufita-Hügel. Farbe von grün im jungen Öl bis strohgelb; fruchtiger Duft mit grasigen Noten und dem typischen Hauch unreifer Tomate; am Gaumen harmonisch, mit intensiver, aber ausgewogener Bitterkeit und Schärfe, Zeichen eines hohen Polyphenolgehalts. Säure höchstens 0,5%. Im 5-Liter-Kanister, der das Öl vor Licht und Luft schützt."
+          },
+          "a": {
+            "it": "Ideale con piatti sostanziosi: minestre di legumi, paste della tradizione irpina, zuppe, bruschette e carni alla griglia. Conservare al fresco, lontano da fonti di calore.",
+            "en": "Ideal with hearty dishes: bean soups, traditional Irpinian pasta, soups, bruschetta and grilled meat. Store in a cool place away from heat.",
+            "de": "Ideal zu kräftigen Gerichten: Hülsenfruchtsuppen, traditionelle Pasta aus Irpinien, Suppen, Bruschetta und gegrilltes Fleisch. Kühl und fern von Wärmequellen lagern."
+          }
+        }
+      },
+      "fonti": [
+        "https://agricoltura.regione.campania.it/tipici/olio_irpinia_ufita.html"
+      ]
     }
   ],
   "IMG": {
@@ -31872,6 +31935,8 @@ window.VETRINE = {
     "prod-V-72-11": "https://files.supersite.aruba.it/media/38166_889bd5b00859eb8c0175b2cb7852371ae7cb7723.jpeg/v1/w_800,h_0/8822b5db-825d-4c00-8cc8-d70f791033b2.jpeg",
     "prod-V-72-12": "https://files.supersite.aruba.it/media/38166_50d7e3757310f32e09b021d4de9225b5782b33cc.jpeg/v1/w_800,h_0/b733684f-3772-42a1-95e0-bb813d40aa41.jpg",
     "prod-V-72-13": "https://files.supersite.aruba.it/media/38166_fbf4656fe9b5fa4ec0083e70cb79f9728f3186a2.jpeg/v1/w_800,h_0/b7d28ab7-2203-4182-a781-af0f4369e19a.jpeg",
-    "prod-V-72-14": "https://files.supersite.aruba.it/media/38166_c07f45c9306a44cc72ea4a48f33056c7f3003dcc.jpeg/v1/w_800,h_0/8c168c25-6071-4f7d-800b-fc6ccc2d910d.jpg"
+    "prod-V-72-14": "https://files.supersite.aruba.it/media/38166_c07f45c9306a44cc72ea4a48f33056c7f3003dcc.jpeg/v1/w_800,h_0/8c168c25-6071-4f7d-800b-fc6ccc2d910d.jpg",
+    "logo-V-73": "img/v73-logo.svg",
+    "prod-V-73-0": "img/v73-latta-5l.jpg"
   }
 };
