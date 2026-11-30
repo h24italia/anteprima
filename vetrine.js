@@ -33165,6 +33165,160 @@ window.VETRINE = {
         "https://www.lagallinara.it/it/azienda/il-nostro-territorio",
         "https://www.lagallinara.it/it/contatti"
       ]
+    },
+    {
+      "id": "V-82",
+      "n": "La Briacca",
+      "cat": "vino",
+      "reg": "Piemonte",
+      "city": "Castiglione Falletto (CN)",
+      "lat": 44.623,
+      "lng": 7.976,
+      "y": 1969,
+      "certs": [
+        "DOC",
+        "DOCG"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Nel cuore del Barolo, a Castiglione Falletto, la famiglia Asteggiano coltiva vigne di proprietà dal 1969 e ne tramanda il patrimonio di padre in figlio. La storia comincia nei primi del Novecento, con nonno Luigi mezzadro della marchesa Adele, pronipote di Camillo Benso conte di Cavour, che gli diede la possibilità di comprare la Cascina Valdisera a Grinzane Cavour; qui nel 1940 è nato Vincenzo Asteggiano. Con la moglie Elsa Vietti, Vincenzo ha creduto nel nebbiolo e ha acquistato vigneti in alcune delle zone più prestigiose: oggi La Briacca conta 8 ettari e produce Barolo da entrambe le sottozone che caratterizzano la denominazione, Rocche di Castiglione e Rocche Moriondino sui suoli del Langhiano, da cui nascono vini strutturati e longevi, e Cerviano-Merli e Bricco San Pietro sul Tortoniano, più sabbioso e profumato. I vignaioli de La Briacca producono bottiglie di chiara impronta territoriale, spesso in poche migliaia di esemplari, e accolgono i visitatori nelle cantine di Castiglione Falletto e Monforte d'Alba con degustazioni e merende langarole.",
+        "en": "In the heart of Barolo, in Castiglione Falletto, the Asteggiano family has farmed its own vineyards since 1969, handing the estate down from father to son. The story begins in the early 20th century with grandfather Luigi, sharecropper for the Marchesa Adele, great-grandniece of Camillo Benso, Count of Cavour, who gave him the chance to buy the Cascina Valdisera in Grinzane Cavour; there Vincenzo Asteggiano was born in 1940. With his wife Elsa Vietti, Vincenzo believed in nebbiolo and bought vineyards in some of the most prestigious areas: today La Briacca has 8 hectares and makes Barolo from both of the sub-zones that define the appellation, Rocche di Castiglione and Rocche Moriondino on Langhian soils, which give structured, long-lived wines, and Cerviano-Merli and Bricco San Pietro on the sandier, more aromatic Tortonian. The winegrowers of La Briacca make bottles with a clear sense of place, often in just a few thousand units, and welcome visitors to their cellars in Castiglione Falletto and Monforte d'Alba for tastings and traditional Langhe snacks.",
+        "de": "Im Herzen des Barolo, in Castiglione Falletto, bewirtschaftet die Familie Asteggiano seit 1969 eigene Weinberge und gibt das Erbe vom Vater an den Sohn weiter. Die Geschichte beginnt Anfang des 20. Jahrhunderts mit Großvater Luigi, Halbpächter der Marchesa Adele, Großnichte von Camillo Benso Graf von Cavour, die ihm den Kauf der Cascina Valdisera in Grinzane Cavour ermöglichte; dort wurde 1940 Vincenzo Asteggiano geboren. Mit seiner Frau Elsa Vietti setzte Vincenzo auf den Nebbiolo und kaufte Weinberge in einigen der renommiertesten Lagen: Heute umfasst La Briacca 8 Hektar und erzeugt Barolo aus beiden Unterzonen der Appellation, Rocche di Castiglione und Rocche Moriondino auf Langhiano-Böden, die strukturierte, langlebige Weine ergeben, sowie Cerviano-Merli und Bricco San Pietro auf dem sandigeren, duftigeren Tortoniano. Die Winzer von La Briacca erzeugen Flaschen mit klarer Herkunftsprägung, oft nur in wenigen tausend Exemplaren, und empfangen Besucher in den Kellern von Castiglione Falletto und Monforte d'Alba zu Verkostungen und typischen Langhe-Merende."
+      },
+      "sub": [
+        {
+          "k": "barolo",
+          "cat": "vino",
+          "n": {
+            "it": "Barolo DOCG",
+            "en": "Barolo DOCG",
+            "de": "Barolo DOCG"
+          }
+        },
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Rossi di Langa",
+            "en": "Langhe reds",
+            "de": "Rotweine der Langhe"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Barolo Rocche di Castiglione DOCG",
+          "bottiglia",
+          "barolo"
+        ],
+        [
+          "Barolo DOCG",
+          "bottiglia",
+          "barolo"
+        ],
+        [
+          "Langhe Nebbiolo DOC",
+          "bottiglia",
+          "rossi"
+        ],
+        [
+          "Barbera d'Alba DOC",
+          "bottiglia",
+          "rossi"
+        ],
+        [
+          "Briacca, vino rosso",
+          "bottiglia",
+          "rossi"
+        ]
+      ],
+      "pd": {
+        "V-82-0": {
+          "c": [
+            "DOCG"
+          ],
+          "d": {
+            "it": "Un Barolo prodotto solo dalle vigne di una delle menzioni geografiche più prestigiose: versanti tra i più ripidi della zona, esposti tra sud e sud-est, tra 300 e 350 metri. Nebbiolo in purezza, vinificazione tradizionale in acciaio e 38 mesi di affinamento, di cui 18 in grandi botti di rovere di Slavonia. Rubino con riflessi granati; al naso frutti neri, prugna, rosa appassita e leggere note di tabacco dolce e cuoio; in bocca medio corpo e tannini più decisi, dolci e molto persistenti.",
+            "en": "A Barolo made only from vineyards in one of the most prestigious geographical mentions: some of the steepest slopes in the area, facing south to south-east, at 300 to 350 metres. Pure Nebbiolo, traditional fermentation in steel and 38 months of ageing, 18 of them in large Slavonian oak casks. Ruby with garnet glints; black fruit, plum, dried rose and light notes of sweet tobacco and leather on the nose; medium-bodied, with firmer tannins that are sweet and very persistent.",
+            "de": "Ein Barolo ausschließlich aus Weinbergen einer der renommiertesten Lagen: einige der steilsten Hänge der Gegend, nach Süden bis Südosten ausgerichtet, auf 300 bis 350 Metern. Reiner Nebbiolo, traditionelle Vinifizierung im Stahltank und 38 Monate Ausbau, davon 18 in großen Fässern aus slawonischer Eiche. Rubinrot mit granatroten Reflexen; in der Nase schwarze Früchte, Pflaume, welke Rose und leichte Noten von süßem Tabak und Leder; mittlerer Körper, festere, süße und sehr anhaltende Tannine."
+          },
+          "a": {
+            "it": "Con arrosti e carni rosse, selvaggina, brasato, piatti al tartufo e formaggi stagionati.",
+            "en": "With roasts and red meat, game, braised beef, truffle dishes and aged cheeses.",
+            "de": "Zu Braten und rotem Fleisch, Wild, Schmorbraten, Trüffelgerichten und gereiftem Käse."
+          }
+        },
+        "V-82-1": {
+          "c": [
+            "DOCG"
+          ],
+          "d": {
+            "it": "Il Barolo che esprime al meglio la tradizione delle Langhe e conquista con l'armonia dei profumi, la raffinatezza e l'eleganza più che con la potenza. Nebbiolo in purezza, vinificazione tradizionale in acciaio e 38 mesi di affinamento, di cui 18 in grandi botti di rovere di Slavonia. Rubino con riflessi granati; al naso prugna, rosa appassita, eucalipto e note erbacee; in bocca tannini dolci e persistenti e note fruttate. Piacevole da giovane, dà il meglio dopo qualche anno in bottiglia.",
+            "en": "The Barolo that best expresses the tradition of the Langhe, winning over with harmony of aroma, refinement and elegance rather than power. Pure Nebbiolo, traditional fermentation in steel and 38 months of ageing, 18 of them in large Slavonian oak casks. Ruby with garnet glints; plum, dried rose, eucalyptus and herbal notes on the nose; sweet, persistent tannins and fruity notes on the palate. Pleasant when young, at its best after a few years in bottle.",
+            "de": "Der Barolo, der die Tradition der Langhe am besten zeigt und mehr durch harmonische Düfte, Feinheit und Eleganz als durch Kraft überzeugt. Reiner Nebbiolo, traditionelle Vinifizierung im Stahltank und 38 Monate Ausbau, davon 18 in großen Fässern aus slawonischer Eiche. Rubinrot mit granatroten Reflexen; in der Nase Pflaume, welke Rose, Eukalyptus und Kräuternoten; am Gaumen süße, anhaltende Tannine und Fruchtnoten. Jung schon angenehm, am besten nach einigen Jahren Flaschenreife."
+          },
+          "a": {
+            "it": "Con arrosti e carni rosse, selvaggina, brasato, piatti al tartufo e formaggi stagionati.",
+            "en": "With roasts and red meat, game, braised beef, truffle dishes and aged cheeses.",
+            "de": "Zu Braten und rotem Fleisch, Wild, Schmorbraten, Trüffelgerichten und gereiftem Käse."
+          }
+        },
+        "V-82-2": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il nebbiolo nella sua versione più pronta e meno austera, ma ricca di profumi e sfumature. Nebbiolo in purezza, vinificato in acciaio e affinato in acciaio e poi in bottiglia per alcuni mesi. Rubino con riflessi granati; al naso ciliegia, lampone, rosa appassita, viola e note balsamiche di pino; in bocca tannini presenti ma fini e dolci, corpo medio e grande bevibilità.",
+            "en": "Nebbiolo in its readier, less austere style, yet rich in aromas and nuances. Pure Nebbiolo, fermented in steel and aged in steel and then in bottle for a few months. Ruby with garnet glints; cherry, raspberry, dried rose, violet and balsamic pine notes on the nose; present but fine, sweet tannins, medium body and great drinkability.",
+            "de": "Nebbiolo in seiner zugänglicheren, weniger strengen Form, aber reich an Düften und Nuancen. Reiner Nebbiolo, im Stahltank vinifiziert und einige Monate im Stahl und dann in der Flasche gereift. Rubinrot mit granatroten Reflexen; in der Nase Kirsche, Himbeere, welke Rose, Veilchen und balsamische Kiefernnoten; präsente, aber feine und süße Tannine, mittlerer Körper und große Trinkfreude."
+          },
+          "a": {
+            "it": "A tutto pasto, in particolare con grigliate, arrosti e formaggi.",
+            "en": "With the whole meal, especially grilled meat, roasts and cheeses.",
+            "de": "Zum ganzen Essen, besonders zu Gegrilltem, Braten und Käse."
+          }
+        },
+        "V-82-3": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il vitigno piemontese per eccellenza, contadino e aristocratico, in un'espressione fresca e aggraziata. Barbera in purezza, vinificata in acciaio e affinata in acciaio e poi in bottiglia per alcuni mesi. Rubino di media intensità; al naso lampone, prugna e rosa; in bocca morbida e fresca, con tannini delicati e corpo medio.",
+            "en": "Piedmont's grape par excellence, both rustic and aristocratic, in a fresh, graceful expression. Pure Barbera, fermented in steel and aged in steel and then in bottle for a few months. Medium ruby; raspberry, plum and rose on the nose; soft and fresh on the palate, with gentle tannins and medium body.",
+            "de": "Die piemontesische Rebsorte schlechthin, bäuerlich und aristokratisch zugleich, in frischer, anmutiger Form. Reiner Barbera, im Stahltank vinifiziert und einige Monate im Stahl und dann in der Flasche gereift. Mittleres Rubinrot; in der Nase Himbeere, Pflaume und Rose; am Gaumen weich und frisch, mit zarten Tanninen und mittlerem Körper."
+          },
+          "a": {
+            "it": "A tutto pasto, dai piatti della tradizione a quelli più speziati ed esotici.",
+            "en": "With the whole meal, from traditional dishes to spicier, more exotic cuisines.",
+            "de": "Zum ganzen Essen, von traditionellen Gerichten bis zu würzigeren, exotischen Küchen."
+          }
+        },
+        "V-82-4": {
+          "c": [],
+          "d": {
+            "it": "Il rosso della casa per il piacere di ogni giorno: giovane, fresco e di immediata piacevolezza, da uve aziendali, vinificato in acciaio e affinato qualche mese in bottiglia. Rubino di media intensità; al naso ciliegia, un tocco di pepe bianco e note di viola; in bocca succoso, asciutto, con tannini setosi e una gradazione moderata che lo rende ancora più beverino.",
+            "en": "The house red for everyday enjoyment: young, fresh and instantly pleasing, from estate grapes, fermented in steel and aged a few months in bottle. Medium ruby; cherry, a touch of white pepper and violet on the nose; juicy and dry, with silky tannins and moderate alcohol that makes it even easier to drink.",
+            "de": "Der Hausrotwein für jeden Tag: jung, frisch und sofort zugänglich, aus eigenen Trauben, im Stahltank vinifiziert und einige Monate in der Flasche gereift. Mittleres Rubinrot; in der Nase Kirsche, ein Hauch weißer Pfeffer und Veilchen; saftig und trocken, mit seidigen Tanninen und moderatem Alkohol, der ihn noch süffiger macht."
+          },
+          "a": {
+            "it": "A tutto pasto, anche con il pesce: zuppe di pesce, merluzzo, salmone.",
+            "en": "With the whole meal, fish included: fish soups, cod, salmon.",
+            "de": "Zum ganzen Essen, auch zu Fisch: Fischsuppen, Kabeljau, Lachs."
+          }
+        }
+      },
+      "fonti": [
+        "https://labriacca.it/vini/",
+        "https://labriacca.it/attitudine-langarola/",
+        "https://labriacca.it/vigneti/",
+        "https://labriacca.it/cantine/",
+        "https://labriacca.it/contatti/"
+      ]
     }
   ],
   "IMG": {
@@ -34651,6 +34805,12 @@ window.VETRINE = {
     "prod-V-81-29": "https://www.lagallinara.it/templates/yootheme/cache/f8/olive_taggiasche_denocciolate-f84d1265.jpeg",
     "prod-V-81-30": "https://www.lagallinara.it/templates/yootheme/cache/cc/olive_taggiasche_in_salamoia-cc343279.jpeg",
     "prod-V-81-31": "https://www.lagallinara.it/templates/yootheme/cache/82/pesto_pomodori_secchi_1-825ed95c.jpeg",
-    "prod-V-81-32": "https://www.lagallinara.it/templates/yootheme/cache/9c/olio_di_oliva-9c13ed14.jpeg"
+    "prod-V-81-32": "https://www.lagallinara.it/templates/yootheme/cache/9c/olio_di_oliva-9c13ed14.jpeg",
+    "logo-V-82": "https://labriacca.it/wp-content/uploads/2021/11/logo-la-briacca-rotondo-500.png",
+    "prod-V-82-0": "https://labriacca.it/wp-content/uploads/2021/11/Barolo-Rocche-Castiglione.jpg",
+    "prod-V-82-1": "https://labriacca.it/wp-content/uploads/2021/11/Barolo.jpg",
+    "prod-V-82-2": "https://labriacca.it/wp-content/uploads/2021/11/Langhe-Nebbiolo.jpg",
+    "prod-V-82-3": "https://labriacca.it/wp-content/uploads/2021/11/Barbera-Alba.jpg",
+    "prod-V-82-4": "https://labriacca.it/wp-content/uploads/2021/11/Briacca-1.jpg"
   }
 };
