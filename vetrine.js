@@ -30557,6 +30557,2614 @@ window.VETRINE = {
       "fonti": [
         "https://agricoltura.regione.campania.it/tipici/olio_irpinia_ufita.html"
       ]
+    },
+    {
+      "id": "V-74",
+      "n": "Casal De Luca",
+      "cat": "vino",
+      "cat2": "olio",
+      "reg": "Lazio",
+      "city": "Aprilia (LT)",
+      "lat": 41.54,
+      "lng": 12.72,
+      "y": null,
+      "certs": [
+        "IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Casal De Luca è un'azienda agricola di famiglia sul Colle di Campoverde, ad Aprilia, nell'Agro Pontino. Gli avi erano allevatori transumanti: in primavera salivano con le mandrie ai pascoli di montagna di Jenne, in autunno tornavano verso la costa di Nettuno. Da quella vita in cammino la famiglia ha imparato che la terra non va forzata ma assecondata, ed è la filosofia biologica che guida ancora oggi vigne e oliveti. Negli anni Ottanta Sante De Luca ha ampliato i vigneti e migliorato la qualità delle uve; nel 2017, con l'ingresso della terza generazione, è nata la cantina moderna da cui escono le bottiglie Casal De Luca. Ogni etichetta è un omaggio ai cavalli che guidavano la mandria tra Jenne e Nettuno e ogni vino porta il nome di uno di loro, con un carattere che richiama quello del cavallo. Le uve, Trebbiano, Pinot Grigio, Sauvignon, Tocai, Merlot e Petit Verdot, crescono al sole di Campoverde e alla brezza che arriva dal mare. Accanto ai vini, un olio extravergine biologico. I riconoscimenti non mancano: nel 2024 il Purosangue è stato premiato come miglior Petit Verdot d'Italia.",
+        "en": "Casal De Luca is a family farm on the hill of Campoverde, in Aprilia, in the Agro Pontino plain south of Rome. The family's ancestors were transhumant herders: in spring they led the herds up to the mountain pastures of Jenne, in autumn they returned to the coast at Nettuno. From that life on the move the family learned that the land should be followed, not forced, and that organic philosophy still guides its vineyards and olive groves today. In the 1980s Sante De Luca expanded the vineyards and raised the quality of the grapes; in 2017, when the third generation joined, the modern winery was built and the first Casal De Luca bottles were released. Every label pays tribute to the horses that led the herd between Jenne and Nettuno, and every wine bears the name of one of them, with a character that echoes the horse's own. The grapes, Trebbiano, Pinot Grigio, Sauvignon, Tocai, Merlot and Petit Verdot, ripen in the Campoverde sun, cooled by the sea breeze. Alongside the wines there is an organic extra virgin olive oil. Awards have followed: in 2024 Purosangue was named the best Petit Verdot in Italy.",
+        "de": "Casal De Luca ist ein Familienbetrieb auf dem Hügel von Campoverde in Aprilia, im Agro Pontino südlich von Rom. Die Vorfahren waren Wanderhirten: Im Frühling zogen sie mit den Herden auf die Bergweiden von Jenne, im Herbst kehrten sie an die Küste von Nettuno zurück. Aus diesem Leben unterwegs lernte die Familie, dass man die Erde begleiten und nicht zwingen soll, und diese biologische Philosophie leitet bis heute Weinberge und Olivenhaine. In den Achtzigerjahren erweiterte Sante De Luca die Rebflächen und steigerte die Qualität der Trauben; 2017, mit dem Einstieg der dritten Generation, entstand die moderne Kellerei, aus der die Flaschen von Casal De Luca kommen. Jedes Etikett ist eine Hommage an die Pferde, die die Herde zwischen Jenne und Nettuno führten, und jeder Wein trägt den Namen eines von ihnen, mit einem Charakter, der an das Pferd erinnert. Die Trauben, Trebbiano, Pinot Grigio, Sauvignon, Tocai, Merlot und Petit Verdot, reifen in der Sonne von Campoverde, gekühlt von der Meeresbrise. Neben den Weinen gibt es ein Bio-Olivenöl extra vergine. Auszeichnungen folgten: 2024 wurde der Purosangue als bester Petit Verdot Italiens prämiert."
+      },
+      "sub": [
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "bollicine",
+          "cat": "vino",
+          "n": {
+            "it": "Spumante e frizzante",
+            "en": "Sparkling and semi-sparkling",
+            "de": "Schaum- und Perlwein"
+          }
+        },
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine biologico",
+            "en": "Organic extra virgin olive oil",
+            "de": "Bio-Olivenöl extra vergine"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Stanga, IGT Bianco",
+          "bottiglia",
+          "bianchi"
+        ],
+        [
+          "Incanto, IGT Pinot Grigio",
+          "bottiglia",
+          "bianchi"
+        ],
+        [
+          "Giotto, IGT Bianco da uve Tocai",
+          "bottiglia",
+          "bianchi"
+        ],
+        [
+          "Briotto, IGT Sauvignon Frizzante",
+          "bottiglia",
+          "bollicine"
+        ],
+        [
+          "Brut Spumante, IGT Pinot Grigio",
+          "bottiglia",
+          "bollicine"
+        ],
+        [
+          "Raggio, IGT Rosso",
+          "bottiglia",
+          "rossi"
+        ],
+        [
+          "Miro, IGT Merlot",
+          "bottiglia",
+          "rossi"
+        ],
+        [
+          "Purosangue, IGT Petit Verdot",
+          "bottiglia",
+          "rossi"
+        ],
+        [
+          "Olio extravergine di oliva biologico",
+          "bottiglia da 500 ml",
+          "evo"
+        ]
+      ],
+      "pd": {
+        "V-74-0": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "9,30 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il bianco quotidiano della casa: Trebbiano 85%, Pinot Grigio 10% e Sauvignon 5%, da vigne condotte a basse rese. Pressatura soffice, fermentazione di 12 giorni a 16 °C e affinamento in acciaio fino all'imbottigliamento. Giallo paglierino tenue, profumo agrumato, al sorso fresco e sapido.",
+            "en": "The house's everyday white: Trebbiano 85%, Pinot Grigio 10% and Sauvignon 5%, from low-yield vineyards. Gentle pressing, 12-day fermentation at 16 °C and ageing in stainless steel until bottling. Pale straw yellow, citrus nose, fresh and savoury on the palate.",
+            "de": "Der Alltagsweißwein des Hauses: Trebbiano 85%, Pinot Grigio 10% und Sauvignon 5% aus ertragsarmen Weinbergen. Sanfte Pressung, 12 Tage Gärung bei 16 °C und Ausbau im Stahltank bis zur Abfüllung. Helles Strohgelb, Zitrusduft, frisch und salzig am Gaumen."
+          },
+          "a": {
+            "it": "Con piatti freschi che chiedono pulizia aromatica: antipasti di mare, insalate, verdure.",
+            "en": "With fresh dishes that call for aromatic clarity: seafood starters, salads, vegetables.",
+            "de": "Zu frischen Gerichten mit klarer Aromatik: Meeresvorspeisen, Salate, Gemüse."
+          }
+        },
+        "V-74-1": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "13,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Pinot Grigio in purezza da vigne a spalliera, vendemmiato nella seconda metà di agosto. Pressatura soffice, fermentazione di 10 giorni a 16 °C e affinamento in acciaio. Giallo paglierino brillante, profumo agrumato e minerale, gusto intenso e persistente.",
+            "en": "Pure Pinot Grigio from espalier-trained vines, harvested in the second half of August. Gentle pressing, 10-day fermentation at 16 °C and ageing in stainless steel. Bright straw yellow, citrus and mineral nose, intense and persistent taste.",
+            "de": "Reiner Pinot Grigio aus Spalieranlagen, gelesen in der zweiten Augusthälfte. Sanfte Pressung, 10 Tage Gärung bei 16 °C und Ausbau im Stahltank. Leuchtendes Strohgelb, Duft nach Zitrus und Mineralik, intensiver und anhaltender Geschmack."
+          },
+          "a": {
+            "it": "Ideale con tutti i piatti di pesce.",
+            "en": "Ideal with all fish dishes.",
+            "de": "Ideal zu allen Fischgerichten."
+          }
+        },
+        "V-74-2": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "19,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Bianco IGT da uve Tocai, uno dei vitigni che l'azienda coltiva sul Colle di Campoverde. Come tutti i vini di Casal De Luca porta il nome di uno dei cavalli che guidavano la mandria della famiglia nella transumanza tra Jenne e Nettuno.",
+            "en": "An IGT white from Tocai grapes, one of the varieties the estate grows on the hill of Campoverde. Like every Casal De Luca wine, it bears the name of one of the horses that led the family herd on the transhumance between Jenne and Nettuno.",
+            "de": "Ein IGT-Weißwein aus Tocai-Trauben, einer der Rebsorten, die das Gut auf dem Hügel von Campoverde anbaut. Wie jeder Wein von Casal De Luca trägt er den Namen eines der Pferde, die die Herde der Familie auf der Wanderung zwischen Jenne und Nettuno führten."
+          }
+        },
+        "V-74-3": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "9,30 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Sauvignon in versione frizzante, il bianco più vivace della gamma. Come tutti i vini della casa prende il nome da uno dei cavalli transumanti della famiglia De Luca.",
+            "en": "Sauvignon in a semi-sparkling style, the liveliest white in the range. Like all the house wines, it is named after one of the De Luca family's transhumance horses.",
+            "de": "Sauvignon als Perlwein, der lebhafteste Weiße des Sortiments. Wie alle Weine des Hauses ist er nach einem der Wanderpferde der Familie De Luca benannt."
+          },
+          "a": {
+            "it": "Da servire fresco, come aperitivo.",
+            "en": "Serve chilled, as an aperitif.",
+            "de": "Gut gekühlt als Aperitif servieren."
+          }
+        },
+        "V-74-4": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "12,10 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Spumante Brut da uve Pinot Grigio. Giallo paglierino brillante, perlage fine, profumo fragrante e minerale.",
+            "en": "A Brut sparkling wine from Pinot Grigio grapes. Bright straw yellow, fine perlage, fragrant and mineral nose.",
+            "de": "Brut-Schaumwein aus Pinot-Grigio-Trauben. Leuchtendes Strohgelb, feine Perlage, duftig und mineralisch in der Nase."
+          },
+          "a": {
+            "it": "Perfetto con aperitivi, crudi di pesce e pizza.",
+            "en": "Perfect with aperitifs, raw fish and pizza.",
+            "de": "Perfekt zum Aperitif, zu rohem Fisch und Pizza."
+          }
+        },
+        "V-74-5": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "9,30 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Merlot in purezza da vigne a basse rese. Fermentazione delle uve pigiadiraspate a 17 °C costanti per 8-10 giorni, affinamento in acciaio. Rubino, profumo intenso e fragrante; una spiccata freschezza bilanciata da sensazioni morbide e calde. 94 punti nell'Annuario dei Migliori Vini Italiani 2024 di Luca Maroni, 2 tralci nella guida Vitae 2024 e 3 grappoli nella guida Bibenda 2024.",
+            "en": "Pure Merlot from low-yield vineyards. The destemmed and crushed grapes ferment at a constant 17 °C for 8 to 10 days, then age in stainless steel. Ruby red, intense and fragrant nose; lively freshness balanced by soft, warm sensations. 94 points in Luca Maroni's Annuario dei Migliori Vini Italiani 2024, 2 tralci in the Vitae 2024 guide and 3 grappoli in the Bibenda 2024 guide.",
+            "de": "Reiner Merlot aus ertragsarmen Weinbergen. Die entrappten und gequetschten Trauben gären 8 bis 10 Tage bei konstant 17 °C, danach Ausbau im Stahltank. Rubinrot, intensiver und duftiger Geruch; lebendige Frische im Gleichgewicht mit weichen, warmen Noten. 94 Punkte im Annuario dei Migliori Vini Italiani 2024 von Luca Maroni, 2 tralci im Weinführer Vitae 2024 und 3 grappoli im Weinführer Bibenda 2024."
+          },
+          "a": {
+            "it": "Con piatti semplici e non troppo grassi: grigliate, legumi, funghi e prodotti del bosco.",
+            "en": "With simple, not too rich dishes: grilled meat, legumes, mushrooms and woodland produce.",
+            "de": "Zu einfachen, nicht zu fetten Gerichten: Gegrilltes, Hülsenfrüchte, Pilze und Waldprodukte."
+          }
+        },
+        "V-74-6": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "13,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Merlot in purezza affinato 6 mesi in barrique. Rubino intenso, morbido, fresco e saporito.",
+            "en": "Pure Merlot aged for 6 months in barriques. Deep ruby, soft, fresh and full of flavour.",
+            "de": "Reiner Merlot, 6 Monate im Barrique gereift. Tiefes Rubinrot, weich, frisch und geschmackvoll."
+          },
+          "a": {
+            "it": "Con formaggi stagionati e piatti di carne.",
+            "en": "With aged cheeses and meat dishes.",
+            "de": "Zu gereiftem Käse und Fleischgerichten."
+          }
+        },
+        "V-74-7": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "24,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il rosso di punta della cantina: Petit Verdot in purezza, affinato 10-12 mesi in barrique. Rubino compatto, note di mora e sentori balsamici. Nel 2024 è stato premiato come miglior Petit Verdot d'Italia.",
+            "en": "The winery's flagship red: pure Petit Verdot aged for 10 to 12 months in barriques. Dense ruby, notes of blackberry and balsamic hints. In 2024 it was named the best Petit Verdot in Italy.",
+            "de": "Der Spitzenrotwein der Kellerei: reiner Petit Verdot, 10 bis 12 Monate im Barrique gereift. Dichtes Rubinrot, Noten von Brombeere und balsamische Anklänge. 2024 wurde er als bester Petit Verdot Italiens ausgezeichnet."
+          },
+          "a": {
+            "it": "Con carni rosse, cacciagione e formaggi stagionati.",
+            "en": "With red meat, game and aged cheeses.",
+            "de": "Zu rotem Fleisch, Wild und gereiftem Käse."
+          }
+        },
+        "V-74-8": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "16,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "L'olio degli oliveti di famiglia sul Colle di Campoverde, coltivati senza sostanze chimiche. Le olive si raccolgono all'invaiatura, quando il frutto cambia colore, per avere il massimo di polifenoli e profumi, e si frangono a freddo entro poche ore in frantoi a ciclo continuo sotto i 27 °C. Verde intenso con riflessi dorati, al palato equilibrato, con note di erba tagliata e carciofo e un finale piacevolmente piccante.",
+            "en": "Oil from the family's olive groves on the hill of Campoverde, farmed without chemicals. The olives are picked at veraison, as the fruit changes colour, for the highest level of polyphenols and aromas, and cold pressed within a few hours in continuous-cycle mills below 27 °C. Deep green with golden glints, balanced on the palate, with notes of cut grass and artichoke and a pleasantly peppery finish.",
+            "de": "Öl aus den Olivenhainen der Familie auf dem Hügel von Campoverde, ohne Chemie bewirtschaftet. Die Oliven werden zur Farbumschlagsphase gelesen, für ein Höchstmaß an Polyphenolen und Aromen, und innerhalb weniger Stunden in kontinuierlichen Mühlen unter 27 °C kalt gepresst. Tiefgrün mit goldenen Reflexen, ausgewogen am Gaumen, mit Noten von frisch geschnittenem Gras und Artischocke und einem angenehm pikanten Abgang."
+          },
+          "a": {
+            "it": "A crudo su bruschette, insalate, legumi e verdure.",
+            "en": "Raw on bruschetta, salads, legumes and vegetables.",
+            "de": "Roh auf Bruschetta, Salaten, Hülsenfrüchten und Gemüse."
+          }
+        }
+      },
+      "fonti": [
+        "https://casaldeluca.it/shop/vino",
+        "https://casaldeluca.it/shop/olio",
+        "https://casaldeluca.it/chi-siamo",
+        "https://casaldeluca.it/olio",
+        "https://www.b2match.com/e/horeca-enoexpo-2025/participations/620563"
+      ]
+    },
+    {
+      "id": "V-75",
+      "n": "Lampus ThunderGin",
+      "cat": "liquori",
+      "reg": "Sardegna",
+      "city": "Sadali (SU)",
+      "lat": 39.814,
+      "lng": 9.244,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#000000",
+      "d": {
+        "it": "Lampus, in sardo, sono i lampi e i fulmini. È il nome scelto da Frediano Mura, giovane imprenditore agricolo di Sadali, borgo della Barbagia di Seulo nel cuore della Sardegna, per quello che presenta come il primo gin elettrico al mondo, capostipite della famiglia dei ThunderGin. Il metodo è unico: ciascuna delle 21 botaniche viene distillata singolarmente, senza alcol, poi unita al macerato alcolico e distillata di nuovo in alambicchi di rame; un'erba naturale regala al palato la sensazione di piccole scariche elettriche. Il progetto ha vinto l'Oscar Green regionale di Coldiretti nel 2019, arrivando alla finale nazionale di Roma, ha ottenuto una menzione speciale ai Sardinia Food Awards 2021 nella categoria liquori ed è stato premiato al St.Oscar della Moda nella sezione Fashion Luxury Gin. Anche la confezione parla di Sardegna: la Limited Edition porta un copritappo in rame realizzato dai maestri ramai di Isili.",
+        "en": "Lampus is the Sardinian word for lightning and thunderbolts. It is the name chosen by Frediano Mura, a young farmer-entrepreneur from Sadali, a village in the Barbagia di Seulo in the heart of Sardinia, for what he presents as the world's first electric gin, the founder of the ThunderGin family. The method is unique: each of the 21 botanicals is distilled on its own, without alcohol, then combined with the alcoholic maceration and distilled again in copper stills; a natural herb gives the palate the sensation of tiny electric sparks. The project won Coldiretti's regional Oscar Green in 2019, reaching the national final in Rome, received a special mention at the Sardinia Food Awards 2021 in the liqueur category and was awarded at the St.Oscar della Moda in the Fashion Luxury Gin section. The packaging speaks of Sardinia too: the Limited Edition has a copper cap made by the master coppersmiths of Isili.",
+        "de": "Lampus bedeutet auf Sardisch Blitz und Donnerschlag. So nannte Frediano Mura, junger Landwirt und Unternehmer aus Sadali, einem Dorf der Barbagia di Seulo im Herzen Sardiniens, das, was er als ersten elektrischen Gin der Welt vorstellt, den Begründer der ThunderGin-Familie. Das Verfahren ist einzigartig: Jedes der 21 Botanicals wird einzeln und ohne Alkohol destilliert, dann mit dem alkoholischen Mazerat vereint und in Kupferbrennblasen erneut destilliert; ein natürliches Kraut schenkt dem Gaumen das Gefühl kleiner elektrischer Funken. Das Projekt gewann 2019 den regionalen Oscar Green von Coldiretti und erreichte das nationale Finale in Rom, erhielt eine besondere Erwähnung bei den Sardinia Food Awards 2021 in der Kategorie Liköre und wurde beim St.Oscar della Moda in der Sektion Fashion Luxury Gin ausgezeichnet. Auch die Verpackung erzählt von Sardinien: Die Limited Edition trägt eine Kupferkappe der Kupferschmiede von Isili."
+      },
+      "sub": [
+        {
+          "k": "gin",
+          "cat": "liquori",
+          "n": {
+            "it": "Gin",
+            "en": "Gin",
+            "de": "Gin"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Lampus ThunderGin Classic",
+          "bottiglia da 50 cl · 40% vol",
+          "gin"
+        ],
+        [
+          "Lampus ThunderGin Limited Edition",
+          "bottiglia da 50 cl in cofanetto · 40% vol",
+          "gin"
+        ]
+      ],
+      "pd": {
+        "V-75-0": {
+          "c": [],
+          "pr": "72,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il ThunderGin nella sua versione classica, etichetta Premium. Un cuore di 21 distillazioni diverse, una per ciascuna botanica: le spezie sono distillate una per una senza alcol, poi unite al macerato alcolico e ridistillate in alambicchi di rame. Al palato un'erba naturale regala la sensazione di piccole scariche elettriche, la firma di Lampus.",
+            "en": "The ThunderGin in its classic version, Premium label. A heart of 21 separate distillations, one for each botanical: the spices are distilled one by one without alcohol, then combined with the alcoholic maceration and distilled again in copper stills. On the palate a natural herb creates the sensation of tiny electric sparks, Lampus's signature.",
+            "de": "Der ThunderGin in seiner klassischen Version, Etikett Premium. Ein Herz aus 21 getrennten Destillationen, eine für jedes Botanical: Die Gewürze werden einzeln ohne Alkohol destilliert, dann mit dem alkoholischen Mazerat vereint und in Kupferbrennblasen erneut destilliert. Am Gaumen erzeugt ein natürliches Kraut das Gefühl kleiner elektrischer Funken, das Markenzeichen von Lampus."
+          },
+          "a": {
+            "it": "Liscio e ben freddo per sentire l'effetto elettrico, oppure in gin tonic con scorza di limone.",
+            "en": "Neat and well chilled to feel the electric effect, or in a gin and tonic with lemon peel.",
+            "de": "Pur und gut gekühlt, um den elektrischen Effekt zu spüren, oder im Gin Tonic mit Zitronenschale."
+          }
+        },
+        "V-75-1": {
+          "c": [],
+          "pr": "220,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il ThunderGin in versione da collezione. La bottiglia è impreziosita da un copritappo in rame realizzato dagli storici maestri ramai di Isili, che la fa somigliare a una pila stilo. Il cofanetto, interamente decorato con la tecnica dell'embossing, nasconde una luce azionabile con telecomando che illumina la bottiglia come se fosse sotto carica elettrica.",
+            "en": "The collector's edition of the ThunderGin. The bottle is crowned with a copper cap made by the historic master coppersmiths of Isili, which makes it look like an AA battery. The gift box, fully decorated with embossing, hides a remote-controlled light that illuminates the bottle as if it were being electrically charged.",
+            "de": "Die Sammleredition des ThunderGin. Die Flasche trägt eine Kupferkappe der traditionsreichen Kupferschmiede von Isili, die sie wie eine Mignonbatterie aussehen lässt. Die vollständig mit Prägedruck verzierte Geschenkbox verbirgt ein Licht mit Fernbedienung, das die Flasche beleuchtet, als stünde sie unter Strom."
+          },
+          "a": {
+            "it": "Un regalo d'effetto per clienti e occasioni speciali.",
+            "en": "A striking gift for clients and special occasions.",
+            "de": "Ein eindrucksvolles Geschenk für Kunden und besondere Anlässe."
+          }
+        }
+      },
+      "fonti": [
+        "https://lampusgin.com/",
+        "https://lampusgin.com/home/productidn/1188769/lampus-gin-50cl-classic",
+        "https://lampusgin.com/home/productidn/1188771/lampus-gin-50cl-limited-ed",
+        "https://www.unionesarda.it/en/sardinia/a-sardinian-gin-wins-the-quot-stoscar-della-modaquot-it-is-produced-with-typical-essences-of-the-island-wxy5y9o9",
+        "https://www.unionesarda.it/economia/l-invenzione-del-gin-elettrico-un-azienda-di-sadali-agli-oscar-green-fmopf3ep"
+      ]
+    },
+    {
+      "id": "V-76",
+      "n": "Colline Paragano, Liberato Lo Conte",
+      "cat": "vino",
+      "reg": "Campania",
+      "city": "Ariano Irpino (AV)",
+      "lat": 41.153,
+      "lng": 15.089,
+      "y": null,
+      "certs": [
+        "DOC",
+        "IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Nel cuore dell'Irpinia, il \"tetto della Campania\" tra i monti dell'Appennino, le Colline Paragano sono un angolo dove l'unico rumore è quello della natura: vigne, olivi, sentieri e il volo dei falchi sulle sommità. Qui l'azienda agricola di Liberato Lo Conte lavora per salvare un patrimonio di vitigni antichi che rischiava di scomparire. Su una delle colline c'è Vigna Beatrice, duemila viti di Aglianico Lasco dell'Arianese, un clone dal grappolo spargolo e dalle bacche piccole che sembrava perduto ad Ariano Irpino: è stato recuperato partendo da poche piante madri sopravvissute alla fillossera. Accanto, i vini dell'Appia nascono dalle \"starsete\", la pergola avellinese in cui la vite cresce maritata a pali e alberi da frutto, una forma di allevamento antichissima che sopravvive lungo la via Appia tra Benevento e Mirabella Eclano, dove ancora si trovano aglianico, roviello e sciascinoso. Un paesaggio vitivinicolo di duemila anni fa, che dal 2024 fa parte del patrimonio UNESCO con l'Appia Antica. Vini prodotti in piccole quantità, che raccontano la biodiversità dell'Irpinia.",
+        "en": "In the heart of Irpinia, the \"rooftop of Campania\" among the Apennine mountains, the Colline Paragano are a corner where the only sound is nature: vines, olive trees, paths and falcons circling over the hilltops. Here Liberato Lo Conte's farm works to save a heritage of ancient grape varieties that was at risk of disappearing. On one of the hills lies Vigna Beatrice, two thousand vines of Aglianico Lasco dell'Arianese, a loose-clustered, small-berried clone thought lost in Ariano Irpino and recovered from a few mother vines that survived phylloxera. Alongside, the Appia wines come from the \"starsete\", the Avellino pergola in which the vine grows wedded to poles and fruit trees, an ancient training system that survives along the Via Appia between Benevento and Mirabella Eclano, where aglianico, roviello and sciascinoso can still be found. A wine landscape two thousand years old, part of UNESCO World Heritage with the Appia Antica since 2024. Wines made in small quantities that tell the biodiversity of Irpinia.",
+        "de": "Im Herzen Irpiniens, dem \"Dach Kampaniens\" in den Bergen des Apennin, sind die Colline Paragano ein Ort, an dem man nur die Natur hört: Reben, Olivenbäume, Pfade und Falken über den Hügelkuppen. Hier arbeitet der Betrieb von Liberato Lo Conte daran, ein Erbe alter Rebsorten zu bewahren, das zu verschwinden drohte. Auf einem der Hügel liegt die Vigna Beatrice, zweitausend Rebstöcke Aglianico Lasco dell'Arianese, ein lockerbeeriger, kleinbeeriger Klon, der in Ariano Irpino als verloren galt und aus wenigen Mutterpflanzen wiedergewonnen wurde, die die Reblaus überlebt hatten. Daneben entstehen die Appia-Weine aus den \"starsete\", der Pergola von Avellino, bei der die Rebe an Pfählen und Obstbäumen wächst, einer uralten Erziehungsform, die entlang der Via Appia zwischen Benevento und Mirabella Eclano überlebt hat, wo noch Aglianico, Roviello und Sciascinoso stehen. Eine zweitausend Jahre alte Weinlandschaft, seit 2024 mit der Appia Antica UNESCO-Welterbe. Weine in kleinen Mengen, die von der Vielfalt Irpiniens erzählen."
+      },
+      "sub": [
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "rosati",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rosati",
+            "en": "Rosé wines",
+            "de": "Roséweine"
+          }
+        }
+      ],
+      "p": [
+        [
+          "L A S C O, Aglianico Irpinia DOC, Vigna Beatrice",
+          "bottiglia · annata 2024",
+          "rossi"
+        ],
+        [
+          "Rosso dell'Appia, Campania IGT Aglianico",
+          "bottiglia · annata 2025",
+          "rossi"
+        ],
+        [
+          "Rosato dell'Appia, Rosato IGT Campania",
+          "bottiglia · annata 2024",
+          "rosati"
+        ]
+      ],
+      "pd": {
+        "V-76-0": {
+          "c": [
+            "DOC"
+          ],
+          "pr": "25,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il vino simbolo dell'azienda, da un clone di Aglianico Lasco dal grappolo spargolo e dalle bacche piccole. È il frutto del progetto di recupero di questo antico vitigno autoctono di Ariano Irpino, ripartito da alcune piante madri sopravvissute alla fillossera e ripiantato su appezzamenti diversi per altitudine, esposizione e pendenza. Vinificato in purezza e prodotto in piccole quantità, racconta la straordinaria ricchezza varietale dell'Irpinia.",
+            "en": "The estate's signature wine, from a clone of Aglianico Lasco with loose clusters and small berries. It is the result of a project to recover this ancient native variety of Ariano Irpino, restarted from a few mother vines that survived phylloxera and replanted on plots differing in altitude, exposure and slope. Made from this single variety in small quantities, it expresses the extraordinary varietal richness of Irpinia.",
+            "de": "Der Signaturwein des Betriebs, aus einem Klon des Aglianico Lasco mit lockerbeerigen Trauben und kleinen Beeren. Er ist das Ergebnis eines Projekts zur Rettung dieser alten autochthonen Rebsorte von Ariano Irpino, neu begonnen mit einigen Mutterpflanzen, die die Reblaus überlebt hatten, und auf Parzellen mit unterschiedlicher Höhe, Ausrichtung und Neigung wieder angepflanzt. Reinsortig ausgebaut und in kleinen Mengen erzeugt, zeigt er die außergewöhnliche Sortenvielfalt Irpiniens."
+          },
+          "a": {
+            "it": "Con carni rosse, selvaggina e formaggi stagionati irpini.",
+            "en": "With red meat, game and aged Irpinian cheeses.",
+            "de": "Zu rotem Fleisch, Wild und gereiftem Käse aus Irpinien."
+          }
+        },
+        "V-76-1": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "15,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Aglianico dalle \"starsete\", le antiche pergole avellinesi in cui la vite cresce sostenuta da pali e alberi da frutto, sopravvissute lungo la via Appia tra Ponte Appiano e Aeclanum. Il Rosso dell'Appia è il primo passo di un progetto di cura e rilancio di questi vigneti storici, custodi di una biodiversità che altrove è già scomparsa, nel paesaggio dell'Appia Antica divenuto patrimonio UNESCO nel 2024.",
+            "en": "Aglianico from the \"starsete\", the ancient Avellino pergolas in which the vine is supported by poles and fruit trees, which have survived along the Via Appia between Ponte Appiano and Aeclanum. Rosso dell'Appia is the first step of a project to care for and revive these historic vineyards, guardians of a biodiversity already lost elsewhere, in the Appia Antica landscape that became a UNESCO World Heritage site in 2024.",
+            "de": "Aglianico aus den \"starsete\", den alten Pergolen von Avellino, bei denen die Rebe von Pfählen und Obstbäumen getragen wird und die entlang der Via Appia zwischen Ponte Appiano und Aeclanum überlebt haben. Der Rosso dell'Appia ist der erste Schritt eines Projekts zur Pflege und Wiederbelebung dieser historischen Weinberge, Hüter einer anderswo verlorenen Vielfalt, in der Landschaft der Appia Antica, seit 2024 UNESCO-Welterbe."
+          },
+          "a": {
+            "it": "Con primi al ragù, salumi e carni alla brace.",
+            "en": "With pasta in meat sauce, cured meats and grilled meat.",
+            "de": "Zu Pasta mit Ragù, Wurstwaren und Gegrilltem."
+          }
+        },
+        "V-76-2": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "15,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il rosato del progetto Appia, dalle uve delle \"starsete\" che sopravvivono lungo l'antica Regina Viarum tra Benevento e Mirabella Eclano, dove si coltivano ancora aglianico, roviello e sciascinoso. Un vino nato per conservare un patrimonio varietale storico e per raccontare un paesaggio vitivinicolo rimasto quasi intatto da duemila anni.",
+            "en": "The rosé of the Appia project, from grapes grown on the \"starsete\" that survive along the ancient Regina Viarum between Benevento and Mirabella Eclano, where aglianico, roviello and sciascinoso are still grown. A wine created to preserve a historic varietal heritage and to tell of a wine landscape almost unchanged for two thousand years.",
+            "de": "Der Rosé des Appia-Projekts, aus Trauben der \"starsete\", die entlang der alten Regina Viarum zwischen Benevento und Mirabella Eclano überlebt haben, wo noch Aglianico, Roviello und Sciascinoso angebaut werden. Ein Wein, der ein historisches Sortenerbe bewahren und von einer seit zweitausend Jahren fast unveränderten Weinlandschaft erzählen soll."
+          },
+          "a": {
+            "it": "Fresco, con antipasti, pesce, pizza e cucina estiva.",
+            "en": "Chilled, with starters, fish, pizza and summer dishes.",
+            "de": "Gekühlt zu Vorspeisen, Fisch, Pizza und Sommergerichten."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.collineparagano.it/etichette-vini/",
+        "https://www.collineparagano.it/chi-siamo/",
+        "https://www.collineparagano.it/prodotto/aglianico-l-a-s-c-o/",
+        "https://www.collineparagano.it/prodotto/rosso-dellappia/",
+        "https://www.collineparagano.it/prodotto/rosato-dellappia/"
+      ]
+    },
+    {
+      "id": "V-77",
+      "n": "Agrumi della Salute, Az. Agr. Vanella Giuseppe",
+      "cat": "misti",
+      "cat2": "olio",
+      "reg": "Sicilia",
+      "city": "Mineo (CT)",
+      "lat": 37.265,
+      "lng": 14.692,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Agrumi della Salute è il marchio dell'azienda agricola di famiglia Vanella Giuseppe, un agrumeto di circa 2.000 alberi nella Sicilia orientale, tra Mineo, Caltagirone e Grammichele, in provincia di Catania. Da oltre cinquant'anni la passione per questa terra si tramanda di padre in figlio: qui il clima è mite e soleggiato tutto l'anno e le arance crescono al meglio. Gli agrumi sono naturali e non trattati con fitofarmaci, e la raccolta avviene solo dopo l'ordine, per garantire la massima freschezza. Il calendario segue le stagioni: si parte a ottobre con le clementine Primosole, si prosegue in inverno con le arance rosse Tarocco e Moro, le Navel e le Vaniglia, si chiude a primavera con Sanguinello, Valencia e i mandarini tardivi. Accanto agli agrumi l'azienda produce limoni, mandorle, pistacchi e un olio extravergine biologico di Nocellara Etnea, oltre alle paste di mandorla dei Dolci di Cristina. Vendita diretta dal produttore, con spedizioni in tutta Italia e in Europa.",
+        "en": "Agrumi della Salute is the brand of the Vanella Giuseppe family farm, a citrus grove of around 2,000 trees in eastern Sicily, between Mineo, Caltagirone and Grammichele, in the province of Catania. For over fifty years the love for this land has been handed down from father to son: the climate here is mild and sunny all year round and oranges grow at their best. The fruit is natural and not treated with pesticides, and it is picked only after the order is placed, to guarantee maximum freshness. The calendar follows the seasons: it begins in October with Primosole clementines, continues through winter with Tarocco and Moro blood oranges, Navel and Vaniglia, and ends in spring with Sanguinello, Valencia and late mandarins. Alongside the citrus, the farm grows lemons, almonds and pistachios and makes an organic extra virgin olive oil from Nocellara Etnea, plus the almond pastries of Dolci di Cristina. Direct sale from the grower, with shipping across Italy and Europe.",
+        "de": "Agrumi della Salute ist die Marke des Familienbetriebs Vanella Giuseppe, eines Zitrushains mit rund 2.000 Bäumen im Osten Siziliens, zwischen Mineo, Caltagirone und Grammichele in der Provinz Catania. Seit über fünfzig Jahren wird die Liebe zu diesem Land vom Vater an den Sohn weitergegeben: Das Klima ist das ganze Jahr mild und sonnig, und Orangen gedeihen hier am besten. Die Früchte sind naturbelassen und nicht mit Pflanzenschutzmitteln behandelt, geerntet wird erst nach der Bestellung, für größte Frische. Der Kalender folgt den Jahreszeiten: Im Oktober beginnen die Clementinen Primosole, im Winter folgen die Blutorangen Tarocco und Moro, Navel und Vaniglia, im Frühling schließen Sanguinello, Valencia und die späten Mandarinen. Neben den Zitrusfrüchten erzeugt der Betrieb Zitronen, Mandeln und Pistazien sowie ein Bio-Olivenöl extra vergine aus Nocellara Etnea, dazu die Mandelgebäcke der Dolci di Cristina. Direktverkauf vom Erzeuger, Versand in ganz Italien und Europa."
+      },
+      "sub": [
+        {
+          "k": "arance",
+          "cat": "misti",
+          "n": {
+            "it": "Arance di Sicilia",
+            "en": "Sicilian oranges",
+            "de": "Sizilianische Orangen"
+          }
+        },
+        {
+          "k": "clementine",
+          "cat": "misti",
+          "n": {
+            "it": "Clementine e mandarini",
+            "en": "Clementines and mandarins",
+            "de": "Clementinen und Mandarinen"
+          }
+        },
+        {
+          "k": "frutta",
+          "cat": "misti",
+          "n": {
+            "it": "Limoni, mandorle e pistacchi",
+            "en": "Lemons, almonds and pistachios",
+            "de": "Zitronen, Mandeln und Pistazien"
+          }
+        },
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine biologico",
+            "en": "Organic extra virgin olive oil",
+            "de": "Bio-Olivenöl extra vergine"
+          }
+        },
+        {
+          "k": "dolci",
+          "cat": "dolci",
+          "n": {
+            "it": "Dolci di mandorla",
+            "en": "Almond pastries",
+            "de": "Mandelgebäck"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Arance Tarocco",
+          "sfuse al kg · raccolta dicembre-aprile",
+          "arance"
+        ],
+        [
+          "Arance Moro",
+          "sfuse al kg · raccolta dicembre-marzo",
+          "arance"
+        ],
+        [
+          "Arance Sanguinello",
+          "sfuse al kg · raccolta marzo-aprile",
+          "arance"
+        ],
+        [
+          "Arance Navel",
+          "sfuse al kg o in box da 15 e 30 kg · raccolta da metà novembre a marzo",
+          "arance"
+        ],
+        [
+          "Arance Washington Navel",
+          "sfuse al kg · raccolta da metà dicembre a metà aprile",
+          "arance"
+        ],
+        [
+          "Arance Vaniglia",
+          "sfuse al kg · raccolta gennaio-marzo",
+          "arance"
+        ],
+        [
+          "Arance Valencia ovale",
+          "sfuse al kg · raccolta aprile-maggio",
+          "arance"
+        ],
+        [
+          "Arance bionde da spremuta",
+          "sfuse al kg o in box da 15 e 30 kg · raccolta novembre-maggio",
+          "arance"
+        ],
+        [
+          "Arance rosse da spremuta",
+          "sfuse al kg · raccolta da metà dicembre ad aprile",
+          "arance"
+        ],
+        [
+          "Clementine Primosole",
+          "sfuse al kg · raccolta da metà ottobre a inizio novembre",
+          "clementine"
+        ],
+        [
+          "Clementine Monreal",
+          "sfuse al kg · raccolta novembre-dicembre",
+          "clementine"
+        ],
+        [
+          "Clementine Tacle",
+          "sfuse al kg · raccolta dicembre-gennaio",
+          "clementine"
+        ],
+        [
+          "Clementine Nova",
+          "sfuse al kg · raccolta dicembre-febbraio",
+          "clementine"
+        ],
+        [
+          "Mandarino tardivo di Ciaculli",
+          "sfuse al kg · raccolta febbraio-marzo",
+          "clementine"
+        ],
+        [
+          "Mandarino Mandalate",
+          "sfuse al kg · raccolta da fine febbraio ad aprile",
+          "clementine"
+        ],
+        [
+          "Limoni",
+          "sfusi al kg · raccolta novembre-aprile",
+          "frutta"
+        ],
+        [
+          "Mandorle con guscio",
+          "sfuse al kg",
+          "frutta"
+        ],
+        [
+          "Pistacchio crudo non salato",
+          "sfuso al kg",
+          "frutta"
+        ],
+        [
+          "Olio extravergine di oliva biologico, Nocellara Etnea",
+          "prezzo al litro",
+          "evo"
+        ],
+        [
+          "Paste di mandorle con ciglia, I Dolci di Cristina",
+          "vassoio da 0,5 kg o 1 kg",
+          "dolci"
+        ]
+      ],
+      "pd": {
+        "V-77-0": {
+          "c": [],
+          "pr": "1,35 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La regina delle arance rosse siciliane: buccia e polpa giallo arancio con sfumature e screziature rosse, profumo intenso e bellezza estetica. Rispetto alle altre arance ha un contenuto di vitamine superiore del 25%. Senza semi, di forma sferica un po' schiacciata all'apice, si sbuccia facilmente ed è perfetta sia da tavola sia da spremuta. Peso medio 190-210 g.",
+            "en": "The queen of Sicilian blood oranges: yellow-orange peel and flesh flecked and streaked with red, intense aroma and real visual appeal. Its vitamin content is 25% higher than that of other oranges. Seedless, round and slightly flattened at the top, it peels easily and is perfect both for eating and for juicing. Average weight 190 to 210 g.",
+            "de": "Die Königin der sizilianischen Blutorangen: gelborange Schale und Fruchtfleisch mit roten Sprenkeln und Streifen, intensiver Duft und schönes Aussehen. Ihr Vitamingehalt liegt 25% über dem anderer Orangen. Kernlos, rund und an der Spitze leicht abgeflacht, lässt sie sich leicht schälen und eignet sich zum Essen wie zum Pressen. Durchschnittsgewicht 190 bis 210 g."
+          },
+          "a": {
+            "it": "Dalla buccia si ricavano ottime scorzette candite.",
+            "en": "The peel makes excellent candied orange zest.",
+            "de": "Aus der Schale lassen sich hervorragende kandierte Orangenschalen machen."
+          }
+        },
+        "V-77-1": {
+          "c": [],
+          "pr": "1,35 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arancia a polpa rosso vinoso, la più pigmentata tra le rosse siciliane. Buccia arancio con sfumature rosso vinose più intense su un lato del frutto, forma ovoidale, peso medio 140-170 g, senza semi e con un'alta resa in succo. Selezione nucellare ottenuta nel 1958 presso il centro di ricerca agrumicola di Acireale.",
+            "en": "An orange with wine-red flesh, the most deeply coloured of the Sicilian blood oranges. Orange peel with deeper wine-red tinges on one side, oval shape, average weight 140 to 170 g, seedless and with a high juice yield. A nucellar selection obtained in 1958 at the citrus research centre in Acireale.",
+            "de": "Eine Orange mit weinrotem Fruchtfleisch, die am stärksten gefärbte der sizilianischen Blutorangen. Orangefarbene Schale mit auf einer Seite kräftigeren weinroten Tönen, ovale Form, Durchschnittsgewicht 140 bis 170 g, kernlos und sehr saftreich. Eine Nucellarselektion aus dem Jahr 1958 vom Zitrusforschungszentrum in Acireale."
+          },
+          "a": {
+            "it": "Ideale per spremute dal colore intenso e per insalate di arance.",
+            "en": "Ideal for deeply coloured juice and orange salads.",
+            "de": "Ideal für tiefrote Säfte und Orangensalate."
+          }
+        },
+        "V-77-2": {
+          "c": [],
+          "pr": "1,40 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "L'arancia rossa di fine stagione: buccia arancio con sfumature rosso intense, polpa rossastra molto succosa, forma da sferica a ovoidale e peso medio 180-200 g. Quasi sempre senza semi. Selezione nucellare ottenuta nel 1958 ad Acireale.",
+            "en": "The late-season blood orange: orange peel with deep red tinges, very juicy reddish flesh, round to oval shape and average weight 180 to 200 g. Almost always seedless. A nucellar selection obtained in 1958 in Acireale.",
+            "de": "Die Blutorange der späten Saison: orangefarbene Schale mit kräftig roten Tönen, sehr saftiges rötliches Fruchtfleisch, rund bis oval, Durchschnittsgewicht 180 bis 200 g. Fast immer kernlos. Eine Nucellarselektion aus dem Jahr 1958 aus Acireale."
+          }
+        },
+        "V-77-3": {
+          "c": [],
+          "pr": "1,35 € al kg · box 15 kg 21,00 € · box 30 kg 42,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arancia a polpa bionda di grossa pezzatura, senza semi, con il caratteristico \"ombelico\" (navel in inglese) che racchiude un piccolo frutto gemello. Buccia spessa di un arancio intenso, peso medio 200-220 g, acidità bassa. Selezione risanata con microinnesto nel 1986 ad Acireale. In piena maturazione dà marmellate squisite.",
+            "en": "A large blond orange, seedless, with the characteristic navel that holds a small twin fruit. Thick, deep orange peel, average weight 200 to 220 g, low acidity. A selection cleaned by micrografting in 1986 in Acireale. When fully ripe it makes delicious marmalade.",
+            "de": "Eine große blonde Orange, kernlos, mit dem typischen \"Nabel\", der eine kleine Zwillingsfrucht umschließt. Dicke, kräftig orangefarbene Schale, Durchschnittsgewicht 200 bis 220 g, wenig Säure. Eine 1986 in Acireale durch Mikroveredelung gesundete Selektion. Vollreif ergibt sie köstliche Marmelade."
+          },
+          "a": {
+            "it": "A pezzi nell'insalata verde con sale, peperoncino, olio e un goccio di aceto di vino rosso.",
+            "en": "In pieces in a green salad with salt, chilli, oil and a dash of red wine vinegar.",
+            "de": "In Stücken im grünen Salat mit Salz, Chili, Öl und einem Schuss Rotweinessig."
+          }
+        },
+        "V-77-4": {
+          "c": [],
+          "pr": "1,35 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La Navel classica, a polpa bionda e di grossa pezzatura, senza semi e con il frutticino gemello all'interno. Buccia arancio, spessa, peso medio 200-230 g, acidità bassa. Selezione nucellare introdotta nel 1955 dalla Citrus Experimental Station di Riverside, in California.",
+            "en": "The classic Navel, blond-fleshed and large, seedless and with the small twin fruit inside. Thick orange peel, average weight 200 to 230 g, low acidity. A nucellar selection introduced in 1955 by the Citrus Experimental Station in Riverside, California.",
+            "de": "Die klassische Navel, mit blondem Fruchtfleisch und großem Kaliber, kernlos und mit der kleinen Zwillingsfrucht im Inneren. Dicke orangefarbene Schale, Durchschnittsgewicht 200 bis 230 g, wenig Säure. Eine 1955 von der Citrus Experimental Station in Riverside, Kalifornien, eingeführte Nucellarselektion."
+          }
+        },
+        "V-77-5": {
+          "c": [],
+          "pr": "1,35 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arancia bionda dolcissima, senza semi, dal gusto delicato e profumato e con acidità molto bassa.",
+            "en": "A very sweet blond orange, seedless, with a delicate, fragrant flavour and very low acidity.",
+            "de": "Eine sehr süße blonde Orange, kernlos, mit zartem, duftendem Geschmack und sehr wenig Säure."
+          }
+        },
+        "V-77-6": {
+          "c": [],
+          "pr": "1,40 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "L'arancia bionda tardiva che chiude la stagione: buccia arancio chiaro, polpa giallo arancio e resa in succo alta, peso medio 200-220 g, raramente con 1-2 semi. Selezione nucellare del 1995 di Acireale; si spedisce fresca ad aprile e maggio.",
+            "en": "The late blond orange that closes the season: pale orange peel, yellow-orange flesh and a high juice yield, average weight 200 to 220 g, rarely with 1 or 2 seeds. A 1995 nucellar selection from Acireale, shipped fresh in April and May.",
+            "de": "Die späte blonde Orange, die die Saison abschließt: hellorange Schale, gelborangenes Fruchtfleisch und hohe Saftausbeute, Durchschnittsgewicht 200 bis 220 g, selten mit 1 bis 2 Kernen. Eine Nucellarselektion von 1995 aus Acireale, frisch versandt im April und Mai."
+          }
+        },
+        "V-77-7": {
+          "c": [],
+          "pr": "1,10 € al kg · box 15 kg 15,75 € · box 30 kg 31,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arance bionde selezionate per la spremuta, succose e raccolte su ordinazione. Disponibili sfuse o in box da 15 e 30 kg, ideali per bar, hotel e ristoranti.",
+            "en": "Blond oranges selected for juicing, juicy and picked to order. Available loose or in 15 and 30 kg boxes, ideal for bars, hotels and restaurants.",
+            "de": "Blonde Orangen, ausgewählt zum Pressen, saftig und auf Bestellung geerntet. Lose oder in Kisten zu 15 und 30 kg, ideal für Bars, Hotels und Restaurants."
+          }
+        },
+        "V-77-8": {
+          "c": [],
+          "pr": "1,10 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Arance rosse di Sicilia selezionate per la spremuta: un succo dal colore intenso, raccolto su ordinazione.",
+            "en": "Sicilian blood oranges selected for juicing: deeply coloured juice, picked to order.",
+            "de": "Sizilianische Blutorangen, ausgewählt zum Pressen: tieffarbiger Saft, auf Bestellung geerntet."
+          }
+        },
+        "V-77-9": {
+          "c": [],
+          "pr": "1,50 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Le prime clementine della stagione, ibrido tra mandarino Carvalhais e satsuma Miho selezionato all'Università di Catania nel 1980. Buccia arancione facile da togliere, polpa dolce e ricca di succo, in genere senza semi. Più precoci dei mandarini e resistenti al freddo.",
+            "en": "The first clementines of the season, a hybrid of Carvalhais mandarin and Miho satsuma selected at the University of Catania in 1980. Easy-peel orange skin, sweet, juicy flesh, usually seedless. Earlier than mandarins and resistant to cold.",
+            "de": "Die ersten Clementinen der Saison, eine Kreuzung aus Carvalhais-Mandarine und Satsuma Miho, 1980 an der Universität Catania selektiert. Leicht zu schälende orange Schale, süßes, saftiges Fruchtfleisch, meist kernlos. Früher als Mandarinen und kälteresistent."
+          }
+        },
+        "V-77-10": {
+          "c": [],
+          "pr": "1,50 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Clementine dal nome del frate missionario Clemente Rodier, che le coltivò in Algeria. Frutti arancioni dalla buccia facile da togliere e polpa dolce e ricca di succo; fiori molto profumati e maturazione più precoce dei mandarini.",
+            "en": "Clementines named after the missionary friar Clément Rodier, who grew them in Algeria. Orange fruit with easy-peel skin and sweet, juicy flesh; highly fragrant blossoms and earlier ripening than mandarins.",
+            "de": "Clementinen, benannt nach dem Missionsbruder Clément Rodier, der sie in Algerien anbaute. Orange Früchte mit leicht zu schälender Schale und süßem, saftigem Fruchtfleisch; stark duftende Blüten und frühere Reife als Mandarinen."
+          }
+        },
+        "V-77-11": {
+          "c": [],
+          "pr": "1,50 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Ibrido tra clementina Monreal e arancia Tarocco, dal sapore zuccherino a metà strada tra i due. Buccia arancio intenso e lucida con pigmentazioni rossastre, polpa arancio screziata di rosso, consistenza piena e soda, senza semi. Peso medio 150 g.",
+            "en": "A hybrid of Monreal clementine and Tarocco orange, with a sugary flavour halfway between the two. Glossy deep orange peel with reddish tints, orange flesh streaked with red, full and firm, seedless. Average weight 150 g.",
+            "de": "Eine Kreuzung aus Clementine Monreal und Orange Tarocco mit süßem Geschmack zwischen beiden. Glänzende, kräftig orange Schale mit rötlichen Tönen, rot gesprenkeltes oranges Fruchtfleisch, voll und fest, kernlos. Durchschnittsgewicht 150 g."
+          }
+        },
+        "V-77-12": {
+          "c": [],
+          "pr": "1,50 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Incrocio tra tangelo Orlando e clementina, con buccia liscia arancio rosso intenso e un sapore particolare, ben bilanciato tra acidità e zuccheri. Peso medio 150 g, in genere senza semi.",
+            "en": "A cross between Orlando tangelo and clementine, with smooth, deep red-orange peel and a distinctive flavour, well balanced between acidity and sugar. Average weight 150 g, usually seedless.",
+            "de": "Eine Kreuzung aus Tangelo Orlando und Clementine, mit glatter, kräftig rotoranger Schale und besonderem Geschmack, ausgewogen zwischen Säure und Süße. Durchschnittsgewicht 150 g, meist kernlos."
+          }
+        },
+        "V-77-13": {
+          "c": [],
+          "pr": "1,30 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il mandarino tardivo siciliano: piccola sfera appiattita, buccia sottile e profumata facile da togliere, polpa arancio chiaro in spicchi piccoli e succosi. Ottimo fresco, apprezzato anche candito o in marmellata.",
+            "en": "The late Sicilian mandarin: a small flattened sphere, thin fragrant skin that peels easily, pale orange flesh in small juicy segments. Excellent fresh, also prized candied or as marmalade.",
+            "de": "Die späte sizilianische Mandarine: eine kleine abgeflachte Kugel, dünne, duftende, leicht zu schälende Schale, hellorangenes Fruchtfleisch in kleinen saftigen Spalten. Frisch hervorragend, auch kandiert oder als Marmelade geschätzt."
+          }
+        },
+        "V-77-14": {
+          "c": [],
+          "pr": "1,35 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Ibrido triploide tra mandarino Fortune e mandarino Avana, costituito dai ricercatori di Acireale. Buccia sottile a grana fine, polpa arancio intenso e zuccherina, senza semi; il sapore ricorda il mandarino Avana e matura dopo il Tardivo di Ciaculli, allungando la stagione fino ad aprile.",
+            "en": "A triploid hybrid of Fortune and Avana mandarins, bred by researchers in Acireale. Thin, fine-grained peel, deep orange, sugary flesh, seedless; its flavour recalls the Avana mandarin and it ripens after the Tardivo di Ciaculli, extending the season into April.",
+            "de": "Eine triploide Kreuzung aus den Mandarinen Fortune und Avana, gezüchtet von Forschern in Acireale. Dünne, feinporige Schale, kräftig oranges, süßes Fruchtfleisch, kernlos; der Geschmack erinnert an die Avana-Mandarine, sie reift nach der Tardivo di Ciaculli und verlängert die Saison bis April."
+          }
+        },
+        "V-77-15": {
+          "c": [],
+          "pr": "1,50 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Limoni siciliani dalla buccia giallo citrino, ricchi di oli essenziali concentrati nella scorza, polpa aspra e succosa. Frutti medio grossi, naturali e raccolti su ordinazione.",
+            "en": "Sicilian lemons with citrine-yellow peel, rich in essential oils concentrated in the zest, with tart, juicy flesh. Medium to large fruit, natural and picked to order.",
+            "de": "Sizilianische Zitronen mit zitronengelber Schale, reich an ätherischen Ölen in der Schale, mit saurem, saftigem Fruchtfleisch. Mittelgroße bis große Früchte, naturbelassen und auf Bestellung geerntet."
+          }
+        },
+        "V-77-16": {
+          "c": [],
+          "pr": "4,00 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Mandorle siciliane raccolte ad agosto e settembre, a mano e con le verghe, i lunghi bastoni flessibili della tradizione. Protagoniste della cucina siciliana, nel dolce come nel salato.",
+            "en": "Sicilian almonds harvested in August and September by hand and with verghe, the long flexible poles of tradition. A mainstay of Sicilian cooking, both sweet and savoury.",
+            "de": "Sizilianische Mandeln, im August und September von Hand und mit den traditionellen langen, biegsamen Stangen geerntet. Fester Bestandteil der sizilianischen Küche, süß wie herzhaft."
+          },
+          "a": {
+            "it": "Per pesto alla trapanese, confetti, biscotti, marzapane, latte e granita di mandorla.",
+            "en": "For pesto alla trapanese, sugared almonds, biscuits, marzipan, almond milk and almond granita.",
+            "de": "Für Pesto alla trapanese, Dragees, Gebäck, Marzipan, Mandelmilch und Mandelgranita."
+          }
+        },
+        "V-77-17": {
+          "c": [],
+          "pr": "23,00 € al kg",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Pistacchi crudi in guscio, non salati, per usarli al naturale in cucina e in pasticceria.",
+            "en": "Raw pistachios in the shell, unsalted, to use as they are in cooking and pastry.",
+            "de": "Rohe Pistazien in der Schale, ungesalzen, zur natürlichen Verwendung in Küche und Konditorei."
+          }
+        },
+        "V-77-18": {
+          "c": [
+            "Bio"
+          ],
+          "pr": "14,00 € al litro",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Olio biologico dai migliori uliveti di Grammichele, tra 450 e 550 metri di altitudine, da olive Nocellara Etnea raccolte a mano con l'aiuto di pettini ed estratte a freddo a ciclo continuo. Limpido e dorato, profumo netto di fruttato e foglia verde; un buon fruttato con sentori di erba e pomodoro verde e gradevoli note di amaro e piccante, armonico ed equilibrato.",
+            "en": "Organic oil from the best olive groves of Grammichele, at 450 to 550 metres, made from Nocellara Etnea olives hand picked with the help of combs and cold extracted in a continuous cycle. Clear and golden, with a clean fruity aroma of green leaf; good fruitiness with notes of grass and green tomato and pleasant bitterness and pungency, harmonious and balanced.",
+            "de": "Bio-Öl aus den besten Olivenhainen von Grammichele, auf 450 bis 550 Metern, aus Oliven der Sorte Nocellara Etnea, von Hand mit Hilfe von Kämmen gelesen und kontinuierlich kalt extrahiert. Klar und golden, mit reinem fruchtigem Duft nach grünem Blatt; gute Fruchtigkeit mit Noten von Gras und grüner Tomate, angenehm bitter und pikant, harmonisch und ausgewogen."
+          },
+          "a": {
+            "it": "A crudo su insalate, bruschette con aglio e peperoncino, primi al sugo rosso, verdure cotte e pizza.",
+            "en": "Raw on salads, bruschetta with garlic and chilli, pasta with tomato sauce, cooked vegetables and pizza.",
+            "de": "Roh auf Salaten, Bruschetta mit Knoblauch und Chili, Pasta mit Tomatensauce, gekochtem Gemüse und Pizza."
+          }
+        },
+        "V-77-19": {
+          "c": [],
+          "pr": "0,5 kg 12,00 € · 1 kg 20,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Pasticcini siciliani di pasta di mandorla preparati artigianalmente, decorati con ciliegie candite e mandorle sgusciate. Ingredienti: mandorle pelate, zucchero, amido di patate, uova, fruttosio e aromi alla mandorla.",
+            "en": "Handmade Sicilian almond paste pastries, decorated with candied cherries and shelled almonds. Ingredients: blanched almonds, sugar, potato starch, eggs, fructose and almond flavouring.",
+            "de": "Handgemachtes sizilianisches Mandelgebäck, verziert mit kandierten Kirschen und geschälten Mandeln. Zutaten: geschälte Mandeln, Zucker, Kartoffelstärke, Eier, Fruktose und Mandelaroma."
+          },
+          "a": {
+            "it": "Con il caffè, il tè o un vino dolce siciliano.",
+            "en": "With coffee, tea or a Sicilian dessert wine.",
+            "de": "Zu Kaffee, Tee oder einem sizilianischen Süßwein."
+          }
+        }
+      },
+      "fonti": [
+        "https://agrumidellasalute.com/",
+        "https://agrumidellasalute.com/chi-siamo",
+        "https://agrumidellasalute.com/catalogo/",
+        "https://agrumidellasalute.com/arance/",
+        "https://agrumidellasalute.com/altri-prodotti/",
+        "https://agrumidellasalute.com/dolci-artigianali/"
+      ]
+    },
+    {
+      "id": "V-78",
+      "n": "Bacca Spirits & Co.",
+      "cat": "liquori",
+      "reg": "Lombardia",
+      "city": "Vermezzo con Zelo (MI)",
+      "lat": 45.355,
+      "lng": 8.98,
+      "y": 2018,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Bacca Spirits è un'azienda artigianale lombarda, con sede a Vermezzo con Zelo alle porte di Milano, che dal 2018 produce e commercializza bevande alcoliche \"con amore\". Crede fortemente nel Made in Italy: la filiera e gli ingredienti delle sue produzioni sono italiani, con l'idea che più i prodotti italiani viaggiano all'estero, più ne beneficia tutto il Paese. Il primo prodotto è il RED Berry Gin, un gin dal profilo morbido nato dall'infusione naturale di pepe rosa, pensato per la mixology; la novità è Italian Bouquet, un liquore dal carattere mediterraneo.",
+        "en": "Bacca Spirits is an artisan company from Lombardy, based in Vermezzo con Zelo on the outskirts of Milan, which since 2018 has been producing and selling alcoholic drinks \"with love\". It firmly believes in Made in Italy: the supply chain and the ingredients of its products are Italian, in the conviction that the further Italian products travel abroad, the more the whole country benefits. Its first product is RED Berry Gin, a gin with a smooth profile born from a natural infusion of pink pepper and designed for mixology; the newcomer is Italian Bouquet, a liqueur with a Mediterranean character.",
+        "de": "Bacca Spirits ist ein handwerklicher Betrieb aus der Lombardei mit Sitz in Vermezzo con Zelo vor den Toren Mailands, der seit 2018 alkoholische Getränke \"mit Liebe\" herstellt und vertreibt. Das Unternehmen setzt voll auf Made in Italy: Lieferkette und Zutaten sind italienisch, in der Überzeugung, dass das ganze Land profitiert, je weiter italienische Produkte ins Ausland gelangen. Das erste Produkt ist der RED Berry Gin, ein weicher Gin aus der natürlichen Infusion von rosa Pfeffer, gedacht für die Mixologie; die Neuheit ist Italian Bouquet, ein Likör mit mediterranem Charakter."
+      },
+      "sub": [
+        {
+          "k": "gin",
+          "cat": "liquori",
+          "n": {
+            "it": "Gin",
+            "en": "Gin",
+            "de": "Gin"
+          }
+        },
+        {
+          "k": "liquori",
+          "cat": "liquori",
+          "n": {
+            "it": "Liquori",
+            "en": "Liqueurs",
+            "de": "Liköre"
+          }
+        }
+      ],
+      "p": [
+        [
+          "RED Berry Gin",
+          "bottiglia da 70 cl · 38% vol",
+          "gin"
+        ],
+        [
+          "Italian Bouquet, liquore mediterraneo",
+          "bottiglia",
+          "liquori"
+        ]
+      ],
+      "pd": {
+        "V-78-0": {
+          "c": [],
+          "d": {
+            "it": "Il primo prodotto di Bacca Spirits, ora con una nuova etichetta: un gin artigianale nato dall'infusione naturale di pepe rosa, la bacca che gli dà il nome. Limpido, senza coloranti né aromi aggiunti; al naso note intense e delicate di pepe rosa, al palato un tocco speziato, fresco e leggero. Con i suoi 38° è più morbido dei gin tradizionali.",
+            "en": "Bacca Spirits' first product, now with a new label: an artisan gin born from a natural infusion of pink pepper, the berry that gives it its name. Clear, with no added colourings or flavourings; intense yet delicate pink pepper on the nose, a spicy, fresh and light touch on the palate. At 38% it is smoother than traditional gins.",
+            "de": "Das erste Produkt von Bacca Spirits, jetzt mit neuem Etikett: ein handwerklicher Gin aus der natürlichen Infusion von rosa Pfeffer, der Beere, die ihm den Namen gibt. Klar, ohne zugesetzte Farb- oder Aromastoffe; in der Nase intensive und zugleich feine Noten von rosa Pfeffer, am Gaumen würzig, frisch und leicht. Mit 38% ist er weicher als klassische Gins."
+          },
+          "a": {
+            "it": "Pensato per la mixology, classica e sperimentale: valorizza il cocktail senza coprire gli altri ingredienti.",
+            "en": "Designed for mixology, both classic and experimental: it lifts a cocktail without masking the other ingredients.",
+            "de": "Für klassische und experimentelle Mixologie gedacht: Er hebt den Cocktail, ohne die anderen Zutaten zu überdecken."
+          }
+        },
+        "V-78-1": {
+          "c": [],
+          "d": {
+            "it": "La novità di Bacca Spirits: un liquore dal carattere mediterraneo, prodotto come tutta la gamma con filiera e ingredienti italiani.",
+            "en": "The newcomer from Bacca Spirits: a liqueur with a Mediterranean character, made like the whole range with an Italian supply chain and Italian ingredients.",
+            "de": "Die Neuheit von Bacca Spirits: ein Likör mit mediterranem Charakter, wie das ganze Sortiment mit italienischer Lieferkette und italienischen Zutaten hergestellt."
+          }
+        }
+      },
+      "fonti": [
+        "https://baccaspirits.com/",
+        "https://baccaspirits.com/prodotti",
+        "https://baccaspirits.com/valori",
+        "https://www.faire.com/product/p_jfs4te3y94"
+      ]
+    },
+    {
+      "id": "V-79",
+      "n": "Il Goloso Lucano",
+      "cat": "liquori",
+      "reg": "Basilicata",
+      "city": "San Chirico Raparo (PZ)",
+      "lat": 40.193,
+      "lng": 16.077,
+      "y": null,
+      "certs": [
+        "De.Co."
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Il Goloso Lucano è il liquorificio artigianale della famiglia di Caterina Gresia a San Chirico Raparo, borgo ai piedi del Monte Raparo, in provincia di Potenza. I suoi liquori sono figli di un'antica tradizione: l'usanza di raccogliere le erbe per farne digestivi nasce nei monasteri, con i monaci erboristi, e in questa terra la scuola è quella dei monaci basiliani. Le ricette si tramandano di generazione in generazione e si lavorano con ritmi artigianali, per dieci gusti dai colori e dai profumi della terra lucana: dalle creme al caffè, al cioccolato e alla liquirizia fino ai digestivi di nocino, rucola e alloro e ai liquori di ciliegia, lime e bergamotto. I prodotti hanno la De.Co., la Denominazione Comunale di \"La Città dei Basiliani\". Ogni gusto è disponibile in bottiglia da 500 ml e da 200 ml, con etichette personalizzabili per ricorrenze ed eventi.",
+        "en": "Il Goloso Lucano is the artisan liqueur maker of Caterina Gresia's family in San Chirico Raparo, a village at the foot of Monte Raparo, in the province of Potenza. Its liqueurs come from an ancient tradition: the custom of gathering herbs to make digestifs was born in monasteries, with herbalist monks, and in this land the school was that of the Basilian monks. The recipes have been handed down from generation to generation and are made at an artisan pace, for ten flavours with the colours and scents of Basilicata: from coffee, chocolate and liquorice creams to walnut, rocket and bay leaf digestifs and cherry, lime and bergamot liqueurs. The products carry the De.Co., the municipal designation of \"La Città dei Basiliani\". Every flavour comes in 500 ml and 200 ml bottles, with labels that can be personalised for celebrations and events.",
+        "de": "Il Goloso Lucano ist die handwerkliche Likörmanufaktur der Familie von Caterina Gresia in San Chirico Raparo, einem Dorf am Fuß des Monte Raparo in der Provinz Potenza. Die Liköre stammen aus einer alten Tradition: Der Brauch, Kräuter für Digestifs zu sammeln, entstand in den Klöstern bei den Kräutermönchen, und in dieser Gegend war es die Schule der basilianischen Mönche. Die Rezepte werden von Generation zu Generation weitergegeben und in handwerklichem Rhythmus verarbeitet, für zehn Sorten mit den Farben und Düften der Basilicata: von Cremes mit Kaffee, Schokolade und Lakritz über Digestifs aus grünen Walnüssen, Rucola und Lorbeer bis zu Likören aus Kirsche, Limette und Bergamotte. Die Produkte tragen die De.Co., die kommunale Herkunftsbezeichnung von \"La Città dei Basiliani\". Jede Sorte gibt es in Flaschen zu 500 ml und 200 ml, mit Etiketten, die sich für Feste und Events individuell gestalten lassen."
+      },
+      "sub": [
+        {
+          "k": "creme",
+          "cat": "liquori",
+          "n": {
+            "it": "Liquori cremosi",
+            "en": "Cream liqueurs",
+            "de": "Cremeliköre"
+          }
+        },
+        {
+          "k": "frutta",
+          "cat": "liquori",
+          "n": {
+            "it": "Liquori di frutta e agrumi",
+            "en": "Fruit and citrus liqueurs",
+            "de": "Frucht- und Zitrusliköre"
+          }
+        },
+        {
+          "k": "digestivi",
+          "cat": "liquori",
+          "n": {
+            "it": "Digestivi della tradizione",
+            "en": "Traditional digestifs",
+            "de": "Traditionelle Digestifs"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Goloso Lucano Caffè",
+          "bottiglia da 500 ml o 200 ml · 11% vol",
+          "creme"
+        ],
+        [
+          "Goloso Lucano Cioccolato",
+          "bottiglia da 500 ml o 200 ml · 11% vol",
+          "creme"
+        ],
+        [
+          "Goloso Lucano Cioccolato al Peperoncino",
+          "bottiglia da 500 ml o 200 ml · 11% vol",
+          "creme"
+        ],
+        [
+          "Goloso Lucano Liquirizia",
+          "bottiglia da 500 ml o 200 ml · 26% vol",
+          "creme"
+        ],
+        [
+          "Goloso Lucano Cherry",
+          "bottiglia da 500 ml o 200 ml · 25% vol",
+          "frutta"
+        ],
+        [
+          "Goloso Lucano Lime",
+          "bottiglia da 500 ml o 200 ml · 36,6% vol",
+          "frutta"
+        ],
+        [
+          "Goloso Lucano Bergamotto",
+          "bottiglia da 500 ml o 200 ml · 36,6% vol",
+          "frutta"
+        ],
+        [
+          "Goloso Lucano Nocino",
+          "bottiglia da 500 ml o 200 ml · 40% vol",
+          "digestivi"
+        ],
+        [
+          "Goloso Lucano Rucola",
+          "bottiglia da 500 ml o 200 ml · 37% vol",
+          "digestivi"
+        ],
+        [
+          "Goloso Lucano Alloro",
+          "bottiglia da 500 ml o 200 ml · 44,4% vol",
+          "digestivi"
+        ]
+      ],
+      "pd": {
+        "V-79-0": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 15,00 € · 200 ml 10,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Un liquore che ripercorre la tradizione meridionale del caffè napoletano unendola al calore dell'America Latina, preparato solo con caffè tostato di prima scelta. Morbido e avvolgente.",
+            "en": "A liqueur that follows the southern Italian tradition of Neapolitan coffee and blends it with the warmth of Latin America, made only with top-grade roasted coffee. Smooth and rounded.",
+            "de": "Ein Likör, der die süditalienische Tradition des neapolitanischen Kaffees mit der Wärme Lateinamerikas verbindet, hergestellt nur mit erstklassigem geröstetem Kaffee. Weich und rund."
+          },
+          "a": {
+            "it": "Freddo dopo cena o sul gelato alla crema.",
+            "en": "Chilled after dinner or over vanilla ice cream.",
+            "de": "Gekühlt nach dem Essen oder über Vanilleeis."
+          }
+        },
+        "V-79-1": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 14,00 € · 200 ml 10,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Bevanda spiritosa a base di cioccolato, densa e cremosa, con un'intensa sensazione di dolcezza.",
+            "en": "A chocolate-based spirit drink, thick and creamy, with an intense sweetness.",
+            "de": "Eine Spirituose auf Schokoladenbasis, dickflüssig und cremig, mit intensiver Süße."
+          },
+          "a": {
+            "it": "Da accompagnare con paste dolci e gelati.",
+            "en": "To pair with pastries and ice cream.",
+            "de": "Zu Gebäck und Eis."
+          }
+        },
+        "V-79-2": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 14,00 € · 200 ml 10,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il liquore al cioccolato in versione piccante: il gusto tradizionale del cioccolato incontra il peperoncino, che lascia un retrogusto caldo e unico. Per chi ama le novità.",
+            "en": "The chocolate liqueur in a spicy version: the classic taste of chocolate meets chilli, which leaves a warm and unique aftertaste. For those who love something new.",
+            "de": "Der Schokoladenlikör in pikanter Version: Der klassische Schokoladengeschmack trifft auf Chili, der einen warmen, einzigartigen Nachgeschmack hinterlässt. Für alle, die Neues lieben."
+          },
+          "a": {
+            "it": "Con dolci al cioccolato o come fine pasto originale.",
+            "en": "With chocolate desserts or as an unusual end to a meal.",
+            "de": "Zu Schokoladendesserts oder als originelles Finale eines Essens."
+          }
+        },
+        "V-79-3": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 15,00 € · 200 ml 10,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La liquirizia, radice tipica dell'Italia meridionale, lavorata artigianalmente in laboratorio per ottenere un liquore cremoso e vellutato.",
+            "en": "Liquorice, the root typical of southern Italy, worked by hand in the workshop to create a creamy, velvety liqueur.",
+            "de": "Lakritz, die typische Wurzel Süditaliens, handwerklich in der Manufaktur zu einem cremigen, samtigen Likör verarbeitet."
+          },
+          "a": {
+            "it": "Ghiacciato, come digestivo.",
+            "en": "Ice cold, as a digestif.",
+            "de": "Eiskalt als Digestif."
+          }
+        },
+        "V-79-4": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 15,00 € · 200 ml 10,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il liquore alle ciliegie della casa, frutto dell'amorevole dedizione della famiglia: elegante, raffinato e dolce, da assaporare con delicatezza.",
+            "en": "The house cherry liqueur, the fruit of the family's loving dedication: elegant, refined and sweet, to be sipped slowly.",
+            "de": "Der Kirschlikör des Hauses, Frucht der liebevollen Hingabe der Familie: elegant, fein und süß, zum langsamen Genießen."
+          },
+          "a": {
+            "it": "Con dolci, crostate e cioccolato fondente.",
+            "en": "With desserts, tarts and dark chocolate.",
+            "de": "Zu Desserts, Tartes und dunkler Schokolade."
+          }
+        },
+        "V-79-5": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 16,00 € · 200 ml 11,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Estivo, fresco, dolce e gioioso: un liquore al lime dal sapore intenso e dal profumo inconfondibile, perfetto per concludere un pasto.",
+            "en": "Summery, fresh, sweet and cheerful: a lime liqueur with an intense flavour and an unmistakable scent, perfect to end a meal.",
+            "de": "Sommerlich, frisch, süß und fröhlich: ein Limettenlikör mit intensivem Geschmack und unverwechselbarem Duft, perfekt zum Abschluss eines Essens."
+          },
+          "a": {
+            "it": "Servito ghiacciato.",
+            "en": "Served ice cold.",
+            "de": "Eiskalt serviert."
+          }
+        },
+        "V-79-6": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 16,00 € · 200 ml 11,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Dal bergamotto, l'agrume simbolo della Calabria, usato per intero dalla buccia alla polpa per catturarne il profumo e la fragranza unici.",
+            "en": "Made from bergamot, the citrus emblem of Calabria, used whole from peel to pulp to capture its unique scent and fragrance.",
+            "de": "Aus Bergamotte, der Symbol-Zitrusfrucht Kalabriens, ganz verwendet von der Schale bis zum Fruchtfleisch, um ihren einzigartigen Duft einzufangen."
+          },
+          "a": {
+            "it": "Da bere ghiacciato.",
+            "en": "To be drunk ice cold.",
+            "de": "Eiskalt zu trinken."
+          }
+        },
+        "V-79-7": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 15,50 € · 200 ml 11,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Prodotto con il mallo delle noci ancora acerbe secondo l'antica tradizione di San Giovanni: la raccolta avviene nella notte del 24 giugno e segue un lungo periodo di lavorazione. Per questo il Nocino si produce una volta all'anno, in un numero limitato di bottiglie.",
+            "en": "Made from the husks of still-unripe walnuts according to the ancient tradition of St John: they are gathered on the night of 24 June, followed by a long making process. That is why the Nocino is produced only once a year, in a limited number of bottles.",
+            "de": "Hergestellt aus den Schalen noch unreifer Walnüsse nach der alten Tradition des Johannistags: Sie werden in der Nacht zum 24. Juni gesammelt, danach folgt eine lange Verarbeitung. Deshalb entsteht der Nocino nur einmal im Jahr in begrenzter Flaschenzahl."
+          },
+          "a": {
+            "it": "Come digestivo a fine pasto.",
+            "en": "As an after-dinner digestif.",
+            "de": "Als Digestif nach dem Essen."
+          }
+        },
+        "V-79-8": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 15,50 € · 200 ml 11,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Un digestivo storico del Sud Italia che celebra gli antichi sapori di questa terra: la rucola dà un liquore dal gusto erbaceo e personale.",
+            "en": "A historic southern Italian digestif celebrating the old flavours of this land: rocket gives a liqueur with a herbal, distinctive taste.",
+            "de": "Ein traditioneller Digestif Süditaliens, der die alten Aromen dieser Gegend feiert: Rucola ergibt einen Likör mit kräuterigem, eigenständigem Geschmack."
+          },
+          "a": {
+            "it": "Freddo, a fine pasto.",
+            "en": "Chilled, after a meal.",
+            "de": "Gekühlt nach dem Essen."
+          }
+        },
+        "V-79-9": {
+          "c": [
+            "De.Co."
+          ],
+          "pr": "500 ml 15,50 € · 200 ml 11,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "L'alloro, il laurus nobilis sacro ad Apollo con cui si incoronavano i poeti, diventa un digestivo deciso e irresistibile, il più forte della gamma.",
+            "en": "Bay laurel, the laurus nobilis sacred to Apollo with which poets were crowned, becomes a bold and irresistible digestif, the strongest in the range.",
+            "de": "Lorbeer, der Apollon geweihte laurus nobilis, mit dem man Dichter krönte, wird zu einem kräftigen, unwiderstehlichen Digestif, dem stärksten des Sortiments."
+          },
+          "a": {
+            "it": "Un bicchierino dopo cena.",
+            "en": "A small glass after dinner.",
+            "de": "Ein Gläschen nach dem Essen."
+          }
+        }
+      },
+      "fonti": [
+        "http://www.ilgolosolucano.it/shop.html",
+        "http://www.ilgolosolucano.it/index.html"
+      ]
+    },
+    {
+      "id": "V-80",
+      "n": "Il Frutteto del Palù",
+      "cat": "conserve",
+      "cat2": "misti",
+      "reg": "Veneto",
+      "city": "Godega di Sant'Urbano (TV)",
+      "lat": 45.93,
+      "lng": 12.4,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Il Frutteto del Palù è un'azienda agricola di famiglia a Godega di Sant'Urbano, nella campagna trevigiana. Tutto è cominciato con un'idea semplice: piantare meli sulla terra del nonno. Tra quei giovani alberi è cresciuta anche la generazione di oggi, che ha scelto di dedicarsi alla frutta e alla verdura di qualità con un'agricoltura sostenibile, rispettosa dell'ambiente e delle piante. Il punto di forza è la filiera chiusa: ogni frutto e ogni ortaggio, dal momento della raccolta fino a quando diventa succo, confettura o conserva, viene lavorato interamente in azienda. I succhi sono pura frutta, spremuta a freddo e senza zuccheri aggiunti; le confetture extra hanno il 75% di frutta e zucchero di canna biologico; le conserve, dalla zucca in saor della tradizione veneziana al radicchio tardivo e agli asparagi bianchi, sono preparate senza conservanti. Completano la gamma il miele di acacia e millefiori.",
+        "en": "Il Frutteto del Palù is a family farm in Godega di Sant'Urbano, in the countryside around Treviso. It all began with a simple idea: planting apple trees on grandfather's land. Today's generation grew up among those young trees and chose to devote itself to quality fruit and vegetables through sustainable farming that respects the environment and the plants. Its strength is a closed supply chain: every fruit and vegetable, from harvest until it becomes juice, jam or preserve, is processed entirely on the farm. The juices are pure fruit, cold pressed with no added sugar; the extra jams contain 75% fruit and organic cane sugar; the preserves, from Venetian-style pumpkin in saor to late radicchio and white asparagus, are made without preservatives. Acacia and wildflower honey complete the range.",
+        "de": "Il Frutteto del Palù ist ein Familienbetrieb in Godega di Sant'Urbano, auf dem Land bei Treviso. Alles begann mit einer einfachen Idee: Apfelbäume auf dem Land des Großvaters zu pflanzen. Zwischen diesen jungen Bäumen ist die heutige Generation aufgewachsen, die sich für hochwertiges Obst und Gemüse und eine nachhaltige, umwelt- und pflanzenschonende Landwirtschaft entschieden hat. Die Stärke ist die geschlossene Kette: Jede Frucht und jedes Gemüse wird von der Ernte bis zum Saft, zur Konfitüre oder zur Konserve vollständig im Betrieb verarbeitet. Die Säfte sind reine Frucht, kalt gepresst und ohne Zuckerzusatz; die Extra-Konfitüren enthalten 75% Frucht und Bio-Rohrzucker; die Konserven, vom Kürbis in Saor nach venezianischer Tradition bis zum späten Radicchio und weißen Spargel, sind ohne Konservierungsstoffe. Akazien- und Blütenhonig runden das Sortiment ab."
+      },
+      "sub": [
+        {
+          "k": "confetture",
+          "cat": "conserve",
+          "n": {
+            "it": "Confetture extra",
+            "en": "Extra jams",
+            "de": "Extra-Konfitüren"
+          }
+        },
+        {
+          "k": "verdure",
+          "cat": "conserve",
+          "n": {
+            "it": "Conserve di verdura e creme",
+            "en": "Vegetable preserves and spreads",
+            "de": "Gemüsekonserven und Cremes"
+          }
+        },
+        {
+          "k": "succhi",
+          "cat": "misti",
+          "n": {
+            "it": "Succhi di frutta",
+            "en": "Fruit juices",
+            "de": "Fruchtsäfte"
+          }
+        },
+        {
+          "k": "miele",
+          "cat": "dolci",
+          "n": {
+            "it": "Miele",
+            "en": "Honey",
+            "de": "Honig"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Succo di mela al naturale",
+          "bottiglia da 0,5 l · bag in box da 2 l",
+          "succhi"
+        ],
+        [
+          "Succo di mela limpido",
+          "bottiglia da 0,5 l · bag in box da 3 l",
+          "succhi"
+        ],
+        [
+          "Succo di mela e kiwi",
+          "bottiglia da 0,5 l · bag in box da 3 l",
+          "succhi"
+        ],
+        [
+          "Confettura extra di fragola",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Confettura extra di albicocche",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Confettura extra di prugne",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Confettura extra di fichi",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Confettura extra di mela e arancia",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Confettura extra di mele e zenzero",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Confettura extra di mele e vaniglia",
+          "vasetto da 250 g",
+          "confetture"
+        ],
+        [
+          "Zucca in saor",
+          "vasetto da 300 g · sgocciolato 200 g",
+          "verdure"
+        ],
+        [
+          "Radicchio tardivo in agrodolce",
+          "vasetto da 300 g · sgocciolato 200 g",
+          "verdure"
+        ],
+        [
+          "Asparagi bianchi in agrodolce",
+          "vaso da 550 g · sgocciolato 340 g",
+          "verdure"
+        ],
+        [
+          "Giardiniera",
+          "vasetto da 300 g · sgocciolato 200 g",
+          "verdure"
+        ],
+        [
+          "Melanzane essiccate in agrodolce",
+          "vasetto da 300 g · sgocciolato 200 g",
+          "verdure"
+        ],
+        [
+          "Pomodorino essiccato sott'olio",
+          "vasetto da 220 g · sgocciolato 115 g",
+          "verdure"
+        ],
+        [
+          "Passata di pomodorino e basilico",
+          "confezione da 300 g",
+          "verdure"
+        ],
+        [
+          "Crema al radicchio tardivo",
+          "vasetto da 200 g",
+          "verdure"
+        ],
+        [
+          "Crema di asparagi verdi",
+          "vasetto da 200 g",
+          "verdure"
+        ],
+        [
+          "Miele di acacia",
+          "vasetto da 500 g",
+          "miele"
+        ],
+        [
+          "Miele millefiori",
+          "vasetto da 500 g",
+          "miele"
+        ]
+      ],
+      "pd": {
+        "V-80-0": {
+          "c": [],
+          "pr": "0,5 l 2,90 € · bag in box 2 l 7,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Solo mele dei frutteti di famiglia, spremute a freddo per conservare profumo, proprietà e un gusto genuino e leggermente dolce. Non filtrato, senza zuccheri aggiunti, coloranti o conservanti. Ingredienti: mele.",
+            "en": "Only apples from the family orchards, cold pressed to keep their aroma, nutrients and a genuine, lightly sweet taste. Unfiltered, with no added sugar, colourings or preservatives. Ingredients: apples.",
+            "de": "Nur Äpfel aus den familieneigenen Obstgärten, kalt gepresst, damit Duft, Inhaltsstoffe und ein ehrlicher, leicht süßer Geschmack erhalten bleiben. Naturtrüb, ohne Zuckerzusatz, Farb- oder Konservierungsstoffe. Zutaten: Äpfel."
+          }
+        },
+        "V-80-1": {
+          "c": [],
+          "pr": "0,5 l 2,90 € · bag in box 3 l 8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Succo dalle migliori mele dell'azienda, filtrato con cura per una bevanda limpida e dissetante. Senza zuccheri aggiunti, coloranti o conservanti; ottimo anche come base per cocktail analcolici. Ingredienti: mela.",
+            "en": "Juice from the farm's best apples, carefully filtered for a clear, refreshing drink. No added sugar, colourings or preservatives; also excellent as a base for alcohol-free cocktails. Ingredients: apple.",
+            "de": "Saft aus den besten Äpfeln des Hofs, sorgfältig gefiltert für ein klares, erfrischendes Getränk. Ohne Zuckerzusatz, Farb- oder Konservierungsstoffe; auch ideal als Basis für alkoholfreie Cocktails. Zutaten: Apfel."
+          }
+        },
+        "V-80-2": {
+          "c": [],
+          "pr": "0,5 l 2,90 € · bag in box 3 l 9,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La freschezza del kiwi incontra la dolcezza delle mele di casa, in un succo dal colore vivace e dal gusto originale. Senza zuccheri aggiunti né conservanti. Ingredienti: mela e kiwi.",
+            "en": "The freshness of kiwi meets the sweetness of the farm's apples in a brightly coloured juice with an original taste. No added sugar or preservatives. Ingredients: apple and kiwi.",
+            "de": "Die Frische der Kiwi trifft die Süße der hofeigenen Äpfel in einem farbenfrohen Saft mit originellem Geschmack. Ohne Zuckerzusatz und Konservierungsstoffe. Zutaten: Apfel und Kiwi."
+          }
+        },
+        "V-80-3": {
+          "c": [],
+          "pr": "8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Fragole dei campi di famiglia, raccolte al giusto grado di maturazione e cotte secondo l'antica ricetta di casa, con solo frutta e un pizzico di zucchero, senza conservanti. Ingredienti: fragole (75%), zucchero di canna biologico (25%), limone.",
+            "en": "Strawberries from the family fields, picked at just the right ripeness and cooked to the old family recipe with only fruit and a touch of sugar, without preservatives. Ingredients: strawberries (75%), organic cane sugar (25%), lemon.",
+            "de": "Erdbeeren von den familieneigenen Feldern, im richtigen Reifegrad geerntet und nach altem Familienrezept nur mit Frucht und etwas Zucker gekocht, ohne Konservierungsstoffe. Zutaten: Erdbeeren (75%), Bio-Rohrzucker (25%), Zitrone."
+          },
+          "a": {
+            "it": "A colazione, con formaggi freschi o nei dolci.",
+            "en": "At breakfast, with fresh cheeses or in desserts.",
+            "de": "Zum Frühstück, zu Frischkäse oder in Desserts."
+          }
+        },
+        "V-80-4": {
+          "c": [],
+          "pr": "6,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Solo albicocche succose e profumate per una confettura dal colore vivo e dal gusto dolce e leggermente acidulo. Ingredienti: albicocche (75%), zucchero di canna biologico (25%), limone.",
+            "en": "Only juicy, fragrant apricots for a brightly coloured jam with a sweet, slightly tangy taste. Ingredients: apricots (75%), organic cane sugar (25%), lemon.",
+            "de": "Nur saftige, duftende Aprikosen für eine leuchtende Konfitüre mit süßem, leicht säuerlichem Geschmack. Zutaten: Aprikosen (75%), Bio-Rohrzucker (25%), Zitrone."
+          },
+          "a": {
+            "it": "Per colazioni, torte e crostate, o al cucchiaio.",
+            "en": "For breakfast, cakes and tarts, or by the spoonful.",
+            "de": "Zum Frühstück, für Kuchen und Tartes oder pur vom Löffel."
+          }
+        },
+        "V-80-5": {
+          "c": [],
+          "pr": "6,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Le migliori prugne degli alberi di famiglia, lavorate artigianalmente per un gusto profondo e leggermente acidulo. Ingredienti: prugne (75%), zucchero di canna biologico (25%), limone.",
+            "en": "The best plums from the family trees, made by hand into a jam with a deep, slightly tangy taste. Ingredients: plums (75%), organic cane sugar (25%), lemon.",
+            "de": "Die besten Pflaumen von den eigenen Bäumen, handwerklich verarbeitet, mit tiefem, leicht säuerlichem Geschmack. Zutaten: Pflaumen (75%), Bio-Rohrzucker (25%), Zitrone."
+          },
+          "a": {
+            "it": "Su pane tostato e crêpes, o con arrosti.",
+            "en": "On toast and crêpes, or with roasts.",
+            "de": "Auf Toast und Crêpes oder zu Braten."
+          }
+        },
+        "V-80-6": {
+          "c": [],
+          "pr": "7,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Fichi maturi raccolti a mano e lavorati con delicatezza, per una confettura ricca e dal sapore mielato, senza conservanti. Ingredienti: fichi (75%), zucchero di canna biologico (25%), limone.",
+            "en": "Ripe figs, hand picked and gently processed into a rich jam with a honeyed flavour, without preservatives. Ingredients: figs (75%), organic cane sugar (25%), lemon.",
+            "de": "Reife, handgepflückte Feigen, schonend zu einer reichhaltigen Konfitüre mit honigartigem Geschmack verarbeitet, ohne Konservierungsstoffe. Zutaten: Feigen (75%), Bio-Rohrzucker (25%), Zitrone."
+          },
+          "a": {
+            "it": "Straordinaria con i formaggi erborinati.",
+            "en": "Outstanding with blue cheeses.",
+            "de": "Hervorragend zu Blauschimmelkäse."
+          }
+        },
+        "V-80-7": {
+          "c": [],
+          "pr": "6,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La dolcezza delle mele del Palù si sposa con la vivacità dell'arancia, per una confettura profumata ed equilibrata. Ingredienti: mele (65%), arancia (9%), zucchero di canna biologico (24%), scorzette di arancia.",
+            "en": "The sweetness of Palù apples meets the liveliness of orange in a fragrant, balanced jam. Ingredients: apples (65%), orange (9%), organic cane sugar (24%), orange peel.",
+            "de": "Die Süße der Palù-Äpfel verbindet sich mit der Lebendigkeit der Orange zu einer duftenden, ausgewogenen Konfitüre. Zutaten: Äpfel (65%), Orange (9%), Bio-Rohrzucker (24%), Orangenschale."
+          },
+          "a": {
+            "it": "Su pane tostato o in torte e biscotti.",
+            "en": "On toast or in cakes and biscuits.",
+            "de": "Auf Toast oder in Kuchen und Keksen."
+          }
+        },
+        "V-80-8": {
+          "c": [],
+          "pr": "6,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La dolcezza succosa delle mele di casa incontra la nota pungente e fresca dello zenzero, in un equilibrio aromatico sorprendente. Ingredienti: mele (75%), zucchero di canna biologico (24%), zenzero fresco, limone.",
+            "en": "The juicy sweetness of the farm's apples meets the fresh, pungent note of ginger in a surprising aromatic balance. Ingredients: apples (75%), organic cane sugar (24%), fresh ginger, lemon.",
+            "de": "Die saftige Süße der hofeigenen Äpfel trifft die frische, scharfe Note von Ingwer in einem überraschenden aromatischen Gleichgewicht. Zutaten: Äpfel (75%), Bio-Rohrzucker (24%), frischer Ingwer, Zitrone."
+          },
+          "a": {
+            "it": "Con formaggi stagionati, nei dolci o su pane integrale.",
+            "en": "With aged cheeses, in desserts or on wholemeal bread.",
+            "de": "Zu gereiftem Käse, in Desserts oder auf Vollkornbrot."
+          }
+        },
+        "V-80-9": {
+          "c": [],
+          "pr": "6,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Le mele dei frutteti di famiglia profumate con la bacca di vaniglia, per una confettura morbida e golosa. Ingredienti: mele (75%), zucchero di canna biologico (24%), bacca di vaniglia, limone.",
+            "en": "Apples from the family orchards scented with vanilla pod, for a soft, indulgent jam. Ingredients: apples (75%), organic cane sugar (24%), vanilla pod, lemon.",
+            "de": "Äpfel aus den familieneigenen Obstgärten, mit Vanilleschote aromatisiert, für eine weiche, verführerische Konfitüre. Zutaten: Äpfel (75%), Bio-Rohrzucker (24%), Vanilleschote, Zitrone."
+          },
+          "a": {
+            "it": "A colazione, con yogurt o per farcire crostate.",
+            "en": "At breakfast, with yoghurt or as a tart filling.",
+            "de": "Zum Frühstück, zu Joghurt oder als Tartefüllung."
+          }
+        },
+        "V-80-10": {
+          "c": [],
+          "pr": "8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Zucca tagliata finemente e marinata secondo l'antica ricetta veneziana del saor, con cipolla, aceto e uvetta, in equilibrio perfetto tra dolce e acidulo. Senza conservanti. Ingredienti: zucca, cipolle, olio extravergine di oliva, aceto di vino bianco, uva sultanina, zucchero di canna biologico.",
+            "en": "Finely sliced pumpkin marinated to the old Venetian saor recipe with onion, vinegar and raisins, perfectly balanced between sweet and sour. No preservatives. Ingredients: pumpkin, onions, extra virgin olive oil, white wine vinegar, sultanas, organic cane sugar.",
+            "de": "Fein geschnittener Kürbis, nach dem alten venezianischen Saor-Rezept mit Zwiebeln, Essig und Rosinen mariniert, perfekt zwischen süß und sauer. Ohne Konservierungsstoffe. Zutaten: Kürbis, Zwiebeln, natives Olivenöl extra, Weißweinessig, Sultaninen, Bio-Rohrzucker."
+          },
+          "a": {
+            "it": "Con pesce, formaggi freschi o da sola come antipasto.",
+            "en": "With fish, fresh cheeses or on its own as a starter.",
+            "de": "Zu Fisch, Frischkäse oder pur als Vorspeise."
+          }
+        },
+        "V-80-11": {
+          "c": [],
+          "pr": "10,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Una specialità del territorio trevigiano: radicchio tardivo raccolto quando sviluppa le sue note amare e croccanti, conservato in una marinatura agrodolce con pepe in grani e alloro. Ingredienti: radicchio tardivo, olio di girasole, sale, aceto bianco, zucchero di canna biologico, pepe in grani, alloro.",
+            "en": "A speciality of the Treviso area: late radicchio picked when it develops its crisp, bitter notes and preserved in a sweet-and-sour marinade with peppercorns and bay leaf. Ingredients: late radicchio, sunflower oil, salt, white vinegar, organic cane sugar, peppercorns, bay leaf.",
+            "de": "Eine Spezialität der Gegend um Treviso: später Radicchio, geerntet, wenn er seine knackigen, bitteren Noten entwickelt, eingelegt in einer süßsauren Marinade mit Pfefferkörnern und Lorbeer. Zutaten: später Radicchio, Sonnenblumenöl, Salz, Weißweinessig, Bio-Rohrzucker, Pfefferkörner, Lorbeer."
+          },
+          "a": {
+            "it": "Con carni, formaggi stagionati o nelle insalate.",
+            "en": "With meat, aged cheeses or in salads.",
+            "de": "Zu Fleisch, gereiftem Käse oder in Salaten."
+          }
+        },
+        "V-80-12": {
+          "c": [],
+          "pr": "14,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Asparagi bianchi raccolti a mano e lavorati subito, conservati in una marinatura agrodolce che ne esalta croccantezza e delicatezza. Ingredienti: asparagi bianchi, olio extravergine di oliva, olio di girasole, aceto, zucchero, sale, acqua.",
+            "en": "White asparagus, hand picked and processed immediately, preserved in a sweet-and-sour marinade that enhances its crunch and delicacy. Ingredients: white asparagus, extra virgin olive oil, sunflower oil, vinegar, sugar, salt, water.",
+            "de": "Weißer Spargel, von Hand gestochen und sofort verarbeitet, in einer süßsauren Marinade, die Biss und Feinheit betont. Zutaten: weißer Spargel, natives Olivenöl extra, Sonnenblumenöl, Essig, Zucker, Salz, Wasser."
+          },
+          "a": {
+            "it": "Antipasto raffinato, contorno per il pesce o nelle insalate primaverili.",
+            "en": "A refined starter, a side for fish or in spring salads.",
+            "de": "Feine Vorspeise, Beilage zu Fisch oder in Frühlingssalaten."
+          }
+        },
+        "V-80-13": {
+          "c": [],
+          "pr": "8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Le verdure più fresche e croccanti dei campi aziendali, finocchio, zucca, cavolfiore, peperone e fagiolini, in una marinatura agrodolce. Ingredienti: finocchio, zucca, cavolfiore, peperone, fagiolini, olio extravergine di oliva, aceto di vino bianco, zucchero di canna biologico.",
+            "en": "The freshest, crunchiest vegetables from the farm's fields, fennel, pumpkin, cauliflower, pepper and green beans, in a sweet-and-sour marinade. Ingredients: fennel, pumpkin, cauliflower, pepper, green beans, extra virgin olive oil, white wine vinegar, organic cane sugar.",
+            "de": "Das frischeste, knackigste Gemüse von den hofeigenen Feldern, Fenchel, Kürbis, Blumenkohl, Paprika und grüne Bohnen, in süßsaurer Marinade. Zutaten: Fenchel, Kürbis, Blumenkohl, Paprika, grüne Bohnen, natives Olivenöl extra, Weißweinessig, Bio-Rohrzucker."
+          },
+          "a": {
+            "it": "Con bolliti, carni fredde e taglieri di salumi e formaggi.",
+            "en": "With boiled meats, cold cuts and charcuterie and cheese boards.",
+            "de": "Zu Siedfleisch, kaltem Braten und Wurst- und Käseplatten."
+          }
+        },
+        "V-80-14": {
+          "c": [],
+          "pr": "9,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Melanzane selezionate, essiccate lentamente per concentrarne il sapore e poi marinate in agrodolce, tenere e avvolgenti. Senza conservanti. Ingredienti: melanzane, olio di girasole, zucchero di canna biologico, prezzemolo, aglio.",
+            "en": "Selected aubergines, slowly dried to concentrate their flavour and then marinated sweet and sour, tender and rich. No preservatives. Ingredients: aubergines, sunflower oil, organic cane sugar, parsley, garlic.",
+            "de": "Ausgewählte Auberginen, langsam getrocknet, um den Geschmack zu konzentrieren, dann süßsauer mariniert, zart und vollmundig. Ohne Konservierungsstoffe. Zutaten: Auberginen, Sonnenblumenöl, Bio-Rohrzucker, Petersilie, Knoblauch."
+          },
+          "a": {
+            "it": "Contorno, antipasto o nei panini e focacce.",
+            "en": "As a side dish, a starter or in sandwiches and focaccia.",
+            "de": "Als Beilage, Vorspeise oder in Panini und Focaccia."
+          }
+        },
+        "V-80-15": {
+          "c": [],
+          "pr": "8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Pomodorini raccolti al culmine della maturazione, essiccati lentamente per intensificarne il gusto e conservati sott'olio con origano e aglio. Ingredienti: pomodoro essiccato, olio di girasole, olio extravergine di oliva, origano, aglio.",
+            "en": "Cherry tomatoes picked at peak ripeness, slowly dried to intensify their flavour and preserved in oil with oregano and garlic. Ingredients: dried tomato, sunflower oil, extra virgin olive oil, oregano, garlic.",
+            "de": "Kirschtomaten, vollreif geerntet, langsam getrocknet, um den Geschmack zu intensivieren, und mit Oregano und Knoblauch in Öl eingelegt. Zutaten: getrocknete Tomaten, Sonnenblumenöl, natives Olivenöl extra, Oregano, Knoblauch."
+          },
+          "a": {
+            "it": "Su bruschette, nelle insalate, con la pasta o come antipasto.",
+            "en": "On bruschetta, in salads, with pasta or as a starter.",
+            "de": "Auf Bruschetta, in Salaten, zu Pasta oder als Vorspeise."
+          }
+        },
+        "V-80-16": {
+          "c": [],
+          "pr": "6,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Solo pomodorini rossi e maturi coltivati nei campi di famiglia e basilico appena raccolto, per una passata densa e vellutata, senza conservanti. Ingredienti: pomodorino, basilico, limone, sale.",
+            "en": "Only ripe red cherry tomatoes grown in the family fields and freshly picked basil, for a thick, velvety passata without preservatives. Ingredients: cherry tomato, basil, lemon, salt.",
+            "de": "Nur reife rote Kirschtomaten von den familieneigenen Feldern und frisch geernteter Basilikum, für eine dicke, samtige Passata ohne Konservierungsstoffe. Zutaten: Kirschtomate, Basilikum, Zitrone, Salz."
+          },
+          "a": {
+            "it": "Per sughi veloci, pasta e pizza.",
+            "en": "For quick sauces, pasta and pizza.",
+            "de": "Für schnelle Saucen, Pasta und Pizza."
+          }
+        },
+        "V-80-17": {
+          "c": [],
+          "pr": "8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema vellutata di radicchio tardivo, lavorata a freddo per preservarne sapore e profumo, senza conservanti né coloranti. Ingredienti: radicchio, olio extravergine di oliva, sale, succo di limone, zucchero di canna.",
+            "en": "A velvety late radicchio spread, cold processed to keep its flavour and aroma, with no preservatives or colourings. Ingredients: radicchio, extra virgin olive oil, salt, lemon juice, cane sugar.",
+            "de": "Samtige Creme aus spätem Radicchio, kalt verarbeitet, damit Geschmack und Duft erhalten bleiben, ohne Konservierungs- und Farbstoffe. Zutaten: Radicchio, natives Olivenöl extra, Salz, Zitronensaft, Rohrzucker."
+          },
+          "a": {
+            "it": "Con formaggi selezionati, per farcire tramezzini e focacce.",
+            "en": "With selected cheeses, or to fill sandwiches and focaccia.",
+            "de": "Zu ausgewähltem Käse oder als Füllung für Sandwiches und Focaccia."
+          }
+        },
+        "V-80-18": {
+          "c": [],
+          "pr": "8,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema intensa e vellutata di asparagi verdi freschi dei campi aziendali, senza conservanti. Ingredienti: asparagi verdi, cipolla, olio extravergine di oliva, limone, sale.",
+            "en": "An intense, velvety spread of fresh green asparagus from the farm's fields, without preservatives. Ingredients: green asparagus, onion, extra virgin olive oil, lemon, salt.",
+            "de": "Intensive, samtige Creme aus frischem grünem Spargel von den hofeigenen Feldern, ohne Konservierungsstoffe. Zutaten: grüner Spargel, Zwiebel, natives Olivenöl extra, Zitrone, Salz."
+          },
+          "a": {
+            "it": "Per tartine, toast e tramezzini, con carni bianche o pesce.",
+            "en": "For canapés, toast and sandwiches, with white meat or fish.",
+            "de": "Für Häppchen, Toast und Sandwiches, zu hellem Fleisch oder Fisch."
+          }
+        },
+        "V-80-19": {
+          "c": [],
+          "pr": "9,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Chiaro e trasparente, dal sapore dolce e delicato e dal leggero profumo floreale; resta liquido a lungo e non è pastorizzato, per conservare intatte le sue proprietà. Ingredienti: miele.",
+            "en": "Pale and clear, with a sweet, delicate taste and a light floral scent; it stays liquid for a long time and is not pasteurised, so its properties remain intact. Ingredients: honey.",
+            "de": "Hell und klar, mit süßem, zartem Geschmack und leichtem Blütenduft; bleibt lange flüssig und ist nicht pasteurisiert, damit seine Eigenschaften erhalten bleiben. Zutaten: Honig."
+          },
+          "a": {
+            "it": "Per dolcificare bevande, con yogurt, ricotta e formaggi freschi.",
+            "en": "To sweeten drinks, with yoghurt, ricotta and fresh cheeses.",
+            "de": "Zum Süßen von Getränken, zu Joghurt, Ricotta und Frischkäse."
+          }
+        },
+        "V-80-20": {
+          "c": [],
+          "pr": "9,90 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Lo specchio della biodiversità dei campi e dei boschi intorno all'azienda: il nettare di innumerevoli fiori, con gusto e aroma che cambiano leggermente con la stagione. Dolce e bilanciato. Ingredienti: miele.",
+            "en": "A mirror of the biodiversity of the fields and woods around the farm: the nectar of countless flowers, with taste and aroma that vary slightly with the season. Sweet and balanced. Ingredients: honey.",
+            "de": "Ein Spiegel der Vielfalt der Felder und Wälder rund um den Hof: der Nektar unzähliger Blüten, mit je nach Saison leicht wechselndem Geschmack und Aroma. Süß und ausgewogen. Zutaten: Honig."
+          },
+          "a": {
+            "it": "Sul pane a colazione, nelle tisane e in cucina.",
+            "en": "On bread at breakfast, in herbal teas and in cooking.",
+            "de": "Auf Brot zum Frühstück, in Kräutertees und in der Küche."
+          }
+        }
+      },
+      "fonti": [
+        "https://ilfruttetodelpalu.it/collections/tutti-i-prodotti",
+        "https://ilfruttetodelpalu.it/pages/chi-siamo",
+        "https://ilfruttetodelpalu.it/pages/contact"
+      ]
+    },
+    {
+      "id": "V-81",
+      "n": "La Gallinara Alassio",
+      "cat": "conserve",
+      "cat2": "olio",
+      "reg": "Liguria",
+      "city": "Villanova d'Albenga (SV)",
+      "lat": 44.047,
+      "lng": 8.144,
+      "y": 1986,
+      "certs": [
+        "ISO 9001"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "La Gallinara nasce nel 1986 come laboratorio artigianale di pesto nella Riviera delle Palme, tra Albenga e Alassio, e prende il nome dall'isola Gallinara, riserva naturale regionale dal 1989. Oggi è guidata da Marco, che ne ha raccolto il testimone e, con un reparto di ricerca e sviluppo, ha allargato la gamma a salse, creme e sughi che cercano il perfetto equilibrio tra sapore artigianale e produzione industriale. Le ricette partono dagli ingredienti della Liguria: il basilico, l'erba aromatica per eccellenza della regione, l'oliva taggiasca, diffusa nel Savonese dai monaci dell'abbazia di San Martino sull'isola Gallinara, e il limone, di cui si usa solo la buccia. Lo stabilimento di Villanova d'Albenga si estende su 2.000 mq coperti e 3.000 scoperti, con due linee di produzione e un sistema di qualità certificato ISO 9001; materie prime e prodotti finiti sono analizzati regolarmente. Le conserve La Gallinara sono già esportate in Europa e nel mondo, fino in Cina e Giappone.",
+        "en": "La Gallinara was founded in 1986 as an artisan pesto workshop on the Riviera delle Palme, between Albenga and Alassio, and takes its name from Gallinara island, a regional nature reserve since 1989. Today it is run by Marco, who took up the baton and, with a research and development team, widened the range to sauces, spreads and pasta sauces that seek the perfect balance between artisan flavour and industrial production. The recipes start from Ligurian ingredients: basil, the region's aromatic herb par excellence, the Taggiasca olive, spread through the Savona area by the monks of the abbey of San Martino on Gallinara island, and lemon, of which only the peel is used. The plant in Villanova d'Albenga covers 2,000 m² indoors and 3,000 m² outdoors, with two production lines and an ISO 9001 certified quality system; raw materials and finished products are tested regularly. La Gallinara preserves are already exported across Europe and the world, as far as China and Japan.",
+        "de": "La Gallinara entstand 1986 als handwerkliche Pesto-Manufaktur an der Riviera delle Palme zwischen Albenga und Alassio und ist nach der Insel Gallinara benannt, seit 1989 regionales Naturschutzgebiet. Heute führt Marco den Betrieb, der den Staffelstab übernommen und mit einer Forschungs- und Entwicklungsabteilung das Sortiment um Saucen, Cremes und Sugo erweitert hat, die das Gleichgewicht zwischen handwerklichem Geschmack und industrieller Fertigung suchen. Die Rezepte beginnen mit ligurischen Zutaten: Basilikum, dem Würzkraut der Region schlechthin, der Taggiasca-Olive, die von den Mönchen der Abtei San Martino auf der Insel Gallinara im Raum Savona verbreitet wurde, und der Zitrone, von der nur die Schale verwendet wird. Das Werk in Villanova d'Albenga umfasst 2.000 m² überdachte und 3.000 m² freie Fläche, zwei Produktionslinien und ein nach ISO 9001 zertifiziertes Qualitätssystem; Rohstoffe und Endprodukte werden regelmäßig analysiert. Die Konserven von La Gallinara werden bereits in Europa und weltweit exportiert, bis nach China und Japan."
+      },
+      "sub": [
+        {
+          "k": "pesti",
+          "cat": "conserve",
+          "n": {
+            "it": "Pesti",
+            "en": "Pesto sauces",
+            "de": "Pesto"
+          }
+        },
+        {
+          "k": "creme",
+          "cat": "conserve",
+          "n": {
+            "it": "Creme e paté",
+            "en": "Spreads and pâtés",
+            "de": "Cremes und Pasteten"
+          }
+        },
+        {
+          "k": "salse",
+          "cat": "conserve",
+          "n": {
+            "it": "Salse e sughi",
+            "en": "Sauces and pasta sauces",
+            "de": "Saucen und Sugo"
+          }
+        },
+        {
+          "k": "olive",
+          "cat": "conserve",
+          "n": {
+            "it": "Olive taggiasche e sott'oli",
+            "en": "Taggiasca olives and preserves in oil",
+            "de": "Taggiasca-Oliven und Eingelegtes"
+          }
+        },
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine di oliva",
+            "en": "Extra virgin olive oil",
+            "de": "Olivenöl extra vergine"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Pesto alla genovese",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto alla genovese, grandi formati",
+          "secchielli per la ristorazione",
+          "pesti"
+        ],
+        [
+          "Pesto genovese senza aglio",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto vegano",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto fresco",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto alla salvia",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto al limone",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto al pistacchio",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto rosa",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto rosso",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Pesto rosso vegano",
+          "vasetto in vetro",
+          "pesti"
+        ],
+        [
+          "Crema di oliva taggiasca",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di olive nere",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di olive verdi",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di olive nere e peperoncino",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di carciofi",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di funghi porcini",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di rucola",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di melanzane",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema di peperoni e paprika",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Crema all'aglio",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Bruschetta al pomodoro",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Bruschetta alle olive verdi e origano",
+          "vasetto in vetro",
+          "creme"
+        ],
+        [
+          "Sugo al basilico genovese DOP",
+          "vasetto in vetro",
+          "salse"
+        ],
+        [
+          "Sugo ligure alle olive taggiasche",
+          "vasetto in vetro",
+          "salse"
+        ],
+        [
+          "Salsa di noci",
+          "vasetto in vetro",
+          "salse"
+        ],
+        [
+          "Salsa verde all'aceto balsamico",
+          "vasetto in vetro",
+          "salse"
+        ],
+        [
+          "Salsa al curry",
+          "vasetto in vetro",
+          "salse"
+        ],
+        [
+          "Salsa del diavolo",
+          "vasetto in vetro",
+          "salse"
+        ],
+        [
+          "Olive taggiasche denocciolate",
+          "vasetto in vetro",
+          "olive"
+        ],
+        [
+          "Olive taggiasche in salamoia",
+          "vasetto in vetro",
+          "olive"
+        ],
+        [
+          "Pomodori secchi in olio extravergine",
+          "vasetto in vetro",
+          "olive"
+        ],
+        [
+          "Olio extravergine di oliva",
+          "bottiglia",
+          "evo"
+        ]
+      ],
+      "pd": {
+        "V-81-0": {
+          "c": [],
+          "d": {
+            "it": "Il prodotto da cui tutto è cominciato. Un gusto rimasto invariato dalla metà dell'Ottocento, legato alla qualità degli ingredienti, basilico, olio della Riviera Ligure, Parmigiano e Pecorino, aglio e pinoli, e al rispetto della ricetta originale, comparsa per la prima volta nel 1865 come \"battuto di aglio e basilico\".",
+            "en": "The product where it all began. A taste unchanged since the mid-19th century, built on quality ingredients, basil, Riviera Ligure olive oil, Parmigiano and Pecorino, garlic and pine nuts, and on the original recipe, first published in 1865 as a \"pounded garlic and basil\" sauce.",
+            "de": "Das Produkt, mit dem alles begann. Ein seit Mitte des 19. Jahrhunderts unveränderter Geschmack, der auf hochwertigen Zutaten beruht, Basilikum, Olivenöl der Riviera Ligure, Parmigiano und Pecorino, Knoblauch und Pinienkerne, und auf dem Originalrezept, 1865 erstmals als \"gehackter Knoblauch mit Basilikum\" veröffentlicht."
+          },
+          "a": {
+            "it": "Con linguine, burrata e pomodorini confit, o con linguine e asparagi.",
+            "en": "With linguine, burrata and confit cherry tomatoes, or with linguine and asparagus.",
+            "de": "Zu Linguine mit Burrata und confierten Kirschtomaten oder zu Linguine mit Spargel."
+          }
+        },
+        "V-81-1": {
+          "c": [],
+          "d": {
+            "it": "Il pesto alla genovese in confezioni per la ristorazione, preparato con basilico DOP, olio della Riviera Ligure, Parmigiano, Pecorino, aglio e pinoli secondo la ricetta originale.",
+            "en": "Genoese pesto in food-service packs, made with PDO basil, Riviera Ligure olive oil, Parmigiano, Pecorino, garlic and pine nuts to the original recipe.",
+            "de": "Pesto alla genovese in Gastronomie-Gebinden, mit Basilikum g.U., Olivenöl der Riviera Ligure, Parmigiano, Pecorino, Knoblauch und Pinienkernen nach dem Originalrezept."
+          },
+          "a": {
+            "it": "Amalgamato con un po' di acqua di cottura della pasta.",
+            "en": "Blended with a little of the pasta cooking water.",
+            "de": "Mit etwas Nudelkochwasser vermengt."
+          }
+        },
+        "V-81-2": {
+          "c": [],
+          "d": {
+            "it": "La ricetta del pesto genovese in versione senza aglio, per un gusto più delicato.",
+            "en": "The Genoese pesto recipe without garlic, for a gentler taste.",
+            "de": "Das Rezept des Pesto alla genovese ohne Knoblauch, für einen milderen Geschmack."
+          }
+        },
+        "V-81-3": {
+          "c": [],
+          "d": {
+            "it": "Il pesto al basilico in versione vegana, pensato per chi segue un'alimentazione vegetale.",
+            "en": "Basil pesto in a vegan version, for those who follow a plant-based diet.",
+            "de": "Basilikum-Pesto in veganer Version, für alle, die sich pflanzlich ernähren."
+          }
+        },
+        "V-81-4": {
+          "c": [],
+          "d": {
+            "it": "Il pesto al basilico della casa nella versione fresca.",
+            "en": "The house basil pesto in its fresh version.",
+            "de": "Das hauseigene Basilikum-Pesto in der frischen Version."
+          }
+        },
+        "V-81-5": {
+          "c": [],
+          "d": {
+            "it": "Una variante del pesto genovese con la salvia protagonista, dal sapore che non si dimentica facilmente.",
+            "en": "A variation on Genoese pesto with sage as the star, with a flavour that is not easily forgotten.",
+            "de": "Eine Variante des Pesto alla genovese mit Salbei in der Hauptrolle, mit einem Geschmack, den man nicht so schnell vergisst."
+          },
+          "a": {
+            "it": "Con tagliatelle al burro aromatizzate alla vodka o in un risotto con un pizzico di peperoncino.",
+            "en": "With buttered tagliatelle flavoured with vodka, or in a risotto with a pinch of chilli.",
+            "de": "Zu Butter-Tagliatelle mit einem Hauch Wodka oder im Risotto mit einer Prise Chili."
+          }
+        },
+        "V-81-6": {
+          "c": [],
+          "d": {
+            "it": "Un pesto profumato dagli agrumi della Riviera: del limone, coltivato qui grazie al microclima, si usa solo la buccia, per un sapore inconfondibile.",
+            "en": "A pesto scented with Riviera citrus: only the peel of the lemon, grown here thanks to the microclimate, is used, for an unmistakable flavour.",
+            "de": "Ein Pesto mit dem Duft der Riviera-Zitrusfrüchte: Von der Zitrone, die hier dank des Mikroklimas wächst, wird nur die Schale verwendet, für einen unverwechselbaren Geschmack."
+          }
+        },
+        "V-81-7": {
+          "c": [],
+          "d": {
+            "it": "Un pesto cremoso al pistacchio, versatile dalla bruschetta ai secondi di pesce.",
+            "en": "A creamy pistachio pesto, versatile from bruschetta to fish dishes.",
+            "de": "Ein cremiges Pistazien-Pesto, vielseitig von der Bruschetta bis zu Fischgerichten."
+          },
+          "a": {
+            "it": "Su pane abbrustolito con mortadella, in sfoglie ripiene di patate e ricotta, sotto il pesce spada con granella di pistacchi.",
+            "en": "On toasted bread with mortadella, in puff pastry with potato and ricotta, under swordfish with chopped pistachios.",
+            "de": "Auf geröstetem Brot mit Mortadella, in Blätterteig mit Kartoffeln und Ricotta, unter Schwertfisch mit gehackten Pistazien."
+          }
+        },
+        "V-81-8": {
+          "c": [],
+          "d": {
+            "it": "La soluzione sfiziosa per quando il tempo è poco o la fantasia manca: un pesto rosa pronto per condire la pasta.",
+            "en": "The tasty answer for when time is short or ideas run out: a pink pesto ready to dress pasta.",
+            "de": "Die schmackhafte Lösung, wenn die Zeit knapp ist oder die Ideen fehlen: ein rosa Pesto, fertig für die Pasta."
+          },
+          "a": {
+            "it": "Con le trenette e mollica di pane, o con fusilli, salmone e zucchine.",
+            "en": "With trenette and breadcrumbs, or with fusilli, salmon and courgettes.",
+            "de": "Zu Trenette mit Brotkrumen oder zu Fusilli mit Lachs und Zucchini."
+          }
+        },
+        "V-81-9": {
+          "c": [],
+          "d": {
+            "it": "Il pesto rosso della casa, per primi piatti e bruschette.",
+            "en": "The house red pesto, for pasta and bruschetta.",
+            "de": "Das rote Pesto des Hauses, für Pasta und Bruschetta."
+          }
+        },
+        "V-81-10": {
+          "c": [],
+          "d": {
+            "it": "La versione vegana del pesto rosso, per un'alimentazione vegetale.",
+            "en": "The vegan version of the red pesto, for a plant-based diet.",
+            "de": "Die vegane Version des roten Pestos, für eine pflanzliche Ernährung."
+          }
+        },
+        "V-81-11": {
+          "c": [],
+          "d": {
+            "it": "Crema di olive taggiasche, la varietà simbolo del Ponente ligure, diffusa nel Savonese dai monaci dell'abbazia di San Martino sull'isola Gallinara.",
+            "en": "A spread of Taggiasca olives, the emblematic variety of western Liguria, spread through the Savona area by the monks of the abbey of San Martino on Gallinara island.",
+            "de": "Eine Creme aus Taggiasca-Oliven, der Symbolsorte Westliguriens, die von den Mönchen der Abtei San Martino auf der Insel Gallinara im Raum Savona verbreitet wurde."
+          },
+          "a": {
+            "it": "In un panino con rucola e patate.",
+            "en": "In a sandwich with rocket and potatoes.",
+            "de": "Im Brötchen mit Rucola und Kartoffeln."
+          }
+        },
+        "V-81-12": {
+          "c": [],
+          "d": {
+            "it": "Crema spalmabile di olive nere, per crostini, tartine e panini.",
+            "en": "A spreadable black olive cream for crostini, canapés and sandwiches.",
+            "de": "Streichfähige Creme aus schwarzen Oliven für Crostini, Häppchen und Brötchen."
+          }
+        },
+        "V-81-13": {
+          "c": [],
+          "d": {
+            "it": "Crema spalmabile di olive verdi, per antipasti, aperitivi e panini.",
+            "en": "A spreadable green olive cream for starters, aperitifs and sandwiches.",
+            "de": "Streichfähige Creme aus grünen Oliven für Vorspeisen, Aperitifs und Brötchen."
+          }
+        },
+        "V-81-14": {
+          "c": [],
+          "d": {
+            "it": "Crema di olive nere con una nota piccante di peperoncino.",
+            "en": "A black olive spread with a spicy touch of chilli.",
+            "de": "Creme aus schwarzen Oliven mit einer scharfen Chilinote."
+          }
+        },
+        "V-81-15": {
+          "c": [],
+          "d": {
+            "it": "Crema di carciofi, uno degli ortaggi della tradizione ligure, per antipasti e secondi.",
+            "en": "An artichoke spread, one of the vegetables of Ligurian tradition, for starters and main courses.",
+            "de": "Artischockencreme, eines der traditionellen Gemüse Liguriens, für Vorspeisen und Hauptgerichte."
+          },
+          "a": {
+            "it": "Su tartine con salame e pomodori secchi, o sotto il tonno scottato.",
+            "en": "On canapés with salami and sun-dried tomatoes, or under seared tuna.",
+            "de": "Auf Häppchen mit Salami und getrockneten Tomaten oder unter kurz gebratenem Thunfisch."
+          }
+        },
+        "V-81-16": {
+          "c": [],
+          "d": {
+            "it": "Crema di funghi porcini dal gusto intenso, per crostoni, panini e primi.",
+            "en": "A porcini mushroom spread with an intense flavour, for crostoni, sandwiches and pasta.",
+            "de": "Steinpilzcreme mit intensivem Geschmack für Crostoni, Brötchen und Pasta."
+          },
+          "a": {
+            "it": "In un panino caldo con il taleggio.",
+            "en": "In a hot sandwich with Taleggio.",
+            "de": "Im warmen Brötchen mit Taleggio."
+          }
+        },
+        "V-81-17": {
+          "c": [],
+          "d": {
+            "it": "Crema di rucola dal gusto fresco e leggermente piccante, per condire la pasta o farcire panini.",
+            "en": "A rocket spread with a fresh, slightly peppery taste, for pasta or sandwiches.",
+            "de": "Rucolacreme mit frischem, leicht pikantem Geschmack, für Pasta oder Brötchen."
+          },
+          "a": {
+            "it": "Con spaghetti e cozze.",
+            "en": "With spaghetti and mussels.",
+            "de": "Zu Spaghetti mit Miesmuscheln."
+          }
+        },
+        "V-81-18": {
+          "c": [],
+          "d": {
+            "it": "Crema di melanzane, dal sapore mediterraneo, per primi di pesce, antipasti e panini.",
+            "en": "An aubergine spread with a Mediterranean flavour, for seafood pasta, starters and sandwiches.",
+            "de": "Auberginencreme mit mediterranem Geschmack für Pasta mit Fisch, Vorspeisen und Brötchen."
+          },
+          "a": {
+            "it": "Con tagliolini saltati in padella e cubetti di pesce spada.",
+            "en": "With pan-tossed tagliolini and diced swordfish.",
+            "de": "Zu in der Pfanne geschwenkten Tagliolini mit Schwertfischwürfeln."
+          }
+        },
+        "V-81-19": {
+          "c": [],
+          "d": {
+            "it": "Crema di peperoni arricchita dalla paprika, dolce e saporita.",
+            "en": "A pepper spread enriched with paprika, sweet and full of flavour.",
+            "de": "Paprikacreme mit Paprikapulver verfeinert, süß und würzig."
+          },
+          "a": {
+            "it": "In un panino con la feta.",
+            "en": "In a sandwich with feta.",
+            "de": "Im Brötchen mit Feta."
+          }
+        },
+        "V-81-20": {
+          "c": [],
+          "d": {
+            "it": "Crema all'aglio pronta all'uso, per insaporire bruschette, primi e secondi.",
+            "en": "A ready-to-use garlic cream to flavour bruschetta, pasta and main courses.",
+            "de": "Gebrauchsfertige Knoblauchcreme zum Würzen von Bruschetta, Pasta und Hauptgerichten."
+          }
+        },
+        "V-81-21": {
+          "c": [],
+          "d": {
+            "it": "Condimento al pomodoro pronto per la bruschetta.",
+            "en": "A ready tomato topping for bruschetta.",
+            "de": "Fertiger Tomatenaufstrich für Bruschetta."
+          },
+          "a": {
+            "it": "Non solo bruschette: anche crostini, salatini e grissini.",
+            "en": "Not only bruschetta: also crostini, savoury snacks and breadsticks.",
+            "de": "Nicht nur Bruschetta: auch Crostini, Salzgebäck und Grissini."
+          }
+        },
+        "V-81-22": {
+          "c": [],
+          "d": {
+            "it": "Condimento per bruschetta a base di olive verdi e origano.",
+            "en": "A bruschetta topping of green olives and oregano.",
+            "de": "Bruschetta-Aufstrich aus grünen Oliven und Oregano."
+          },
+          "a": {
+            "it": "Su bruschette, crostini, salatini e grissini.",
+            "en": "On bruschetta, crostini, savoury snacks and breadsticks.",
+            "de": "Auf Bruschetta, Crostini, Salzgebäck und Grissini."
+          }
+        },
+        "V-81-23": {
+          "c": [],
+          "d": {
+            "it": "Sugo pronto al basilico genovese DOP, per una pasta semplice e profumata.",
+            "en": "A ready pasta sauce with PDO Genoese basil, for a simple, fragrant dish.",
+            "de": "Fertiger Sugo mit Basilikum aus Genua g.U., für ein einfaches, duftendes Pastagericht."
+          },
+          "a": {
+            "it": "Scaldato, sugli spaghetti con un filo di olio extravergine di taggiasca, pecorino e basilico fresco.",
+            "en": "Warmed, over spaghetti with a drizzle of Taggiasca extra virgin olive oil, pecorino and fresh basil.",
+            "de": "Erwärmt zu Spaghetti mit etwas Taggiasca-Olivenöl, Pecorino und frischem Basilikum."
+          }
+        },
+        "V-81-24": {
+          "c": [],
+          "d": {
+            "it": "Sugo della tradizione ligure con olive taggiasche: gustoso, leggero e saporito.",
+            "en": "A traditional Ligurian sauce with Taggiasca olives: tasty, light and full of flavour.",
+            "de": "Traditioneller ligurischer Sugo mit Taggiasca-Oliven: schmackhaft, leicht und würzig."
+          },
+          "a": {
+            "it": "Con il merluzzo infarinato e cotto in padella con cipolle e capperi.",
+            "en": "With floured cod pan-cooked with onions and capers.",
+            "de": "Zu bemehltem Kabeljau, in der Pfanne mit Zwiebeln und Kapern gegart."
+          }
+        },
+        "V-81-25": {
+          "c": [],
+          "d": {
+            "it": "La salsa di noci della tradizione ligure.",
+            "en": "The walnut sauce of Ligurian tradition.",
+            "de": "Die Walnusssauce der ligurischen Tradition."
+          },
+          "a": {
+            "it": "Con i pansoti, accoppiata tipica ligure, o con le trofie alle castagne.",
+            "en": "With pansoti, a classic Ligurian pairing, or with chestnut trofie.",
+            "de": "Zu Pansoti, der klassischen ligurischen Kombination, oder zu Kastanien-Trofie."
+          }
+        },
+        "V-81-26": {
+          "c": [],
+          "d": {
+            "it": "Una salsa verde cremosissima, arrotondata dall'aceto balsamico.",
+            "en": "A very creamy green sauce, rounded with balsamic vinegar.",
+            "de": "Eine besonders cremige grüne Sauce, abgerundet mit Balsamessig."
+          },
+          "a": {
+            "it": "Con cappon magro, bolliti di carne o di pesce e cima alla genovese.",
+            "en": "With cappon magro, boiled meat or fish and cima alla genovese.",
+            "de": "Zu Cappon magro, Siedfleisch oder gekochtem Fisch und Cima alla genovese."
+          }
+        },
+        "V-81-27": {
+          "c": [],
+          "d": {
+            "it": "Un profumo orientale ormai di casa anche nella cucina italiana: salsa al curry pronta all'uso.",
+            "en": "An oriental aroma now at home in Italian cooking too: a ready-to-use curry sauce.",
+            "de": "Ein orientalischer Duft, der auch in der italienischen Küche zu Hause ist: gebrauchsfertige Currysauce."
+          },
+          "a": {
+            "it": "Per pollo al curry, cous cous con verdure o una zuppa di pesce.",
+            "en": "For chicken curry, couscous with vegetables or a fish soup.",
+            "de": "Für Hühnercurry, Couscous mit Gemüse oder eine Fischsuppe."
+          }
+        },
+        "V-81-28": {
+          "c": [],
+          "d": {
+            "it": "Salsa piccante pronta all'uso, per chi ama i sapori decisi.",
+            "en": "A ready-to-use spicy sauce for lovers of bold flavours.",
+            "de": "Gebrauchsfertige scharfe Sauce für Liebhaber kräftiger Aromen."
+          },
+          "a": {
+            "it": "Con spaghetti aglio e olio, la ricetta semplice e veloce di sempre.",
+            "en": "With spaghetti aglio e olio, the classic quick and simple recipe.",
+            "de": "Zu Spaghetti aglio e olio, dem einfachen, schnellen Klassiker."
+          }
+        },
+        "V-81-29": {
+          "c": [],
+          "d": {
+            "it": "Olive taggiasche già denocciolate, pronte per la cucina.",
+            "en": "Pitted Taggiasca olives, ready for the kitchen.",
+            "de": "Entsteinte Taggiasca-Oliven, küchenfertig."
+          },
+          "a": {
+            "it": "Nella sardenaira del Ponente ligure, nel coniglio alla ligure, nella focaccia e con i filetti di branzino.",
+            "en": "In the sardenaira of western Liguria, in Ligurian-style rabbit, in focaccia and with sea bass fillets.",
+            "de": "In der Sardenaira Westliguriens, im Kaninchen nach ligurischer Art, in Focaccia und zu Wolfsbarschfilets."
+          }
+        },
+        "V-81-30": {
+          "c": [],
+          "d": {
+            "it": "Olive taggiasche intere in salamoia, come da tradizione.",
+            "en": "Whole Taggiasca olives in brine, as tradition demands.",
+            "de": "Ganze Taggiasca-Oliven in Salzlake, nach Tradition."
+          },
+          "a": {
+            "it": "Per aperitivi, focacce e piatti di pesce alla ligure.",
+            "en": "For aperitifs, focaccia and Ligurian-style fish dishes.",
+            "de": "Für Aperitifs, Focaccia und Fischgerichte nach ligurischer Art."
+          }
+        },
+        "V-81-31": {
+          "c": [],
+          "d": {
+            "it": "Pomodori secchi conservati in olio extravergine di oliva.",
+            "en": "Sun-dried tomatoes preserved in extra virgin olive oil.",
+            "de": "Getrocknete Tomaten in nativem Olivenöl extra."
+          },
+          "a": {
+            "it": "In polpette di riso al forno, muffin salati o con il merluzzo all'origano.",
+            "en": "In baked rice balls, savoury muffins or with oregano cod.",
+            "de": "In gebackenen Reisbällchen, herzhaften Muffins oder zu Kabeljau mit Oregano."
+          }
+        },
+        "V-81-32": {
+          "c": [],
+          "d": {
+            "it": "L'olio extravergine di oliva della linea La Gallinara, per completare a crudo pesti, sughi e piatti della cucina ligure.",
+            "en": "The extra virgin olive oil of the La Gallinara range, to finish pesto, sauces and Ligurian dishes raw.",
+            "de": "Das native Olivenöl extra der Linie La Gallinara, roh zum Verfeinern von Pesto, Sugo und ligurischen Gerichten."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.lagallinara.it/it/conserve-alimentari",
+        "https://www.lagallinara.it/it/azienda",
+        "https://www.lagallinara.it/it/azienda/certificazioni",
+        "https://www.lagallinara.it/it/azienda/il-nostro-territorio",
+        "https://www.lagallinara.it/it/contatti"
+      ]
     }
   ],
   "IMG": {
@@ -31937,6 +34545,112 @@ window.VETRINE = {
     "prod-V-72-13": "https://files.supersite.aruba.it/media/38166_fbf4656fe9b5fa4ec0083e70cb79f9728f3186a2.jpeg/v1/w_800,h_0/b7d28ab7-2203-4182-a781-af0f4369e19a.jpeg",
     "prod-V-72-14": "https://files.supersite.aruba.it/media/38166_c07f45c9306a44cc72ea4a48f33056c7f3003dcc.jpeg/v1/w_800,h_0/8c168c25-6071-4f7d-800b-fc6ccc2d910d.jpg",
     "logo-V-73": "img/v73-logo.svg",
-    "prod-V-73-0": "img/v73-latta-5l.jpg"
+    "prod-V-73-0": "img/v73-latta-5l.jpg",
+    "logo-V-74": "https://as.assets-cdn.io/AMT6RcBfnduLdfP67RC9A64d",
+    "prod-V-74-0": "https://as.assets-cdn.io/JtGrAfCG8uyCprtNAXhkWg8D",
+    "prod-V-74-1": "https://as.assets-cdn.io/JD1beAk9koNFG7T6DTNogVUQ",
+    "prod-V-74-4": "https://as.assets-cdn.io/L8jZggLW28QKDGNWmrdeN2xY",
+    "prod-V-74-5": "https://as.assets-cdn.io/L3tmWcDbJd8dZsuGT3TawMCk",
+    "prod-V-74-6": "https://as.assets-cdn.io/AT9avhVs2fSFCh77KvQS1BCu",
+    "prod-V-74-7": "https://as.assets-cdn.io/3EaTJS7sNfs4MU7qfPCQpVJa",
+    "prod-V-74-8": "https://globaluserfiles.com/media/245799_d67dd158f9e0f10ccf7b95dd3c1a8d3c5eba44cd.jpeg/v1/w_800,h_0/dsc7214-modifica.jpeg",
+    "logo-V-75": "https://globaluserfiles.com/media/10267_98724732df09509378eb71774a108745e5cb32b0.jpeg/v1/x_580,y_20,w_759,h_462/lampus-logo.jpg",
+    "prod-V-75-0": "https://globaluserfiles.com/media/10267_a765d5f69818d0c3f97a5a62cf35810072d8a84f.jpeg/v1/w_800,h_0/lampus-classic.jpeg",
+    "prod-V-75-1": "https://globaluserfiles.com/media/10267_090b3f5947fb7454120f92b8caadf501384d4bcf.jpeg/v1/w_800,h_0/lampus-limited.jpeg",
+    "logo-V-76": "https://www.collineparagano.it/wp-content/uploads/2026/11/collineparagano-logo-01_512px.png",
+    "prod-V-76-0": "https://www.collineparagano.it/wp-content/uploads/2026/05/aglianico-lasco-2024-bottiglie.jpg",
+    "prod-V-76-1": "https://www.collineparagano.it/wp-content/uploads/2026/05/rosso-dell-appia-2025-bottiglie.jpg",
+    "prod-V-76-2": "https://www.collineparagano.it/wp-content/uploads/2026/05/rosato-dell-appia-2024-bottiglie.jpg",
+    "logo-V-77": "https://agrumidellasalute.com/wp-content/uploads/2020/09/cropped-logo-agrumi-della-salute.jpg",
+    "prod-V-77-0": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Arance-tarocco.jpg",
+    "prod-V-77-1": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Arance-moro.jpg",
+    "prod-V-77-2": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Arance-sanguinello.jpg",
+    "prod-V-77-3": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Arance-navelina.jpg",
+    "prod-V-77-4": "https://agrumidellasalute.com/wp-content/uploads/2020/09/arancio-washington-navel.jpg",
+    "prod-V-77-5": "https://agrumidellasalute.com/wp-content/uploads/2026/02/Aranci-Vaniglia.webp",
+    "prod-V-77-6": "https://agrumidellasalute.com/wp-content/uploads/2020/09/valencia-ovale.jpg",
+    "prod-V-77-7": "https://agrumidellasalute.com/wp-content/uploads/2020/09/arance.jpg",
+    "prod-V-77-8": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Arance-rosse.jpg",
+    "prod-V-77-9": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Clementine-primosole.jpg",
+    "prod-V-77-10": "https://agrumidellasalute.com/wp-content/uploads/2020/09/clementine-monreal.jpg",
+    "prod-V-77-11": "https://agrumidellasalute.com/wp-content/uploads/2020/09/MANDARINO-TACLE.jpg",
+    "prod-V-77-12": "https://agrumidellasalute.com/wp-content/uploads/2020/09/mandarino-nova.jpg",
+    "prod-V-77-13": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Manderino-tardivo-di-ciaculli.jpg",
+    "prod-V-77-14": "https://agrumidellasalute.com/wp-content/uploads/2020/09/mandarino-mandalate..jpg",
+    "prod-V-77-15": "https://agrumidellasalute.com/wp-content/uploads/2020/09/limoni-.jpg",
+    "prod-V-77-16": "https://agrumidellasalute.com/wp-content/uploads/2020/09/Mandorle-con-guscio.jpg",
+    "prod-V-77-17": "https://agrumidellasalute.com/wp-content/uploads/2026/10/pistacchio-crudo-agrumi-della-salute.webp",
+    "prod-V-77-18": "https://agrumidellasalute.com/wp-content/uploads/2020/09/olio-extravergine.jpg",
+    "prod-V-77-19": "https://agrumidellasalute.com/wp-content/uploads/2025/02/pasta-di-mandorle-agrumi-della-salute.webp",
+    "logo-V-78": "https://globaluserfiles.com/media/189053_eba62ade6b021385cc092f80d459177f847999f3.png/v1/w_600,h_0/bacca-logo.png",
+    "prod-V-78-0": "https://globaluserfiles.com/media/189053_2bd5966cd090a2733d48e0cedb9fc05fd759e591.gif",
+    "prod-V-78-1": "https://globaluserfiles.com/media/189053_0349726269064e826c88410387449847bd4d633c.jpeg/v1/w_800,h_0/italian-bouquet.jpg",
+    "logo-V-79": "img/v79-logo.jpg",
+    "prod-V-79-0": "img/v79-caffe.jpg",
+    "prod-V-79-1": "img/v79-cioccolato.jpg",
+    "prod-V-79-2": "img/v79-peperoncino.jpg",
+    "prod-V-79-3": "img/v79-liquirizia.jpg",
+    "prod-V-79-4": "img/v79-ciliegia.jpg",
+    "prod-V-79-5": "img/v79-lime.jpg",
+    "prod-V-79-6": "img/v79-bergamotto.jpg",
+    "prod-V-79-7": "img/v79-nocino.jpg",
+    "prod-V-79-8": "img/v79-rucola.jpg",
+    "prod-V-79-9": "img/v79-alloro.jpg",
+    "logo-V-80": "https://ilfruttetodelpalu.it/cdn/shop/files/FdP-logo-vettoriale.png?width=600",
+    "prod-V-80-0": "https://cdn.shopify.com/s/files/1/0690/4197/9656/files/25022026-25022026-DSC02984.jpg?width=800",
+    "prod-V-80-1": "https://cdn.shopify.com/s/files/1/0690/4197/9656/files/DSC06874-1929-Modifica.jpg?width=800",
+    "prod-V-80-2": "https://cdn.shopify.com/s/files/1/0690/4197/9656/files/25022026-DSC02989.jpg?width=800",
+    "prod-V-80-3": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-fragolail-frutteto-del-paluconfetture-extra-572827.jpg?width=800",
+    "prod-V-80-4": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-albicocche-102936.jpg?width=800",
+    "prod-V-80-5": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-prugne-712381.jpg?width=800",
+    "prod-V-80-6": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-fichiil-frutteto-del-palu-651847.jpg?width=800",
+    "prod-V-80-7": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-mela-e-arancia-301739.jpg?width=800",
+    "prod-V-80-8": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-mele-e-zenzero-320368.jpg?width=800",
+    "prod-V-80-9": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/confettura-extra-di-mele-e-vaniglia-595029.jpg?width=800",
+    "prod-V-80-10": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/zucca-in-saor-712297.jpg?width=800",
+    "prod-V-80-11": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/radicchio-tardivo-in-agrodolce-883812.jpg?width=800",
+    "prod-V-80-12": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/asparagi-bianchi-in-agrodolceil-frutteto-del-paluconserve-682390.jpg?width=800",
+    "prod-V-80-13": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/giardiniera-178877.jpg?width=800",
+    "prod-V-80-14": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/melanzane-essiccate-in-agrodolce-772256.jpg?width=800",
+    "prod-V-80-15": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/pomodorino-essiccato-sottoolio-139806.jpg?width=800",
+    "prod-V-80-16": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/passata-di-pomodorino-e-basilico-542131.jpg?width=800",
+    "prod-V-80-17": "https://cdn.shopify.com/s/files/1/0690/4197/9656/files/GBP8066.jpg?width=800",
+    "prod-V-80-18": "https://cdn.shopify.com/s/files/1/0690/4197/9656/files/DSC5159-Modifica.jpg?width=800",
+    "prod-V-80-19": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/miele-di-acacia-287060.jpg?width=800",
+    "prod-V-80-20": "https://cdn.shopify.com/s/files/1/0690/4197/9656/products/miele-di-millefiori-599115.jpg?width=800",
+    "logo-V-81": "https://www.lagallinara.it/templates/yootheme/cache/9c/la_gallinara_1-9c01a14b.png",
+    "prod-V-81-0": "https://www.lagallinara.it/templates/yootheme/cache/5d/pesto_alla_genovese_4-5d186047.jpeg",
+    "prod-V-81-1": "https://www.lagallinara.it/templates/yootheme/cache/f5/pesto_alla_genovese_grandi-f596f845.jpeg",
+    "prod-V-81-2": "https://www.lagallinara.it/templates/yootheme/cache/90/pesto_senza_aglio_1-90eecff3.jpeg",
+    "prod-V-81-3": "https://www.lagallinara.it/templates/yootheme/cache/ab/pesto_vegano-ab1a8af2.jpeg",
+    "prod-V-81-4": "https://www.lagallinara.it/templates/yootheme/cache/ff/pesto_fresco-ffcb9f63.jpeg",
+    "prod-V-81-5": "https://www.lagallinara.it/templates/yootheme/cache/58/pesto_alla_salvia-58f966b7.jpeg",
+    "prod-V-81-6": "https://www.lagallinara.it/templates/yootheme/cache/13/pesto_al_limone-13dda618.jpeg",
+    "prod-V-81-7": "https://www.lagallinara.it/templates/yootheme/cache/10/pesto_al_pistacchio-10c111f7.jpeg",
+    "prod-V-81-8": "https://www.lagallinara.it/templates/yootheme/cache/5d/pesto_rosa-5d422a5e.jpeg",
+    "prod-V-81-9": "https://www.lagallinara.it/templates/yootheme/cache/b9/pesto_rosso-b9adbadb.jpeg",
+    "prod-V-81-10": "https://www.lagallinara.it/templates/yootheme/cache/69/pesto_rosso_vegano-697f2017.jpeg",
+    "prod-V-81-11": "https://www.lagallinara.it/templates/yootheme/cache/a0/crema_oliva_taggasca-a001c045.jpeg",
+    "prod-V-81-12": "https://www.lagallinara.it/templates/yootheme/cache/fa/01_crema_olive_nere-fa726757.png",
+    "prod-V-81-13": "https://www.lagallinara.it/templates/yootheme/cache/28/01_crema_olive_verdi-280025af.png",
+    "prod-V-81-14": "https://www.lagallinara.it/templates/yootheme/cache/ba/01_crema_olive_nere_peperoncino-bab08a92.png",
+    "prod-V-81-15": "https://www.lagallinara.it/templates/yootheme/cache/f6/01_crema_carciofi-f6df58a1.png",
+    "prod-V-81-16": "https://www.lagallinara.it/templates/yootheme/cache/a3/crema_di_funghi_porcini-a386358e.jpeg",
+    "prod-V-81-17": "https://www.lagallinara.it/templates/yootheme/cache/56/crema_rucola-560ba10c.jpeg",
+    "prod-V-81-18": "https://www.lagallinara.it/templates/yootheme/cache/5a/crema_di_melanzane-5a3e2307.jpeg",
+    "prod-V-81-19": "https://www.lagallinara.it/templates/yootheme/cache/a8/01_crema_peperoni_paprika-a853287c.png",
+    "prod-V-81-20": "https://www.lagallinara.it/templates/yootheme/cache/fe/crema_aglio-fe6805cb.jpeg",
+    "prod-V-81-21": "https://www.lagallinara.it/templates/yootheme/cache/9f/bruschetta_al_pomodoro-9fdd8ba3.jpeg",
+    "prod-V-81-22": "https://www.lagallinara.it/templates/yootheme/cache/4c/bruschetta_alle_olive_verdi_origano-4cb7bbc7.jpeg",
+    "prod-V-81-23": "https://www.lagallinara.it/templates/yootheme/cache/c6/sugo_al_basilico_genovese-c6e7501b.jpeg",
+    "prod-V-81-24": "https://www.lagallinara.it/templates/yootheme/cache/be/sugo_ligure_alle_olive_taggiasche-bef5ff22.jpeg",
+    "prod-V-81-25": "https://www.lagallinara.it/templates/yootheme/cache/bd/salsa_di_noci-bd252547.jpeg",
+    "prod-V-81-26": "https://www.lagallinara.it/templates/yootheme/cache/28/salsa_verde_aceto_balsamico-2845d98a.jpeg",
+    "prod-V-81-27": "https://www.lagallinara.it/templates/yootheme/cache/4e/salsa_al_curry-4e083127.jpeg",
+    "prod-V-81-28": "https://www.lagallinara.it/templates/yootheme/cache/10/salsa_del_diavolo-10c4c71c.jpeg",
+    "prod-V-81-29": "https://www.lagallinara.it/templates/yootheme/cache/f8/olive_taggiasche_denocciolate-f84d1265.jpeg",
+    "prod-V-81-30": "https://www.lagallinara.it/templates/yootheme/cache/cc/olive_taggiasche_in_salamoia-cc343279.jpeg",
+    "prod-V-81-31": "https://www.lagallinara.it/templates/yootheme/cache/82/pesto_pomodori_secchi_1-825ed95c.jpeg",
+    "prod-V-81-32": "https://www.lagallinara.it/templates/yootheme/cache/9c/olio_di_oliva-9c13ed14.jpeg"
   }
 };
