@@ -31589,7 +31589,7 @@ window.VETRINE = {
       "city": "Vermezzo con Zelo (MI)",
       "lat": 45.355,
       "lng": 8.98,
-      "y": 2018,
+      "y": 2022,
       "certs": [],
       "exp": [],
       "lg": [
@@ -31598,9 +31598,9 @@ window.VETRINE = {
       "moq": null,
       "logoBg": "#ffffff",
       "d": {
-        "it": "Bacca Spirits è un'azienda artigianale lombarda, con sede a Vermezzo con Zelo alle porte di Milano, che dal 2018 produce e commercializza bevande alcoliche \"con amore\". Crede fortemente nel Made in Italy: la filiera e gli ingredienti delle sue produzioni sono italiani, con l'idea che più i prodotti italiani viaggiano all'estero, più ne beneficia tutto il Paese. Il primo prodotto è il RED Berry Gin, un gin dal profilo morbido nato dall'infusione naturale di pepe rosa, pensato per la mixology; la novità è Italian Bouquet, un liquore dal carattere mediterraneo.",
-        "en": "Bacca Spirits is an artisan company from Lombardy, based in Vermezzo con Zelo on the outskirts of Milan, which since 2018 has been producing and selling alcoholic drinks \"with love\". It firmly believes in Made in Italy: the supply chain and the ingredients of its products are Italian, in the conviction that the further Italian products travel abroad, the more the whole country benefits. Its first product is RED Berry Gin, a gin with a smooth profile born from a natural infusion of pink pepper and designed for mixology; the newcomer is Italian Bouquet, a liqueur with a Mediterranean character.",
-        "de": "Bacca Spirits ist ein handwerklicher Betrieb aus der Lombardei mit Sitz in Vermezzo con Zelo vor den Toren Mailands, der seit 2018 alkoholische Getränke \"mit Liebe\" herstellt und vertreibt. Das Unternehmen setzt voll auf Made in Italy: Lieferkette und Zutaten sind italienisch, in der Überzeugung, dass das ganze Land profitiert, je weiter italienische Produkte ins Ausland gelangen. Das erste Produkt ist der RED Berry Gin, ein weicher Gin aus der natürlichen Infusion von rosa Pfeffer, gedacht für die Mixologie; die Neuheit ist Italian Bouquet, ein Likör mit mediterranem Charakter."
+        "it": "Bacca Spirits & Co. è stata fondata nel 2022 da Lorenzo e Oliver Jack con l'intento di produrre bevande alcoliche artigianali di qualità. L'azienda ha sede a Vermezzo con Zelo, alle porte di Milano, e utilizza solo ingredienti del territorio italiano, valorizzandoli con ricette semplici ma già apprezzate da molti. Crede fortemente nel Made in Italy: più i prodotti italiani viaggiano all'estero, più ne beneficia tutto il Paese. Aroma e sapore incontrano il gusto di una vasta gamma di consumatori e si distinguono sul mercato per l'equilibrio delle essenze. La gamma comprende RED Berry, gin al pepe rosa prodotto a Brescia, e Italian Bouquet, liquore a base di tè, sambuco e bergamotto prodotto a Cafasse (TO). Dal 2023, con il servizio Design Your Bacca, l'azienda personalizza le proprie bottiglie con il marchio di locali e attività: oltre 30 collaborazioni concluse e un tasso di riordino del 75%.",
+        "en": "Bacca Spirits & Co. was founded in 2022 by Lorenzo and Oliver Jack with the aim of producing quality artisan alcoholic drinks. The company is based in Vermezzo con Zelo, on the outskirts of Milan, and uses only ingredients from Italy, bringing them out through simple recipes that many people already love. It firmly believes in Made in Italy: the further Italian products travel abroad, the more the whole country benefits. Its aromas and flavours appeal to a wide range of consumers and stand out on the market for the balance of their botanicals. The range includes RED Berry, a pink pepper gin made in Brescia, and Italian Bouquet, a liqueur of tea, elderflower and bergamot made in Cafasse (Turin). Since 2023, through its Design Your Bacca service, the company has been customising its bottles with the brand of bars, restaurants and businesses: more than 30 completed collaborations and a 75% reorder rate.",
+        "de": "Bacca Spirits & Co. wurde 2022 von Lorenzo und Oliver Jack gegründet, um hochwertige handwerkliche alkoholische Getränke herzustellen. Das Unternehmen hat seinen Sitz in Vermezzo con Zelo vor den Toren Mailands und verwendet ausschließlich Zutaten aus Italien, die es mit einfachen, bereits vielfach geschätzten Rezepturen zur Geltung bringt. Es setzt voll auf Made in Italy: Je weiter italienische Produkte ins Ausland gelangen, desto mehr profitiert das ganze Land. Aroma und Geschmack sprechen ein breites Publikum an und heben sich durch die Ausgewogenheit der Essenzen vom Markt ab. Das Sortiment umfasst RED Berry, einen Gin mit rosa Pfeffer aus Brescia, und Italian Bouquet, einen Likör aus Tee, Holunderblüten und Bergamotte aus Cafasse (Turin). Seit 2023 personalisiert das Unternehmen mit dem Service Design Your Bacca seine Flaschen mit der Marke von Lokalen und Betrieben: über 30 abgeschlossene Kooperationen und eine Wiederbestellquote von 75%."
       },
       "sub": [
         {
@@ -31620,6 +31620,15 @@ window.VETRINE = {
             "en": "Liqueurs",
             "de": "Liköre"
           }
+        },
+        {
+          "k": "personalizzazione",
+          "cat": "liquori",
+          "n": {
+            "it": "Personalizzazione etichetta",
+            "en": "Custom labels",
+            "de": "Individuelle Etiketten"
+          }
         }
       ],
       "p": [
@@ -31629,18 +31638,23 @@ window.VETRINE = {
           "gin"
         ],
         [
-          "Italian Bouquet, liquore mediterraneo",
-          "bottiglia",
+          "Italian Bouquet, liquore al gusto d'Italia",
+          "bottiglia da 70 cl · 23% vol",
           "liquori"
+        ],
+        [
+          "Design Your Bacca: le bottiglie con il vostro logo",
+          "etichetta personalizzata · RED Berry o Italian Bouquet",
+          "personalizzazione"
         ]
       ],
       "pd": {
         "V-78-0": {
           "c": [],
           "d": {
-            "it": "Il primo prodotto di Bacca Spirits, ora con una nuova etichetta: un gin artigianale nato dall'infusione naturale di pepe rosa, la bacca che gli dà il nome. Limpido, senza coloranti né aromi aggiunti; al naso note intense e delicate di pepe rosa, al palato un tocco speziato, fresco e leggero. Con i suoi 38° è più morbido dei gin tradizionali.",
-            "en": "Bacca Spirits' first product, now with a new label: an artisan gin born from a natural infusion of pink pepper, the berry that gives it its name. Clear, with no added colourings or flavourings; intense yet delicate pink pepper on the nose, a spicy, fresh and light touch on the palate. At 38% it is smoother than traditional gins.",
-            "de": "Das erste Produkt von Bacca Spirits, jetzt mit neuem Etikett: ein handwerklicher Gin aus der natürlichen Infusion von rosa Pfeffer, der Beere, die ihm den Namen gibt. Klar, ohne zugesetzte Farb- oder Aromastoffe; in der Nase intensive und zugleich feine Noten von rosa Pfeffer, am Gaumen würzig, frisch und leicht. Mit 38% ist er weicher als klassische Gins."
+            "it": "Il primo prodotto di Bacca Spirits: un gin artigianale nato dall'infusione naturale di pepe rosa, la bacca che gli dà il nome. Limpido, senza coloranti né aromi aggiunti; al naso note intense e delicate di pepe rosa, al palato un tocco speziato, fresco e leggero. Fresco e beverino, è adatto a tutti, anche a un pubblico giovane e femminile: il suo gusto non stanca e con i suoi 38° è più morbido dei gin tradizionali. Prodotto a Brescia. L'etichetta è stampata con una vernice che reagisce alla luce UV, e il trittico di etichette artistiche è realizzato in collaborazione con lo street artist SIB.",
+            "en": "Bacca Spirits' first product: an artisan gin born from a natural infusion of pink pepper, the berry that gives it its name. Clear, with no added colourings or flavourings; intense yet delicate pink pepper on the nose, a spicy, fresh and light touch on the palate. Fresh and easy to drink, it suits everyone, including a younger and female audience: its taste never tires and at 38% it is smoother than traditional gins. Made in Brescia. The label is printed with an ink that reacts to UV light, and the triptych of art labels was created with street artist SIB.",
+            "de": "Das erste Produkt von Bacca Spirits: ein handwerklicher Gin aus der natürlichen Infusion von rosa Pfeffer, der Beere, die ihm den Namen gibt. Klar, ohne zugesetzte Farb- oder Aromastoffe; in der Nase intensive und zugleich feine Noten von rosa Pfeffer, am Gaumen würzig, frisch und leicht. Frisch und süffig, passt er zu allen, auch zu einem jungen und weiblichen Publikum: Sein Geschmack ermüdet nicht, und mit 38% ist er weicher als klassische Gins. Hergestellt in Brescia. Das Etikett ist mit einer UV-reaktiven Farbe gedruckt, das Triptychon der Kunstetiketten entstand gemeinsam mit dem Street Artist SIB."
           },
           "a": {
             "it": "Pensato per la mixology, classica e sperimentale: valorizza il cocktail senza coprire gli altri ingredienti.",
@@ -31651,17 +31665,160 @@ window.VETRINE = {
         "V-78-1": {
           "c": [],
           "d": {
-            "it": "La novità di Bacca Spirits: un liquore dal carattere mediterraneo, prodotto come tutta la gamma con filiera e ingredienti italiani.",
-            "en": "The newcomer from Bacca Spirits: a liqueur with a Mediterranean character, made like the whole range with an Italian supply chain and Italian ingredients.",
-            "de": "Die Neuheit von Bacca Spirits: ein Likör mit mediterranem Charakter, wie das ganze Sortiment mit italienischer Lieferkette und italienischen Zutaten hergestellt."
+            "it": "Liquore a base di estratto di foglie di tè, fiori di sambuco e scorza di bergamotto, prodotto a Cafasse (TO). Il suo gusto equilibrato lo fa apprezzare dalla maggior parte dei clienti. Ingredienti: acqua, alcol etilico, zucchero, aromi naturali. La bottiglia è in vetro 100% riciclato PCR e il tappo è in carbone attivo e sughero naturale, riciclabile.",
+            "en": "A liqueur made from tea leaf extract, elderflowers and bergamot zest, produced in Cafasse (Turin). Its balanced taste makes it a favourite with most customers. Ingredients: water, ethyl alcohol, sugar, natural flavourings. The bottle is made of 100% recycled PCR glass and the stopper of activated carbon and natural, recyclable cork.",
+            "de": "Likör aus Teeblätterextrakt, Holunderblüten und Bergamottenschale, hergestellt in Cafasse (Turin). Sein ausgewogener Geschmack kommt bei den meisten Gästen gut an. Zutaten: Wasser, Ethylalkohol, Zucker, natürliche Aromen. Die Flasche besteht zu 100% aus recyceltem PCR-Glas, der Verschluss aus Aktivkohle und natürlichem, recycelbarem Kork."
+          },
+          "a": {
+            "it": "Gradevole come dopopasto e valore aggiunto in miscelazione: accompagna e valorizza ogni preparazione.",
+            "en": "A pleasant after-dinner drink and an asset in mixing: it complements and enhances every preparation.",
+            "de": "Angenehm als Digestif und ein Mehrwert in der Mixologie: Er begleitet und veredelt jede Zubereitung."
+          }
+        },
+        "V-78-2": {
+          "c": [],
+          "d": {
+            "it": "Con il servizio Design Your Bacca, RED Berry e Italian Bouquet si vestono con le grafiche e le informazioni del vostro locale o della vostra attività: l'etichetta personalizzata viene stampata e applicata da Bacca Spirits. Il pacchetto comprende 30 bottiglie a scelta tra i due prodotti, un evento di presentazione con live painting nel locale, un cartello e 30 flyer da tavolo che raccontano la collaborazione. Dal 2023 oltre 30 collaborazioni concluse, con un tasso di riordino del 75%.",
+            "en": "With the Design Your Bacca service, RED Berry and Italian Bouquet are dressed in the artwork and details of your bar, restaurant or business: Bacca Spirits prints and applies the custom label. The package includes 30 bottles of either product, a launch event with live painting at your venue, and a table sign plus 30 table flyers explaining the collaboration. Since 2023, more than 30 completed collaborations with a 75% reorder rate.",
+            "de": "Mit dem Service Design Your Bacca erhalten RED Berry und Italian Bouquet die Grafiken und Angaben Ihres Lokals oder Betriebs: Bacca Spirits druckt das individuelle Etikett und bringt es an. Das Paket umfasst 30 Flaschen nach Wahl aus beiden Produkten, ein Präsentationsevent mit Live Painting im Lokal sowie einen Tischaufsteller und 30 Tischflyer zur Kooperation. Seit 2023 über 30 abgeschlossene Kooperationen mit einer Wiederbestellquote von 75%."
+          },
+          "a": {
+            "it": "Pensato per bar, ristoranti, lidi, gallerie e attività che vogliono trasformare la bottiglia in uno strumento di marketing. Tutti i dettagli sono nella sezione Design Your Bacca della vetrina.",
+            "en": "Designed for bars, restaurants, beach clubs, galleries and businesses that want to turn the bottle into a marketing tool. Full details are in the Design Your Bacca section of this stand.",
+            "de": "Gedacht für Bars, Restaurants, Strandbäder, Galerien und Betriebe, die die Flasche zum Marketinginstrument machen wollen. Alle Details finden Sie im Abschnitt Design Your Bacca dieses Standes."
           }
         }
       },
+      "xs": [
+        {
+          "h": {
+            "it": "Design Your Bacca: i nostri prodotti, con il vostro logo",
+            "en": "Design Your Bacca: our products, with your logo",
+            "de": "Design Your Bacca: unsere Produkte, mit Ihrem Logo"
+          },
+          "b": [
+            {
+              "it": "Il servizio Design Your Bacca permette di personalizzare RED Berry e Italian Bouquet con le grafiche e le informazioni che contraddistinguono il vostro locale o la vostra attività. Così la bottiglia diventa uno strumento di marketing e di branding.",
+              "en": "The Design Your Bacca service lets you customise RED Berry and Italian Bouquet with the artwork and details that set your bar, restaurant or business apart. The bottle becomes a marketing and branding tool.",
+              "de": "Mit dem Service Design Your Bacca lassen sich RED Berry und Italian Bouquet mit den Grafiken und Angaben gestalten, die Ihr Lokal oder Ihren Betrieb auszeichnen. So wird die Flasche zum Marketing- und Branding-Instrument."
+            },
+            {
+              "l": {
+                "it": [
+                  "Amplia la vostra identità visiva agli occhi dei consumatori",
+                  "Crea un legame forte con i clienti, che si ricorderanno di voi",
+                  "Un nuovo canale di vendita: la bottiglia diventa un prodotto acquistabile, non solo consumabile nel locale",
+                  "Rende il vostro locale riconoscibile anche in foto e sui social",
+                  "Trasforma un costo (la bottiglia) in un investimento continuo di branding e marketing"
+                ],
+                "en": [
+                  "Extends your visual identity in the eyes of consumers",
+                  "Builds a strong bond with customers, who will remember you",
+                  "A new sales channel: the bottle becomes a product to buy, not only to drink on the premises",
+                  "Makes your venue recognisable in photos and on social media",
+                  "Turns a cost (the bottle) into an ongoing branding and marketing investment"
+                ],
+                "de": [
+                  "Erweitert Ihre visuelle Identität in den Augen der Konsumenten",
+                  "Schafft eine starke Bindung zu den Gästen, die sich an Sie erinnern",
+                  "Ein neuer Vertriebskanal: Die Flasche wird zum Produkt zum Mitnehmen, nicht nur zum Konsum vor Ort",
+                  "Macht Ihr Lokal auch auf Fotos und in sozialen Medien erkennbar",
+                  "Verwandelt einen Kostenpunkt (die Flasche) in eine dauerhafte Branding- und Marketinginvestition"
+                ]
+              },
+              "h": {
+                "it": "I principali vantaggi",
+                "en": "Main benefits",
+                "de": "Die wichtigsten Vorteile"
+              }
+            },
+            {
+              "it": "Dal 2023 oltre 30 collaborazioni concluse con successo e un tasso di riordino del 75%: tra i clienti una galleria d'arte, un ristorante e un lido in Liguria, una birreria, un cocktail bar in Romagna e locali a Montecarlo e a Ibiza.",
+              "en": "Since 2023, more than 30 successful collaborations and a 75% reorder rate: clients include an art gallery, a restaurant and a beach club in Liguria, a brewery, a cocktail bar in Romagna and venues in Monte Carlo and Ibiza.",
+              "de": "Seit 2023 über 30 erfolgreiche Kooperationen und eine Wiederbestellquote von 75%: Zu den Kunden zählen eine Kunstgalerie, ein Restaurant und ein Strandbad in Ligurien, eine Brauerei, eine Cocktailbar in der Romagna sowie Lokale in Monte Carlo und auf Ibiza."
+            },
+            {
+              "l": {
+                "it": [
+                  "Etichetta personalizzata, stampata e applicata",
+                  "Evento di presentazione e live painting nel vostro locale (oltre i 100 km da Milano è richiesto un rimborso di 0,50 € al km)",
+                  "30 bottiglie a scelta tra RED Berry e Italian Bouquet",
+                  "Cartello da tavolo per spiegare la collaborazione e 30 flyer da tavolo"
+                ],
+                "en": [
+                  "Custom label, printed and applied",
+                  "Launch event and live painting at your venue (beyond 100 km from Milan a reimbursement of €0.50 per km applies)",
+                  "30 bottles, your choice of RED Berry and Italian Bouquet",
+                  "Table sign explaining the collaboration and 30 table flyers"
+                ],
+                "de": [
+                  "Individuelles Etikett, gedruckt und angebracht",
+                  "Präsentationsevent und Live Painting in Ihrem Lokal (ab 100 km Entfernung von Mailand wird eine Erstattung von 0,50 € pro km berechnet)",
+                  "30 Flaschen nach Wahl aus RED Berry und Italian Bouquet",
+                  "Tischaufsteller zur Erklärung der Kooperation und 30 Tischflyer"
+                ]
+              },
+              "h": {
+                "it": "Cosa è compreso",
+                "en": "What is included",
+                "de": "Was enthalten ist"
+              }
+            },
+            {
+              "l": {
+                "it": [
+                  "Sconto di 100 € sul primo ordine e spedizione gratuita",
+                  "Pagamento a 60 giorni dalla conferma d'ordine",
+                  "Sconto del 10% per ogni incremento di 30 bottiglie sul singolo ordine",
+                  "Con un contratto di almeno 75 bottiglie, oltre agli sconti, sono compresi una seconda grafica e una teca espositiva illuminata"
+                ],
+                "en": [
+                  "€100 off the first order and free shipping",
+                  "Payment 60 days from order confirmation",
+                  "10% discount for every additional 30 bottles in a single order",
+                  "With a contract of at least 75 bottles, on top of the discounts, a second design and an illuminated display case are included"
+                ],
+                "de": [
+                  "100 € Rabatt auf die erste Bestellung und kostenloser Versand",
+                  "Zahlung 60 Tage nach Auftragsbestätigung",
+                  "10% Rabatt für jeweils 30 zusätzliche Flaschen in einer Bestellung",
+                  "Bei einem Vertrag über mindestens 75 Flaschen sind zusätzlich zu den Rabatten eine zweite Grafik und eine beleuchtete Vitrine inbegriffen"
+                ]
+              },
+              "h": {
+                "it": "Promozione",
+                "en": "Promotion",
+                "de": "Aktion"
+              }
+            }
+          ]
+        }
+      ],
+      "gal": [
+        "gal-V-78-2",
+        "gal-V-78-3",
+        "gal-V-78-5",
+        {
+          "v": "img/v78-video.mp4",
+          "p": "gal-V-78-v"
+        },
+        "gal-V-78-1",
+        "gal-V-78-6",
+        "gal-V-78-4",
+        "gal-V-78-7",
+        "gal-V-78-8",
+        "gal-V-78-10",
+        "gal-V-78-9",
+        "gal-V-78-11",
+        "gal-V-78-dyb"
+      ],
       "fonti": [
         "https://baccaspirits.com/",
         "https://baccaspirits.com/prodotti",
         "https://baccaspirits.com/valori",
-        "https://www.faire.com/product/p_jfs4te3y94"
+        "https://www.faire.com/product/p_jfs4te3y94",
+        "Bacca_Spirits_Design_Your_Bacca.pdf (fornito dall'azienda)",
+        "Foto e video forniti dall'azienda"
       ]
     },
     {
@@ -34850,7 +35007,21 @@ window.VETRINE = {
     "prod-V-77-19": "https://agrumidellasalute.com/wp-content/uploads/2025/02/pasta-di-mandorle-agrumi-della-salute.webp",
     "logo-V-78": "https://globaluserfiles.com/media/189053_eba62ade6b021385cc092f80d459177f847999f3.png/v1/w_600,h_0/bacca-logo.png",
     "prod-V-78-0": "https://globaluserfiles.com/media/189053_2bd5966cd090a2733d48e0cedb9fc05fd759e591.gif",
-    "prod-V-78-1": "https://globaluserfiles.com/media/189053_0349726269064e826c88410387449847bd4d633c.jpeg/v1/w_800,h_0/italian-bouquet.jpg",
+    "prod-V-78-1": "img/v78-prod-1.jpg",
+    "prod-V-78-2": "img/v78-prod-2.jpg",
+    "gal-V-78-v": "img/v78-video.jpg",
+    "gal-V-78-dyb": "img/v78-dyb.jpg",
+    "gal-V-78-1": "img/v78-g1.jpg",
+    "gal-V-78-2": "img/v78-g2.jpg",
+    "gal-V-78-3": "img/v78-g3.jpg",
+    "gal-V-78-4": "img/v78-g4.jpg",
+    "gal-V-78-5": "img/v78-g5.jpg",
+    "gal-V-78-6": "img/v78-g6.jpg",
+    "gal-V-78-7": "img/v78-g7.jpg",
+    "gal-V-78-8": "img/v78-g8.jpg",
+    "gal-V-78-9": "img/v78-g9.jpg",
+    "gal-V-78-10": "img/v78-g10.jpg",
+    "gal-V-78-11": "img/v78-g11.jpg",
     "logo-V-79": "img/v79-logo.jpg",
     "prod-V-79-0": "img/v79-caffe.jpg",
     "prod-V-79-1": "img/v79-cioccolato.jpg",
