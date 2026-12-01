@@ -33319,6 +33319,118 @@ window.VETRINE = {
         "https://labriacca.it/cantine/",
         "https://labriacca.it/contatti/"
       ]
+    },
+    {
+      "id": "V-83",
+      "n": "La Bontà del Grano",
+      "cat": "dolci",
+      "reg": "Piemonte",
+      "city": "Ciriè (TO)",
+      "lat": 45.233,
+      "lng": 7.602,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#000000",
+      "d": {
+        "it": "La Bontà del Grano è il forno artigianale di Fabio Pavani a Ciriè, alle porte di Torino, ai piedi delle Valli di Lanzo. Qui tutto è di produzione propria: il pane a lievito madre, i dolci \"che sanno di casa\", la pizza e i panini, preparati ogni giorno con artigianalità, passione e senza conservanti. Il laboratorio è aperto tutti i giorni e il giovedì e la domenica offre anche un servizio notturno. Accanto alla piccola pasticceria secca della casa, protagonista di questa vetrina, nel periodo delle feste nascono i panettoni artigianali: classico, al cioccolato, pere e cioccolato e un'edizione limitata con caffè e cioccolato bianco.",
+        "en": "La Bontà del Grano is Fabio Pavani's artisan bakery in Ciriè, on the outskirts of Turin at the foot of the Lanzo Valleys. Everything here is made in house: sourdough bread, sweets that \"taste of home\", pizza and sandwiches, prepared every day with craft, passion and no preservatives. The bakery is open every day and also runs a night service on Thursdays and Sundays. Alongside the house biscuits featured in this stand, the holiday season brings artisan panettoni: classic, chocolate, pear and chocolate, and a limited edition with coffee and white chocolate.",
+        "de": "La Bontà del Grano ist die handwerkliche Bäckerei von Fabio Pavani in Ciriè, vor den Toren Turins am Fuß der Lanzo-Täler. Hier wird alles selbst hergestellt: Sauerteigbrot, Süßes, das \"nach Zuhause schmeckt\", Pizza und belegte Brötchen, täglich mit Handwerk, Leidenschaft und ohne Konservierungsstoffe. Die Bäckerei ist jeden Tag geöffnet und bietet donnerstags und sonntags auch einen Nachtservice. Neben dem hauseigenen Gebäck, das dieser Stand zeigt, entstehen zur Festzeit handwerkliche Panettoni: klassisch, mit Schokolade, mit Birne und Schokolade und als limitierte Edition mit Kaffee und weißer Schokolade."
+      },
+      "sub": [
+        {
+          "k": "biscotti",
+          "cat": "dolci",
+          "n": {
+            "it": "Biscotti e pasticceria secca",
+            "en": "Biscuits and dry pastries",
+            "de": "Kekse und Feingebäck"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Biscotto della casa n. 1",
+          "produzione artigianale",
+          "biscotti"
+        ],
+        [
+          "Biscotto della casa n. 2",
+          "produzione artigianale",
+          "biscotti"
+        ],
+        [
+          "Biscotto della casa n. 3",
+          "produzione artigianale",
+          "biscotti"
+        ],
+        [
+          "Biscotto della casa n. 4",
+          "produzione artigianale",
+          "biscotti"
+        ]
+      ],
+      "pd": {
+        "V-83-0": {
+          "c": [],
+          "d": {
+            "it": "Biscotto morbido e rotondo dalla superficie dorata e screpolata, generosamente spolverato di zucchero a velo. Prodotto artigianale del laboratorio, senza conservanti.",
+            "en": "A soft, round biscuit with a golden, crackled surface, generously dusted with icing sugar. Made by hand in the bakery, without preservatives.",
+            "de": "Weicher, runder Keks mit goldener, rissiger Oberfläche, großzügig mit Puderzucker bestäubt. Handwerklich in der Backstube hergestellt, ohne Konservierungsstoffe."
+          },
+          "a": {
+            "it": "Con il caffè, il tè o a fine pasto.",
+            "en": "With coffee, tea or after a meal.",
+            "de": "Zu Kaffee, Tee oder nach dem Essen."
+          }
+        },
+        "V-83-1": {
+          "c": [],
+          "d": {
+            "it": "Dolcetto leggero e friabile dalla forma irregolare a ciuffo e dal caldo colore nocciola, croccante fuori e delicato dentro. Prodotto artigianale del laboratorio, senza conservanti.",
+            "en": "A light, crumbly treat with an irregular, swirled shape and a warm hazelnut colour, crisp outside and delicate inside. Made by hand in the bakery, without preservatives.",
+            "de": "Leichtes, mürbes Gebäck in unregelmäßiger, getupfter Form und warmem Haselnusston, außen knusprig und innen zart. Handwerklich in der Backstube hergestellt, ohne Konservierungsstoffe."
+          },
+          "a": {
+            "it": "Con il caffè, il tè o a fine pasto.",
+            "en": "With coffee, tea or after a meal.",
+            "de": "Zu Kaffee, Tee oder nach dem Essen."
+          }
+        },
+        "V-83-2": {
+          "c": [],
+          "d": {
+            "it": "Biscotto rustico ricoperto di fiocchi di mais dorati e croccanti, che regalano una consistenza friabile a ogni morso. Prodotto artigianale del laboratorio, senza conservanti.",
+            "en": "A rustic biscuit covered in golden, crunchy corn flakes that give every bite a crumbly texture. Made by hand in the bakery, without preservatives.",
+            "de": "Rustikaler Keks, bedeckt mit goldenen, knusprigen Cornflakes, die jedem Bissen eine mürbe Textur geben. Handwerklich in der Backstube hergestellt, ohne Konservierungsstoffe."
+          },
+          "a": {
+            "it": "Con il caffè, il tè o a fine pasto.",
+            "en": "With coffee, tea or after a meal.",
+            "de": "Zu Kaffee, Tee oder nach dem Essen."
+          }
+        },
+        "V-83-3": {
+          "c": [],
+          "d": {
+            "it": "Biscotto intrecciato a nodo, dorato in forno e ricoperto di granella di zucchero croccante. Prodotto artigianale del laboratorio, senza conservanti.",
+            "en": "A knotted, twisted biscuit, baked golden and coated in crunchy sugar crystals. Made by hand in the bakery, without preservatives.",
+            "de": "Zu einem Knoten geschlungener Keks, goldgelb gebacken und mit knusprigem Hagelzucker überzogen. Handwerklich in der Backstube hergestellt, ohne Konservierungsstoffe."
+          },
+          "a": {
+            "it": "Con il caffè, il tè o a fine pasto.",
+            "en": "With coffee, tea or after a meal.",
+            "de": "Zu Kaffee, Tee oder nach dem Essen."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.instagram.com/la_bontadelgrano/"
+      ]
     }
   ],
   "IMG": {
@@ -34811,6 +34923,11 @@ window.VETRINE = {
     "prod-V-82-1": "https://labriacca.it/wp-content/uploads/2021/11/Barolo.jpg",
     "prod-V-82-2": "https://labriacca.it/wp-content/uploads/2021/11/Langhe-Nebbiolo.jpg",
     "prod-V-82-3": "https://labriacca.it/wp-content/uploads/2021/11/Barbera-Alba.jpg",
-    "prod-V-82-4": "https://labriacca.it/wp-content/uploads/2021/11/Briacca-1.jpg"
+    "prod-V-82-4": "https://labriacca.it/wp-content/uploads/2021/11/Briacca-1.jpg",
+    "logo-V-83": "img/v83-logo.jpg",
+    "prod-V-83-0": "img/v83-prod-1.jpg",
+    "prod-V-83-1": "img/v83-prod-2.jpg",
+    "prod-V-83-2": "img/v83-prod-3.jpg",
+    "prod-V-83-3": "img/v83-prod-4.jpg"
   }
 };
