@@ -33759,6 +33759,185 @@ window.VETRINE = {
         "gal-V-84-2",
         "gal-V-84-3"
       ]
+    },
+    {
+      "id": "V-85",
+      "n": "Terre D'Oria",
+      "cat": "olio",
+      "cat2": "pasta",
+      "reg": "Puglia",
+      "city": "Corato (BA)",
+      "lat": 41.152,
+      "lng": 16.411,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Terre D'Oria nasce dal ritorno alle origini: dopo gli studi e qualche anno in giro, il titolare è tornato nella Murgia pugliese per prendersi cura della terra a cui appartiene, quella dove da bambino, accanto allo zio che è stato per lui come un nonno, ha imparato l'amore per la terra, la pazienza dell'attesa e il rispetto della natura. Gli oliveti si trovano tra Corato e Trani: piante secolari, con più di duecento anni, di cui l'azienda asseconda la chioma imponente lasciando intatti gli spazi tra un albero e l'altro. La cultivar è una sola, la Coratina, varietà autoctona dal fruttato intenso e dal piccante deciso, ricchissima di polifenoli: in dialetto si dice che \"afferr 'n gann\", pizzica in gola. L'azienda coltiva anche grano duro nel Parco nazionale dell'Alta Murgia, tra Castel del Monte e la vista sul Gargano, con metodi biologici che lasciano spazio a erbe, fiori spontanei e alle antiche specchie di pietra. Il motto è \"Ostinata qualità\": l'olio 2026 è finalista al Leone d'Oro Super-Coratine, ha ottenuto 5 gocce nella guida Bibenda e compare nella Guida agli Extravergini di Slow Food.",
+        "en": "Terre D'Oria was born from a return to the roots: after his studies and some years away, the owner came back to the Murgia plateau in Apulia to look after the land he belongs to, where as a child, beside the great-uncle who was like a grandfather to him, he learned love for the land, the patience of waiting and respect for nature. The olive groves lie between Corato and Trani: centuries-old trees, more than two hundred years old, whose majestic crowns the estate leaves to grow freely, keeping the space between trees untouched. There is only one cultivar, Coratina, a native variety with an intense fruitiness and a bold pungency, extremely rich in polyphenols: in local dialect they say it \"afferr 'n gann\", it catches you in the throat. The estate also grows durum wheat in the Alta Murgia National Park, between Castel del Monte and views of the Gargano, with organic methods that leave room for wild herbs and flowers and the old dry-stone mounds. The motto is \"Stubborn quality\": the 2026 oil is a finalist at the Leone d'Oro Super-Coratine, earned 5 drops in the Bibenda guide and is listed in Slow Food's Guida agli Extravergini.",
+        "de": "Terre D'Oria ist aus der Rückkehr zu den Wurzeln entstanden: Nach dem Studium und einigen Jahren in der Ferne kehrte der Inhaber in die apulische Murgia zurück, um sich um das Land zu kümmern, zu dem er gehört. Dort hat er als Kind an der Seite seines Großonkels, der für ihn wie ein Großvater war, die Liebe zum Land, die Geduld des Wartens und den Respekt vor der Natur gelernt. Die Olivenhaine liegen zwischen Corato und Trani: jahrhundertealte Bäume, mehr als zweihundert Jahre alt, deren mächtige Kronen frei wachsen dürfen, die Abstände zwischen den Bäumen bleiben unberührt. Es gibt nur eine Sorte, die Coratina, eine autochthone Sorte mit intensiver Fruchtigkeit und kräftiger Schärfe, außergewöhnlich reich an Polyphenolen: Im Dialekt sagt man \"afferr 'n gann\", es kratzt im Hals. Der Betrieb baut außerdem Hartweizen im Nationalpark Alta Murgia an, zwischen Castel del Monte und dem Blick auf den Gargano, mit biologischen Methoden, die Wildkräutern, Blumen und den alten Steinhaufen Raum lassen. Das Motto lautet \"Hartnäckige Qualität\": Das Öl 2026 ist Finalist beim Leone d'Oro Super-Coratine, erhielt 5 Tropfen im Bibenda-Führer und steht in der Guida agli Extravergini von Slow Food."
+      },
+      "sub": [
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine Coratina",
+            "en": "Coratina extra virgin olive oil",
+            "de": "Natives Olivenöl extra Coratina"
+          }
+        },
+        {
+          "k": "pasta",
+          "cat": "pasta",
+          "n": {
+            "it": "Pasta artigianale",
+            "en": "Artisan pasta",
+            "de": "Handwerkliche Pasta"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Olio extravergine di oliva Coratina, bottiglia",
+          "bottiglia da 250 ml o 500 ml",
+          "evo"
+        ],
+        [
+          "Olio extravergine di oliva Coratina, lattina",
+          "lattina da 100 ml, 250 ml o 500 ml",
+          "evo"
+        ],
+        [
+          "Olio extravergine di oliva Coratina, latta",
+          "latta da 3 litri o 5 litri",
+          "evo"
+        ],
+        [
+          "Olio extravergine di oliva Coratina, bag in box",
+          "bag in box da 3 litri o 5 litri",
+          "evo"
+        ],
+        [
+          "Linguine, pasta artigianale",
+          "confezione 1 kg (2 x 500 g)",
+          "pasta"
+        ]
+      ],
+      "pd": {
+        "V-85-0": {
+          "c": [],
+          "pr": "9 € (250 ml) · 16 € (500 ml)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Olio extravergine di oliva monocultivar Coratina, campagna di raccolta 2026-2027. Le olive sono raccolte direttamente dalla pianta tra ottobre e novembre e frante entro 12 ore, con estrazione a freddo a ciclo continuo e processi esclusivamente meccanici; l'olio è filtrato e conservato in serbatoi d'acciaio inox al riparo da ossigeno e luce. Verde con riflessi dorati, ha un fruttato intenso con note di erba e foglie; al palato è amaro e piccante, con sentori di carciofo, mandorla ed erba, grazie a una concentrazione di polifenoli molto superiore ad altre cultivar. Finalista al Leone d'Oro Super-Coratine 2026, 5 gocce nella guida Bibenda 2026 e presente nella Guida agli Extravergini di Slow Food 2026. La bottiglia da 500 ml è in confezione regalo con scatola e sleeve per l'assaggio come fanno i sommelier.",
+            "en": "Monovarietal Coratina extra virgin olive oil, 2026-2027 harvest. The olives are picked straight from the tree in October and November and milled within 12 hours, cold-extracted in a continuous cycle by purely mechanical means; the oil is filtered and stored in stainless steel tanks away from oxygen and light. Green with golden hints, it has an intense fruitiness with notes of grass and leaves; on the palate it is bitter and pungent, with hints of artichoke, almond and grass, thanks to a polyphenol content far higher than other cultivars. Finalist at the Leone d'Oro Super-Coratine 2026, 5 drops in the Bibenda 2026 guide and listed in Slow Food's Guida agli Extravergini 2026. The 500 ml bottle comes boxed, with a tasting sleeve to taste it the way sommeliers do.",
+            "de": "Natives Olivenöl extra aus reiner Coratina, Ernte 2026-2027. Die Oliven werden im Oktober und November direkt vom Baum gepflückt und innerhalb von 12 Stunden gemahlen, kalt im kontinuierlichen Verfahren und rein mechanisch extrahiert; das Öl wird gefiltert und in Edelstahltanks unter Ausschluss von Sauerstoff und Licht gelagert. Grün mit goldenen Reflexen, intensiv fruchtig mit Noten von Gras und Blättern; am Gaumen bitter und scharf, mit Anklängen an Artischocke, Mandel und Gras, dank eines Polyphenolgehalts weit über dem anderer Sorten. Finalist beim Leone d'Oro Super-Coratine 2026, 5 Tropfen im Bibenda-Führer 2026 und gelistet in der Guida agli Extravergini von Slow Food 2026. Die 500-ml-Flasche kommt im Karton, mit einer Verkostungshülle, um es wie ein Sommelier zu probieren."
+          },
+          "a": {
+            "it": "Per chi ama le emozioni forti: a crudo su minestre di legumi e di verdure ne esalta sapori e profumi.",
+            "en": "For lovers of bold flavours: drizzled raw over legume and vegetable soups it lifts their flavours and aromas.",
+            "de": "Für Liebhaber kräftiger Aromen: roh über Hülsenfrucht- und Gemüsesuppen hebt es Geschmack und Duft hervor."
+          }
+        },
+        "V-85-1": {
+          "c": [],
+          "pr": "5 € (100 ml) · 8 € (250 ml) · 14 € (500 ml)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Olio extravergine di oliva monocultivar Coratina, campagna di raccolta 2026-2027. Le olive sono raccolte direttamente dalla pianta tra ottobre e novembre e frante entro 12 ore, con estrazione a freddo a ciclo continuo e processi esclusivamente meccanici; l'olio è filtrato e conservato in serbatoi d'acciaio inox al riparo da ossigeno e luce. Verde con riflessi dorati, ha un fruttato intenso con note di erba e foglie; al palato è amaro e piccante, con sentori di carciofo, mandorla ed erba, grazie a una concentrazione di polifenoli molto superiore ad altre cultivar. Finalista al Leone d'Oro Super-Coratine 2026, 5 gocce nella guida Bibenda 2026 e presente nella Guida agli Extravergini di Slow Food 2026.",
+            "en": "Monovarietal Coratina extra virgin olive oil, 2026-2027 harvest. The olives are picked straight from the tree in October and November and milled within 12 hours, cold-extracted in a continuous cycle by purely mechanical means; the oil is filtered and stored in stainless steel tanks away from oxygen and light. Green with golden hints, it has an intense fruitiness with notes of grass and leaves; on the palate it is bitter and pungent, with hints of artichoke, almond and grass, thanks to a polyphenol content far higher than other cultivars. Finalist at the Leone d'Oro Super-Coratine 2026, 5 drops in the Bibenda 2026 guide and listed in Slow Food's Guida agli Extravergini 2026.",
+            "de": "Natives Olivenöl extra aus reiner Coratina, Ernte 2026-2027. Die Oliven werden im Oktober und November direkt vom Baum gepflückt und innerhalb von 12 Stunden gemahlen, kalt im kontinuierlichen Verfahren und rein mechanisch extrahiert; das Öl wird gefiltert und in Edelstahltanks unter Ausschluss von Sauerstoff und Licht gelagert. Grün mit goldenen Reflexen, intensiv fruchtig mit Noten von Gras und Blättern; am Gaumen bitter und scharf, mit Anklängen an Artischocke, Mandel und Gras, dank eines Polyphenolgehalts weit über dem anderer Sorten. Finalist beim Leone d'Oro Super-Coratine 2026, 5 Tropfen im Bibenda-Führer 2026 und gelistet in der Guida agli Extravergini von Slow Food 2026."
+          },
+          "a": {
+            "it": "Per chi ama le emozioni forti: a crudo su minestre di legumi e di verdure ne esalta sapori e profumi.",
+            "en": "For lovers of bold flavours: drizzled raw over legume and vegetable soups it lifts their flavours and aromas.",
+            "de": "Für Liebhaber kräftiger Aromen: roh über Hülsenfrucht- und Gemüsesuppen hebt es Geschmack und Duft hervor."
+          }
+        },
+        "V-85-2": {
+          "c": [],
+          "pr": "36 € (3 l) · 60 € (5 l)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Olio extravergine di oliva monocultivar Coratina, campagna di raccolta 2026-2027. Le olive sono raccolte direttamente dalla pianta tra ottobre e novembre e frante entro 12 ore, con estrazione a freddo a ciclo continuo e processi esclusivamente meccanici; l'olio è filtrato e conservato in serbatoi d'acciaio inox al riparo da ossigeno e luce. Verde con riflessi dorati, ha un fruttato intenso con note di erba e foglie; al palato è amaro e piccante, con sentori di carciofo, mandorla ed erba, grazie a una concentrazione di polifenoli molto superiore ad altre cultivar. Finalista al Leone d'Oro Super-Coratine 2026, 5 gocce nella guida Bibenda 2026 e presente nella Guida agli Extravergini di Slow Food 2026.",
+            "en": "Monovarietal Coratina extra virgin olive oil, 2026-2027 harvest. The olives are picked straight from the tree in October and November and milled within 12 hours, cold-extracted in a continuous cycle by purely mechanical means; the oil is filtered and stored in stainless steel tanks away from oxygen and light. Green with golden hints, it has an intense fruitiness with notes of grass and leaves; on the palate it is bitter and pungent, with hints of artichoke, almond and grass, thanks to a polyphenol content far higher than other cultivars. Finalist at the Leone d'Oro Super-Coratine 2026, 5 drops in the Bibenda 2026 guide and listed in Slow Food's Guida agli Extravergini 2026.",
+            "de": "Natives Olivenöl extra aus reiner Coratina, Ernte 2026-2027. Die Oliven werden im Oktober und November direkt vom Baum gepflückt und innerhalb von 12 Stunden gemahlen, kalt im kontinuierlichen Verfahren und rein mechanisch extrahiert; das Öl wird gefiltert und in Edelstahltanks unter Ausschluss von Sauerstoff und Licht gelagert. Grün mit goldenen Reflexen, intensiv fruchtig mit Noten von Gras und Blättern; am Gaumen bitter und scharf, mit Anklängen an Artischocke, Mandel und Gras, dank eines Polyphenolgehalts weit über dem anderer Sorten. Finalist beim Leone d'Oro Super-Coratine 2026, 5 Tropfen im Bibenda-Führer 2026 und gelistet in der Guida agli Extravergini von Slow Food 2026."
+          },
+          "a": {
+            "it": "Per chi ama le emozioni forti: a crudo su minestre di legumi e di verdure ne esalta sapori e profumi.",
+            "en": "For lovers of bold flavours: drizzled raw over legume and vegetable soups it lifts their flavours and aromas.",
+            "de": "Für Liebhaber kräftiger Aromen: roh über Hülsenfrucht- und Gemüsesuppen hebt es Geschmack und Duft hervor."
+          }
+        },
+        "V-85-3": {
+          "c": [],
+          "pr": "36 € (3 l) · 60 € (5 l)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Olio extravergine di oliva monocultivar Coratina, campagna di raccolta 2026-2027. Le olive sono raccolte direttamente dalla pianta tra ottobre e novembre e frante entro 12 ore, con estrazione a freddo a ciclo continuo e processi esclusivamente meccanici; l'olio è filtrato e conservato in serbatoi d'acciaio inox al riparo da ossigeno e luce. Verde con riflessi dorati, ha un fruttato intenso con note di erba e foglie; al palato è amaro e piccante, con sentori di carciofo, mandorla ed erba, grazie a una concentrazione di polifenoli molto superiore ad altre cultivar. Finalista al Leone d'Oro Super-Coratine 2026, 5 gocce nella guida Bibenda 2026 e presente nella Guida agli Extravergini di Slow Food 2026.",
+            "en": "Monovarietal Coratina extra virgin olive oil, 2026-2027 harvest. The olives are picked straight from the tree in October and November and milled within 12 hours, cold-extracted in a continuous cycle by purely mechanical means; the oil is filtered and stored in stainless steel tanks away from oxygen and light. Green with golden hints, it has an intense fruitiness with notes of grass and leaves; on the palate it is bitter and pungent, with hints of artichoke, almond and grass, thanks to a polyphenol content far higher than other cultivars. Finalist at the Leone d'Oro Super-Coratine 2026, 5 drops in the Bibenda 2026 guide and listed in Slow Food's Guida agli Extravergini 2026.",
+            "de": "Natives Olivenöl extra aus reiner Coratina, Ernte 2026-2027. Die Oliven werden im Oktober und November direkt vom Baum gepflückt und innerhalb von 12 Stunden gemahlen, kalt im kontinuierlichen Verfahren und rein mechanisch extrahiert; das Öl wird gefiltert und in Edelstahltanks unter Ausschluss von Sauerstoff und Licht gelagert. Grün mit goldenen Reflexen, intensiv fruchtig mit Noten von Gras und Blättern; am Gaumen bitter und scharf, mit Anklängen an Artischocke, Mandel und Gras, dank eines Polyphenolgehalts weit über dem anderer Sorten. Finalist beim Leone d'Oro Super-Coratine 2026, 5 Tropfen im Bibenda-Führer 2026 und gelistet in der Guida agli Extravergini von Slow Food 2026."
+          },
+          "a": {
+            "it": "Per chi ama le emozioni forti: a crudo su minestre di legumi e di verdure ne esalta sapori e profumi.",
+            "en": "For lovers of bold flavours: drizzled raw over legume and vegetable soups it lifts their flavours and aromas.",
+            "de": "Für Liebhaber kräftiger Aromen: roh über Hülsenfrucht- und Gemüsesuppen hebt es Geschmack und Duft hervor."
+          }
+        },
+        "V-85-4": {
+          "c": [],
+          "pr": "6 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Linguine di grano duro coltivato nel Parco nazionale dell'Alta Murgia, prodotto 100% italiano. Pasta artigianale a lenta essiccazione e a bassa temperatura. Tempo di cottura: 7 minuti.",
+            "en": "Linguine made from durum wheat grown in the Alta Murgia National Park, a 100% Italian product. Artisan pasta, slowly dried at low temperature. Cooking time: 7 minutes.",
+            "de": "Linguine aus Hartweizen, angebaut im Nationalpark Alta Murgia, ein 100% italienisches Produkt. Handwerkliche Pasta, langsam bei niedriger Temperatur getrocknet. Kochzeit: 7 Minuten."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.terredoria.com/",
+        "https://www.terredoria.com/chi-sono/",
+        "https://www.terredoria.com/nelloliveto/",
+        "https://www.terredoria.com/nel-parco/",
+        "https://www.terredoria.com/il-nostro-olio/",
+        "https://www.terredoria.com/contatti/",
+        "https://www.terredoria.com/shop-online/"
+      ],
+      "gal": [
+        "gal-V-85-1",
+        "gal-V-85-2",
+        "gal-V-85-3",
+        "gal-V-85-4",
+        "gal-V-85-5",
+        "gal-V-85-6"
+      ]
     }
   ],
   "IMG": {
@@ -35279,6 +35458,18 @@ window.VETRINE = {
     "prod-V-84-1": "https://www.faustofalcone.com/wp-content/uploads/2026/04/montepulciano-fausto-falcone-etichetta-2026-2.png",
     "prod-V-84-2": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Dautma-cerasuolo.png",
     "prod-V-84-3": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Nina-Merlot-Rosato.png",
-    "prod-V-84-4": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Scazzitt-vino-pecorino.png"
+    "prod-V-84-4": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Scazzitt-vino-pecorino.png",
+    "logo-V-85": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Logo-6a5631.png",
+    "gal-V-85-1": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Nelloliveto-01-desktop.jpg",
+    "gal-V-85-2": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Chi-siamo-01-desktop.jpg",
+    "gal-V-85-3": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Nelloliveto-02-desktop.jpg",
+    "gal-V-85-4": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Chi-siamo-02-desktop.jpg",
+    "gal-V-85-5": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Nel-parco-slider1-02-desktop-1000x668_c.jpg",
+    "gal-V-85-6": "https://www.terredoria.com/2020/wp-content/uploads/2020/10/Nel-parco-slider1-01-desktop-1000x668_c.jpg",
+    "prod-V-85-0": "https://www.terredoria.com/2020/wp-content/uploads/2021/01/Terre-DOria_Bottiglia-500ml_still-life.png",
+    "prod-V-85-1": "https://www.terredoria.com/2020/wp-content/uploads/2023/05/terredoria-coratina-olio-lattina-250ml.png",
+    "prod-V-85-2": "https://www.terredoria.com/2020/wp-content/uploads/2021/01/Terre-DOria_Mockup-5-litri.png",
+    "prod-V-85-3": "https://www.terredoria.com/2020/wp-content/uploads/2021/01/olio-extra-vergine-coratina-estratto-freddo-terredoria-5l.png",
+    "prod-V-85-4": "https://www.terredoria.com/2020/wp-content/uploads/2024/12/linguine-pasta-artigianale-lenta-essiccazione-bassa-temperatura-500g-terredoria.png"
   }
 };
