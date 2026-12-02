@@ -33588,6 +33588,177 @@ window.VETRINE = {
       "fonti": [
         "https://www.instagram.com/la_bontadelgrano/"
       ]
+    },
+    {
+      "id": "V-84",
+      "n": "Azienda Agricola Fausto Falcone",
+      "cat": "vino",
+      "reg": "Abruzzo",
+      "city": "Ari (CH)",
+      "lat": 42.292,
+      "lng": 14.262,
+      "y": null,
+      "certs": [
+        "DOC",
+        "IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#2b2b2b",
+      "d": {
+        "it": "La storia della cantina Falcone inizia negli anni Sessanta con il nonno Ponziano Falcone, padre di quattro figli, che dopo una lunga esperienza di lavoro in America Latina torna dal Venezuela e decide di investire nella terra d'Abruzzo. I vigneti, tutti di proprietà, si estendono sui pendii collinari tra Ari e Vacri, in provincia di Chieti, riuniti in contrada Pianagrande. Due generazioni dopo la storia si ripete: Fausto Falcone, giovane imprenditore rientrato anch'egli dall'estero, ristruttura l'azienda credendo nel valore delle proprie radici e del territorio. Le uve sono raccolte esclusivamente a mano e lavorate in cantina unendo tradizione e innovazione, con la consulenza dell'enologo Romeo Taraborelli. L'azienda è interamente a conduzione familiare, produce circa 50.000 bottiglie l'anno e i suoi vigneti sono in conversione al biologico.",
+        "en": "The story of the Falcone winery begins in the 1960s with grandfather Ponziano Falcone, father of four, who returned from Venezuela after many years of work in Latin America and chose to invest in the land of Abruzzo. The vineyards, all estate-owned, stretch across the hillsides between Ari and Vacri in the province of Chieti, gathered in the Pianagrande district. Two generations later history repeats itself: Fausto Falcone, a young entrepreneur who also came back from abroad, has renewed the estate out of belief in his roots and his land. The grapes are picked exclusively by hand and vinified combining tradition and innovation, with the advice of oenologist Romeo Taraborelli. The estate is entirely family-run, produces around 50,000 bottles a year, and its vineyards are in conversion to organic farming.",
+        "de": "Die Geschichte des Weinguts Falcone beginnt in den 1960er Jahren mit Großvater Ponziano Falcone, Vater von vier Kindern, der nach langer Arbeit in Lateinamerika aus Venezuela zurückkehrte und in den Boden der Abruzzen investierte. Die Weinberge, alle im Eigenbesitz, erstrecken sich über die Hügel zwischen Ari und Vacri in der Provinz Chieti, vereint in der Contrada Pianagrande. Zwei Generationen später wiederholt sich die Geschichte: Fausto Falcone, ein junger Unternehmer, der ebenfalls aus dem Ausland zurückkam, hat den Betrieb im Glauben an seine Wurzeln und seine Region neu aufgestellt. Die Trauben werden ausschließlich von Hand gelesen und mit einer Verbindung aus Tradition und Innovation ausgebaut, beraten vom Önologen Romeo Taraborelli. Der Betrieb ist ganz in Familienhand, erzeugt rund 50.000 Flaschen im Jahr, und die Weinberge befinden sich in der Umstellung auf ökologischen Anbau."
+      },
+      "sub": [
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "rosati",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rosati e Cerasuolo",
+            "en": "Rosé and Cerasuolo wines",
+            "de": "Rosé- und Cerasuolo-Weine"
+          }
+        },
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Carmen, Montepulciano d'Abruzzo DOC",
+          "bottiglia da 75 cl · 14% vol",
+          "rossi"
+        ],
+        [
+          "Montepulciano d'Abruzzo DOC",
+          "bottiglia da 75 cl · 13% vol",
+          "rossi"
+        ],
+        [
+          "Dautma, Cerasuolo d'Abruzzo DOC",
+          "bottiglia da 75 cl · 14% vol",
+          "rosati"
+        ],
+        [
+          "Nina Rosato, Colline Teatine IGT",
+          "bottiglia da 75 cl · 12,5% vol",
+          "rosati"
+        ],
+        [
+          "Scazzitt, Pecorino Terre di Chieti IGT",
+          "bottiglia da 75 cl · 12,5% vol",
+          "bianchi"
+        ]
+      ],
+      "pd": {
+        "V-84-0": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Montepulciano 100% vinificato con una lunga macerazione sulle bucce a temperatura controllata, che dona pienezza, complessità e armonia, e affinato almeno 24 mesi in acciaio. È un rosso strutturato, di naturale eleganza che resta presente anche con l'invecchiamento: equilibrato, con un tannino morbido e rotondo, lungo e persistente. Un vino affascinante.",
+            "en": "100% Montepulciano vinified with a long, temperature-controlled maceration on the skins, which brings fullness, complexity and harmony, then aged for at least 24 months in stainless steel. A structured red with a natural elegance that endures with age: balanced, with soft, round tannins and a long, persistent finish. A captivating wine.",
+            "de": "100% Montepulciano mit langer, temperaturgesteuerter Maischestandzeit, die Fülle, Komplexität und Harmonie verleiht, anschließend mindestens 24 Monate im Edelstahl ausgebaut. Ein strukturierter Rotwein von natürlicher Eleganz, die auch mit der Reife erhalten bleibt: ausgewogen, mit weichem, rundem Tannin und langem, anhaltendem Abgang. Ein faszinierender Wein."
+          },
+          "a": {
+            "it": "Per secondi di carne rossa importanti e raffinati: ha uno spirito montanaro e ama i sapori decisi dell'agnello e del capretto.",
+            "en": "For rich, refined red meat dishes: it has a mountain soul and loves the bold flavours of lamb and kid.",
+            "de": "Zu kräftigen, feinen Gerichten mit rotem Fleisch: Er hat eine Bergseele und liebt die intensiven Aromen von Lamm und Zicklein."
+          }
+        },
+        "V-84-1": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Montepulciano 100%, fermentazione a temperatura controllata e affinamento in acciaio e poi in bottiglia. Rosso rubino con riflessi violacei; al naso intenso, con frutta rossa, in particolare frutti di bosco sotto spirito, prugna e ribes nero, un bouquet di fiori appassiti e leggere note speziate nel finale. Al palato un perfetto equilibrio tra le componenti morbide e un tannino molto vivo.",
+            "en": "100% Montepulciano, temperature-controlled fermentation, aged in stainless steel and then in bottle. Ruby red with violet hints; an intense nose of red fruit, especially berries preserved in spirit, plum and blackcurrant, with a bouquet of dried flowers and light spicy notes on the finish. On the palate a perfect balance between the soft components and lively tannins.",
+            "de": "100% Montepulciano, temperaturgesteuerte Gärung, Ausbau im Edelstahl und danach in der Flasche. Rubinrot mit violetten Reflexen; intensive Nase nach roten Früchten, besonders eingelegten Waldbeeren, Pflaume und schwarzer Johannisbeere, ein Bouquet welker Blüten und leichte würzige Noten im Abgang. Am Gaumen perfektes Gleichgewicht zwischen weichen Komponenten und sehr lebendigem Tannin."
+          },
+          "a": {
+            "it": "Ottimo con primi al ragù di carne, arrosti e brasati; si sposa bene con la cacciagione e con formaggi e salumi di media stagionatura. Servire a 14-16 °C.",
+            "en": "Excellent with pasta in meat sauce, roasts and braised dishes; it pairs well with game and medium-aged cheeses and cured meats. Serve at 14-16 °C.",
+            "de": "Hervorragend zu Pasta mit Fleischsauce, Braten und Schmorgerichten; passt gut zu Wild sowie mittelreifem Käse und Wurst. Bei 14-16 °C servieren."
+          }
+        },
+        "V-84-2": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Cerasuolo da uve Montepulciano 100%, fermentato e affinato in acciaio a temperatura controllata. Il profumo seduce con la fragranza delicata di piccoli frutti di bosco e ciliegia, fiori rossi e bacche selvatiche, con sentori di amarena e melagrana e un tocco floreale elegante. Al palato è fresco e fruttato, con tannini leggeri ed eleganti: il sorso è croccante e accattivante, con frutto fragrante, viva freschezza e una vena sapido-minerale.",
+            "en": "Cerasuolo made from 100% Montepulciano, fermented and aged in temperature-controlled stainless steel. The nose charms with the delicate fragrance of small berries and cherry, red flowers and wild berries, with hints of sour cherry and pomegranate and an elegant floral touch. On the palate it is fresh and fruity with light, elegant tannins: crisp and engaging, with fragrant fruit, lively freshness and a savoury, mineral streak.",
+            "de": "Cerasuolo aus 100% Montepulciano, temperaturgesteuert im Edelstahl vergoren und ausgebaut. Die Nase verführt mit dem zarten Duft kleiner Waldbeeren und Kirsche, roter Blüten und wilder Beeren, mit Noten von Sauerkirsche und Granatapfel und einem eleganten floralen Hauch. Am Gaumen frisch und fruchtig mit leichten, eleganten Tanninen: knackig und einnehmend, mit duftiger Frucht, lebhafter Frische und salzig-mineralischer Ader."
+          },
+          "a": {
+            "it": "Un vino senza limiti: con carne, pesce, zuppe di pesce e guazzetti, pasta al pomodoro, verdure, ed è perfetto con pizza, fritti e formaggi freschi. Servire a 10-12 °C.",
+            "en": "A wine without limits: with meat, fish, fish soups and stews, pasta with tomato sauce and vegetables, and perfect with pizza, fried food and fresh cheeses. Serve at 10-12 °C.",
+            "de": "Ein Wein ohne Grenzen: zu Fleisch, Fisch, Fischsuppen und -eintöpfen, Pasta mit Tomatensauce und Gemüse, perfekt zu Pizza, Frittiertem und Frischkäse. Bei 10-12 °C servieren."
+          }
+        },
+        "V-84-3": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Rosato da uve rosse del territorio, presentato dall'azienda come Merlot rosato, con fermentazione a temperatura controllata e affinamento in acciaio e poi in bottiglia. Rosa pallido, al naso floreale con note di banana, ananas, pera, fragolina e ciliegia selvatica. In bocca è fresco ed elegante, armonico, persistente e ben equilibrato, con un finale piacevole.",
+            "en": "A rosé from local red grapes, presented by the estate as a Merlot rosé, with temperature-controlled fermentation and ageing in stainless steel and then in bottle. Pale pink, with a floral nose and notes of banana, pineapple, pear, wild strawberry and wild cherry. Fresh and elegant on the palate, harmonious, persistent and well balanced, with a pleasant finish.",
+            "de": "Roséwein aus roten Trauben der Region, vom Weingut als Merlot Rosé vorgestellt, temperaturgesteuert vergoren und im Edelstahl, danach in der Flasche ausgebaut. Blassrosa, florale Nase mit Noten von Banane, Ananas, Birne, Walderdbeere und Wildkirsche. Am Gaumen frisch und elegant, harmonisch, anhaltend und ausgewogen, mit angenehmem Abgang."
+          },
+          "a": {
+            "it": "Si abbina a piatti freschi, saporiti e di carattere: antipasti, primi, carne o pesce, salse. Servire a 8-10 °C.",
+            "en": "Pairs with fresh, flavourful dishes with character: starters, pasta, meat or fish, sauces. Serve at 8-10 °C.",
+            "de": "Passt zu frischen, würzigen Gerichten mit Charakter: Vorspeisen, Pasta, Fleisch oder Fisch, Saucen. Bei 8-10 °C servieren."
+          }
+        },
+        "V-84-4": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Pecorino in purezza, fermentato a temperatura controllata e affinato in acciaio e poi in bottiglia. Verdolino con riflessi paglierini; al naso abbastanza intenso e persistente, con sentori di frutta tropicale, fiori bianchi ed erbe aromatiche. Al palato è armonico, persistente, di ottima freschezza e ben equilibrato.",
+            "en": "Pure Pecorino, fermented at controlled temperature and aged in stainless steel and then in bottle. Greenish with straw-yellow hints; a fairly intense, persistent nose of tropical fruit, white flowers and aromatic herbs. Harmonious on the palate, persistent, very fresh and well balanced.",
+            "de": "Reinsortiger Pecorino, temperaturgesteuert vergoren, im Edelstahl und danach in der Flasche ausgebaut. Grünlich mit strohgelben Reflexen; recht intensive, anhaltende Nase mit tropischen Früchten, weißen Blüten und Kräutern. Am Gaumen harmonisch, anhaltend, sehr frisch und ausgewogen."
+          },
+          "a": {
+            "it": "Ideale con piatti delicati di pesce, carni bianche e formaggi freschi. Servire a 8-10 °C.",
+            "en": "Ideal with delicate fish dishes, white meat and fresh cheeses. Serve at 8-10 °C.",
+            "de": "Ideal zu feinen Fischgerichten, hellem Fleisch und Frischkäse. Bei 8-10 °C servieren."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.faustofalcone.com/",
+        "https://www.faustofalcone.com/carmen/",
+        "https://www.faustofalcone.com/cerasuolo-abruzzo-doc-dautma/",
+        "https://www.faustofalcone.com/pecorino/",
+        "https://www.faustofalcone.com/montepulciano-dabruzzo/",
+        "https://www.faustofalcone.com/rosato/"
+      ],
+      "gal": [
+        "gal-V-84-1",
+        "gal-V-84-2",
+        "gal-V-84-3"
+      ]
     }
   ],
   "IMG": {
@@ -35099,6 +35270,15 @@ window.VETRINE = {
     "prod-V-83-0": "img/v83-prod-1.jpg",
     "prod-V-83-1": "img/v83-prod-2.jpg",
     "prod-V-83-2": "img/v83-prod-3.jpg",
-    "prod-V-83-3": "img/v83-prod-4.jpg"
+    "prod-V-83-3": "img/v83-prod-4.jpg",
+    "logo-V-84": "https://www.faustofalcone.com/wp-content/uploads/2021/01/Logo-faustofalconewine-PNG_white.png",
+    "gal-V-84-1": "https://www.faustofalcone.com/wp-content/uploads/2021/10/faustofalconewine-vino-di-nicchia.jpg",
+    "gal-V-84-2": "https://www.faustofalcone.com/wp-content/uploads/2020/12/faustofalconewine-3.jpg",
+    "gal-V-84-3": "https://www.faustofalcone.com/wp-content/uploads/2020/12/faustofalconewine-4.jpg",
+    "prod-V-84-0": "https://www.faustofalcone.com/wp-content/uploads/2026/04/carmen-prova.png",
+    "prod-V-84-1": "https://www.faustofalcone.com/wp-content/uploads/2026/04/montepulciano-fausto-falcone-etichetta-2026-2.png",
+    "prod-V-84-2": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Dautma-cerasuolo.png",
+    "prod-V-84-3": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Nina-Merlot-Rosato.png",
+    "prod-V-84-4": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Scazzitt-vino-pecorino.png"
   }
 };
