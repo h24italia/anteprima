@@ -33759,6 +33759,148 @@ window.VETRINE = {
         "gal-V-84-2",
         "gal-V-84-3"
       ]
+    },
+    {
+      "id": "V-87",
+      "n": "Azienda Agricola Sosol",
+      "cat": "vino",
+      "reg": "Friuli-Venezia Giulia",
+      "city": "Oslavia, Gorizia (GO)",
+      "lat": 45.965,
+      "lng": 13.597,
+      "y": 2019,
+      "certs": [
+        "DOC",
+        "IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "L'Azienda Agricola Sosol nasce a Oslavia nel 2019, quando il giovane Ivan Sosol decide di riprendere e coltivare i vigneti del nonno, in un'area di confine con la Slovenia, nel Collio, il Brda sloveno. Con la vendemmia 2019 arriva il primo imbottigliamento, 2.500 bottiglie prodotte nella piccola cantina del nonno rimessa a norma; da allora il mercato ha premiato la cantina, che oggi arriva a 15.000 bottiglie. Nel lavoro in cantina e nella ricerca dei mercati Ivan è affiancato dal padre Mariano. La filosofia si riassume in semplicità, originalità e autenticità: una produzione volutamente limitata a cinque vini, con un ritorno ai gusti di una volta fatto di macerazioni sulle bucce, vini non filtrati e tagli pensati vigneto per vigneto, oltre a produzioni sperimentali su richiesta di clienti esteri. Nel 2025 la guida Winemag Top 100 l'ha nominata Cantina dell'anno per il Nord Italia.",
+        "en": "Azienda Agricola Sosol was founded in Oslavia in 2019, when young Ivan Sosol decided to take over and farm his grandfather's vineyards, in a border area with Slovenia, in the Collio, known in Slovenia as Brda. The 2019 harvest brought the first bottling, 2,500 bottles made in the grandfather's small cellar, brought up to standard; since then the market has rewarded the winery, which now produces up to 15,000 bottles. In the cellar and in finding new markets Ivan is supported by his father Mariano. The philosophy comes down to simplicity, originality and authenticity: production deliberately limited to five wines, with a return to the tastes of the past through skin maceration, unfiltered wines and blends designed vineyard by vineyard, as well as experimental batches made to order for foreign clients. In 2025 the Winemag Top 100 guide named it Winery of the Year for Northern Italy.",
+        "de": "Die Azienda Agricola Sosol entstand 2019 in Oslavia, als der junge Ivan Sosol beschloss, die Weinberge seines Großvaters zu übernehmen und zu bewirtschaften, im Grenzgebiet zu Slowenien, im Collio, slowenisch Brda. Mit der Lese 2019 kam die erste Abfüllung: 2.500 Flaschen aus dem kleinen, neu hergerichteten Keller des Großvaters; seitdem hat der Markt das Weingut belohnt, das heute bis zu 15.000 Flaschen erzeugt. Im Keller und bei der Suche nach Märkten steht Ivan sein Vater Mariano zur Seite. Die Philosophie lässt sich in Einfachheit, Originalität und Authentizität zusammenfassen: eine bewusst auf fünf Weine begrenzte Produktion, mit einer Rückkehr zu den Geschmäckern von früher durch Maischegärung, ungefilterte Weine und Cuvées, die Weinberg für Weinberg gedacht sind, dazu Versuchsabfüllungen auf Bestellung ausländischer Kunden. 2025 kürte der Führer Winemag Top 100 das Weingut zur Kellerei des Jahres für Norditalien."
+      },
+      "sub": [
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "macerati",
+          "cat": "vino",
+          "n": {
+            "it": "Ramato e macerati",
+            "en": "Ramato and skin-contact wines",
+            "de": "Ramato und maischevergorene Weine"
+          }
+        },
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Ribolla Gialla Collio DOC 2023",
+          "vino bianco · 12% vol",
+          "bianchi"
+        ],
+        [
+          "Friulano Collio DOC 2023",
+          "vino bianco · 13% vol",
+          "bianchi"
+        ],
+        [
+          "Borjač, Bianco Venezia Giulia IGT 2023",
+          "vino bianco · 12,5% vol",
+          "bianchi"
+        ],
+        [
+          "Bakren, Pinot Grigio ramato Venezia Giulia IGT 2023",
+          "vino ramato · 13,5% vol",
+          "macerati"
+        ],
+        [
+          "Merlot Collio DOC 2022",
+          "vino rosso · 13% vol",
+          "rossi"
+        ]
+      ],
+      "pd": {
+        "V-87-0": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Ribolla Gialla in purezza da un vigneto di 20 anni a Oslavia, allevato a guyot con rese di 50-60 quintali per ettaro. Le uve si raccolgono nell'ultima decade di settembre o comunque molto mature; macerazione di 24-36 ore, pressatura soffice, fermentazione in acciaio per 14 giorni e affinamento in acciaio per circa 8 mesi prima dell'imbottigliamento.",
+            "en": "100% Ribolla Gialla from a 20-year-old vineyard in Oslavia, guyot-trained with yields of 50-60 quintals per hectare. The grapes are picked in the last ten days of September or when very ripe; 24-36 hours of maceration, soft pressing, 14 days of fermentation in steel and about 8 months of ageing in steel before bottling.",
+            "de": "Reinsortige Ribolla Gialla aus einem 20 Jahre alten Weinberg in Oslavia, Guyot-Erziehung, Erträge von 50-60 Doppelzentnern pro Hektar. Lese in den letzten zehn Septembertagen oder bei sehr reifen Trauben; 24-36 Stunden Maischestandzeit, sanfte Pressung, 14 Tage Gärung im Stahl und rund 8 Monate Ausbau im Stahl vor der Abfüllung."
+          }
+        },
+        "V-87-1": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Friulano (Tocai) in purezza da un vigneto di 15 anni a Oslavia, allevato a guyot con rese di 50-60 quintali per ettaro. Vendemmia nella seconda decade di settembre con uve molto mature; macerazione a freddo di 3-6 ore, pressatura soffice, fermentazione in acciaio e affinamento in acciaio per 8 mesi prima dell'imbottigliamento.",
+            "en": "100% Friulano (Tocai) from a 15-year-old vineyard in Oslavia, guyot-trained with yields of 50-60 quintals per hectare. Harvested in mid-September with very ripe grapes; 3-6 hours of cold maceration, soft pressing, fermentation in steel and 8 months of ageing in steel before bottling.",
+            "de": "Reinsortiger Friulano (Tocai) aus einem 15 Jahre alten Weinberg in Oslavia, Guyot-Erziehung, Erträge von 50-60 Doppelzentnern pro Hektar. Lese Mitte September mit sehr reifen Trauben; 3-6 Stunden Kaltmazeration, sanfte Pressung, Gärung im Stahl und 8 Monate Ausbau im Stahl vor der Abfüllung."
+          }
+        },
+        "V-87-2": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Blend di uve bianche di Ribolla Gialla, Malvasia, Friulano e Chardonnay da vigneti di 25-30 anni a Oslavia, allevati a guyot con rese di 40-60 quintali per ettaro. Le uve sono raccolte tutte nello stesso giorno, a perfetta maturazione, di solito dopo la metà di settembre; macerazione di almeno 24-36 ore, pressatura soffice, fermentazione in acciaio per 15 giorni e affinamento in acciaio per circa 8 mesi.",
+            "en": "A blend of Ribolla Gialla, Malvasia, Friulano and Chardonnay from 25-30-year-old vineyards in Oslavia, guyot-trained with yields of 40-60 quintals per hectare. All the grapes are picked on the same day at perfect ripeness, usually after mid-September; at least 24-36 hours of maceration, soft pressing, 15 days of fermentation in steel and about 8 months of ageing in steel.",
+            "de": "Cuvée aus Ribolla Gialla, Malvasia, Friulano und Chardonnay aus 25-30 Jahre alten Weinbergen in Oslavia, Guyot-Erziehung, Erträge von 40-60 Doppelzentnern pro Hektar. Alle Trauben werden am selben Tag in perfekter Reife gelesen, meist nach Mitte September; mindestens 24-36 Stunden Maischestandzeit, sanfte Pressung, 15 Tage Gärung im Stahl und rund 8 Monate Ausbau im Stahl."
+          }
+        },
+        "V-87-3": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Pinot Grigio in purezza da un vigneto di 40 anni a Oslavia, allevato a guyot con rese di 50-60 quintali per ettaro e vendemmiato a piena maturazione. Macerazione sulle bucce per 2-3 giorni, mirata a estrarre aromi, tannini, colore, eleganza e morbidezza, poi pressatura soffice e affinamento solo in acciaio, senza legno. Bakren in sloveno significa ramato, il colore che il vino prende dalle bucce.",
+            "en": "100% Pinot Grigio from a 40-year-old vineyard in Oslavia, guyot-trained with yields of 50-60 quintals per hectare and harvested fully ripe. 2-3 days of skin maceration, aimed at drawing out aroma, tannin, colour, elegance and softness, then soft pressing and ageing in steel only, no wood. Bakren is Slovenian for copper, the colour the wine takes from the skins.",
+            "de": "Reinsortiger Pinot Grigio aus einem 40 Jahre alten Weinberg in Oslavia, Guyot-Erziehung, Erträge von 50-60 Doppelzentnern pro Hektar, voll ausgereift gelesen. 2-3 Tage Maischegärung, um Aromen, Tannine, Farbe, Eleganz und Weichheit herauszuholen, danach sanfte Pressung und Ausbau nur im Stahl, ohne Holz. Bakren heißt auf Slowenisch kupferfarben, die Farbe, die der Wein von den Schalen erhält."
+          }
+        },
+        "V-87-4": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Merlot in purezza da un vigneto di 25 anni a Oslavia, allevato a guyot con rese di 40-50 quintali per ettaro e vendemmiato a elevata maturazione. Vinificazione sulle bucce in tini per circa 16 giorni, con rimontaggi manuali almeno quattro volte al giorno; affinamento in botti di rovere da 500 litri per circa 14 mesi e poi in acciaio per almeno 6-12 mesi prima dell'imbottigliamento.",
+            "en": "100% Merlot from a 25-year-old vineyard in Oslavia, guyot-trained with yields of 40-50 quintals per hectare and harvested very ripe. Fermented on the skins in vats for about 16 days, with manual pump-overs at least four times a day; aged in 500-litre oak barrels for about 14 months and then in steel for at least 6-12 months before bottling.",
+            "de": "Reinsortiger Merlot aus einem 25 Jahre alten Weinberg in Oslavia, Guyot-Erziehung, Erträge von 40-50 Doppelzentnern pro Hektar, sehr reif gelesen. Rund 16 Tage Maischegärung in Bottichen mit mindestens viermal täglichem manuellem Umpumpen; Ausbau rund 14 Monate in 500-Liter-Eichenfässern, danach mindestens 6-12 Monate im Stahl vor der Abfüllung."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.sosol.it/",
+        "https://www.sosol.it/services-4",
+        "https://www.sosol.it/_files/ugd/3353f1_6ff417b03da944148dcf8a96316ec594.pdf"
+      ],
+      "gal": [
+        "gal-V-87-1",
+        "gal-V-87-2"
+      ]
     }
   ],
   "IMG": {
@@ -35279,6 +35421,14 @@ window.VETRINE = {
     "prod-V-84-1": "https://www.faustofalcone.com/wp-content/uploads/2026/04/montepulciano-fausto-falcone-etichetta-2026-2.png",
     "prod-V-84-2": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Dautma-cerasuolo.png",
     "prod-V-84-3": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Nina-Merlot-Rosato.png",
-    "prod-V-84-4": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Scazzitt-vino-pecorino.png"
+    "prod-V-84-4": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Scazzitt-vino-pecorino.png",
+    "logo-V-87": "https://static.wixstatic.com/media/3353f1_fff5ebf930c44d89957d7c625a509f60~mv2.png",
+    "gal-V-87-1": "https://static.wixstatic.com/media/3353f1_5ff3576496ac40dfaff57a1e1c6b46b5~mv2.jpg/v1/fill/w_1400,h_788,al_c,q_85/sosol-oslavia.jpg",
+    "gal-V-87-2": "https://static.wixstatic.com/media/3353f1_c86041d2853a4590ae8ddc553d78be06~mv2.jpg",
+    "prod-V-87-0": "https://static.wixstatic.com/media/3353f1_88cdd3f2254e42338d13c1feee62993e~mv2.png",
+    "prod-V-87-1": "https://static.wixstatic.com/media/3353f1_c95f7cfb3ba64a3a9f1849bf47a5d5c1~mv2.png",
+    "prod-V-87-2": "https://static.wixstatic.com/media/3353f1_942eab6f70d5443683e81ec95800b69d~mv2.png",
+    "prod-V-87-3": "https://static.wixstatic.com/media/3353f1_200137f313774d3eb8e087f81349b1b8~mv2.png",
+    "prod-V-87-4": "https://static.wixstatic.com/media/3353f1_5fef2efd1dcc45a5a5bb93a5c8ed2338~mv2.png"
   }
 };
