@@ -33901,6 +33901,388 @@ window.VETRINE = {
         "gal-V-87-1",
         "gal-V-87-2"
       ]
+    },
+    {
+      "id": "V-89",
+      "n": "Azienda Agricola Luigi Drocco",
+      "cat": "vino",
+      "reg": "Piemonte",
+      "city": "Alba (CN)",
+      "lat": 44.676,
+      "lng": 8.046,
+      "y": 1959,
+      "certs": [
+        "DOCG",
+        "DOC"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "L'Azienda Agricola Luigi Drocco, conosciuta anche come Cascina Pontepietra, si trova ai piedi del versante est della collina di Diano d'Alba, sul confine tra i comuni di Alba e Diano d'Alba, nelle Langhe. La famiglia è in cascina dal 1959, quando Luigi era ancora un bambino e un solo ettaro era a vigneto; nel 1978 arrivano i primi imbottigliamenti e la prima etichetta. Oggi Luigi lavora con la moglie Silvana e i figli Fabrizio e Roberto su 15 ettari di vigne. È una cantina che ha spesso anticipato i tempi: già negli anni '80 vinificava Arneis e Chardonnay, quando i bianchi di Langa non avevano ancora una DOC, ed è stata tra le pochissime a produrre il vino Alba fin dalla nascita della denominazione nel 2010. Dal 2016 non usa più diserbanti ed è stata azienda pilota del progetto The Green Experience, di cui ha ottenuto la certificazione: concimazione solo organica, solfiti molto limitati, nessun coadiuvante di origine animale in cantina e una viticoltura in simbiosi che ridà vita al suolo con funghi e microrganismi.",
+        "en": "Azienda Agricola Luigi Drocco, also known as Cascina Pontepietra, lies at the foot of the eastern slope of the Diano d'Alba hill, on the border between the municipalities of Alba and Diano d'Alba, in the Langhe. The family has been on the farm since 1959, when Luigi was still a child and only one hectare was under vine; the first bottlings and the first label came in 1978. Today Luigi works with his wife Silvana and their sons Fabrizio and Roberto on 15 hectares of vineyards. The winery has often been ahead of its time: it was already making Arneis and Chardonnay in the 1980s, when Langhe whites had no DOC yet, and it was one of the very few to produce the Alba wine from the birth of the appellation in 2010. Since 2016 it has used no herbicides and was a pilot estate of The Green Experience project, for which it is certified: organic fertilisation only, very limited sulphites, no animal-derived processing aids in the cellar and a symbiotic approach to viticulture that brings the soil back to life with fungi and micro-organisms.",
+        "de": "Die Azienda Agricola Luigi Drocco, auch als Cascina Pontepietra bekannt, liegt am Fuß des Osthangs des Hügels von Diano d'Alba, an der Grenze zwischen den Gemeinden Alba und Diano d'Alba, in den Langhe. Die Familie lebt seit 1959 auf dem Hof, als Luigi noch ein Kind war und nur ein Hektar mit Reben bepflanzt war; 1978 folgten die ersten Abfüllungen und das erste Etikett. Heute arbeitet Luigi mit seiner Frau Silvana und den Söhnen Fabrizio und Roberto auf 15 Hektar Rebfläche. Das Weingut war seiner Zeit oft voraus: Schon in den 1980er-Jahren kelterte es Arneis und Chardonnay, als die Weißweine der Langhe noch keine DOC hatten, und es gehörte zu den ganz wenigen, die den Wein Alba seit Entstehung der Appellation 2010 erzeugen. Seit 2016 verzichtet es auf Herbizide und war Pilotbetrieb des Projekts The Green Experience, dessen Zertifizierung es besitzt: ausschließlich organische Düngung, sehr wenig Sulfite, keine Hilfsstoffe tierischen Ursprungs im Keller und ein Weinbau in Symbiose, der den Boden mit Pilzen und Mikroorganismen wiederbelebt."
+      },
+      "sub": [
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "bollicine",
+          "cat": "vino",
+          "n": {
+            "it": "Dolci e bollicine",
+            "en": "Sweet and sparkling wines",
+            "de": "Süß- und Schaumweine"
+          }
+        },
+        {
+          "k": "chinato",
+          "cat": "vino",
+          "n": {
+            "it": "Vino chinato",
+            "en": "Chinato (aromatised wine)",
+            "de": "Chinato (aromatisierter Wein)"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Barolo Riserva DOCG",
+          "vino rosso · 75 cl · 14-15% vol · cartone da 6",
+          "rossi"
+        ],
+        [
+          "Alba DOC",
+          "vino rosso · 75 cl · 14-14,5% vol · cartone da 6",
+          "rossi"
+        ],
+        [
+          "Vigiu, Langhe Rosso DOC",
+          "vino rosso · 13,5-14% vol",
+          "rossi"
+        ],
+        [
+          "Nebbiolo d'Alba Superiore DOC",
+          "vino rosso · 13,5-14,5% vol",
+          "rossi"
+        ],
+        [
+          "Nebbiolo d'Alba DOC",
+          "vino rosso · 12,5-13,5% vol",
+          "rossi"
+        ],
+        [
+          "Barbera d'Alba Superiore DOC",
+          "vino rosso · 12,5-13,5% vol",
+          "rossi"
+        ],
+        [
+          "Diano d'Alba DOC, Sörì Piani e Sörì Pittatori",
+          "vino rosso · 13-14% vol",
+          "rossi"
+        ],
+        [
+          "Villa Felice, Dolcetto d'Alba Superiore DOC",
+          "vino rosso · 15% vol",
+          "rossi"
+        ],
+        [
+          "Pontepietra, Dolcetto d'Alba DOC",
+          "vino rosso · 12,5-13,5% vol",
+          "rossi"
+        ],
+        [
+          "Dolcetto d'Alba DOC",
+          "vino rosso · 12-12,5% vol",
+          "rossi"
+        ],
+        [
+          "Langhe Arneis DOC",
+          "vino bianco · 12,5-13,5% vol",
+          "bianchi"
+        ],
+        [
+          "Langhe Chardonnay DOC",
+          "vino bianco · 12-12,5% vol",
+          "bianchi"
+        ],
+        [
+          "Langhe Favorita DOC",
+          "vino bianco · 12-13% vol",
+          "bianchi"
+        ],
+        [
+          "Moscato d'Asti",
+          "vino bianco dolce · 75 cl · 5-5,5% vol · cartone da 12",
+          "bollicine"
+        ],
+        [
+          "Pontepietra Brut",
+          "vino spumante brut · 12-12,5% vol",
+          "bollicine"
+        ],
+        [
+          "San Pè, Dolcetto d'Alba Chinato",
+          "vino aromatizzato",
+          "chinato"
+        ]
+      ],
+      "pd": {
+        "V-89-0": {
+          "c": [
+            "DOCG"
+          ],
+          "d": {
+            "it": "Il vino più nobile del Piemonte, in una produzione limitatissima: 1.500 bottiglie. Nebbiolo in purezza, sottovarietà Michet, dalle colline di Monforte in regione Bussia, con esposizione a sud, su terre molto bianche e leggere di medio impasto argilloso e sabbioso. Resa di 60 quintali per ettaro, vendemmia manuale in cassetta, lunga fermentazione in tini di legno con follature frequenti, 50 mesi in botte grande di rovere di Slavonia e 6 mesi in bottiglia. Profumo intenso e nobile con una nota speziata di legno; sapore austero, caldo, avvolgente, pieno e vellutato. Un rosso di enorme struttura e persistenza per le carni rosse, la selvaggina e le grandi occasioni. Servire a 19-21 °C.",
+            "en": "Piedmont's noblest wine, in a tiny production of 1,500 bottles. 100% Nebbiolo, Michet sub-variety, from the hills of Monforte in the Bussia area, south-facing, on very white, light soils of clay and sand. Yield of 60 quintals per hectare, hand harvest in crates, long fermentation in wooden vats with frequent punch-downs, 50 months in large Slavonian oak casks and 6 months in bottle. Intense, noble nose with a spicy note of oak; austere, warm, enveloping, full and velvety on the palate. A red of enormous structure and length for red meat, game and great occasions. Serve at 19-21 °C.",
+            "de": "Der edelste Wein des Piemont, in einer winzigen Auflage von 1.500 Flaschen. Reinsortiger Nebbiolo der Spielart Michet von den Hügeln von Monforte in der Lage Bussia, nach Süden ausgerichtet, auf sehr hellen, leichten Böden aus Ton und Sand. Ertrag 60 Doppelzentner pro Hektar, Handlese in Kisten, lange Gärung in Holzbottichen mit häufigem Unterstoßen, 50 Monate im großen Fass aus slawonischer Eiche und 6 Monate in der Flasche. Intensiver, edler Duft mit würziger Holznote; streng, warm, umhüllend, voll und samtig am Gaumen. Ein Rotwein von enormer Struktur und Länge zu rotem Fleisch, Wild und großen Anlässen. Bei 19-21 °C servieren."
+          }
+        },
+        "V-89-1": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il vino simbolo della cantina, tra le pochissime ad averlo vinificato fin dalla prima vendemmia della denominazione, nel 2010. È il tipico taglio albese di Nebbiolo, Barbera e Dolcetto, da vigne ad Alba e Diano d'Alba esposte a sud e sud-est. Le tre uve subiscono drastici diradamenti per ottenere concentrazione; seguono 40 giorni di fermentazione con follature quotidiane, bâtonnage settimanali sulle fecce per 6 mesi, da 6 a 10 mesi in legno di rovere e 8 mesi in bottiglia. Profumo fruttato e armonico con note di rosa e frutta matura e un finale speziato; sorso caldo e avvolgente, setoso, ammandorlato nel retrogusto, con finale di ciliegia matura. Raggiunge l'apice dopo 3 anni e dura 8-10 anni. L'etichetta è dedicata a Giorgia ed Enrico, nipoti di Luigi. Servire a 18-20 °C con salumi stagionati, brasati, selvaggina e formaggi stagionati.",
+            "en": "The winery's flagship, one of the very few to have made it since the appellation's first harvest in 2010. It is the classic Alba blend of Nebbiolo, Barbera and Dolcetto, from south and south-east facing vineyards in Alba and Diano d'Alba. All three varieties are heavily thinned for concentration; then 40 days of fermentation with daily punch-downs, weekly lees stirring for 6 months, 6 to 10 months in oak and 8 months in bottle. Fruity, harmonious nose with notes of rose and ripe fruit and a spicy finish; warm, enveloping and silky on the palate, with an almond aftertaste and a ripe cherry finish. It peaks after 3 years and keeps for 8-10 years. The label is dedicated to Giorgia and Enrico, Luigi's grandchildren. Serve at 18-20 °C with aged cured meats, braised meat, game and mature cheeses.",
+            "de": "Der Leitwein des Hauses, das zu den ganz wenigen gehört, die ihn seit der ersten Lese der Appellation 2010 erzeugen. Die typische Cuvée aus Alba mit Nebbiolo, Barbera und Dolcetto, aus nach Süden und Südosten ausgerichteten Weinbergen in Alba und Diano d'Alba. Alle drei Sorten werden für mehr Konzentration stark ausgedünnt; es folgen 40 Tage Gärung mit täglichem Unterstoßen, wöchentliche Bâtonnage auf der Hefe über 6 Monate, 6 bis 10 Monate im Eichenholz und 8 Monate in der Flasche. Fruchtiger, harmonischer Duft mit Noten von Rose und reifer Frucht und würzigem Ausklang; warm, umhüllend und seidig am Gaumen, mit Mandelnote im Nachhall und einem Finale von reifer Kirsche. Erreicht seinen Höhepunkt nach 3 Jahren und hält 8-10 Jahre. Das Etikett ist Giorgia und Enrico gewidmet, den Enkeln von Luigi. Bei 18-20 °C zu gereifter Wurst, Schmorgerichten, Wild und gereiftem Käse servieren."
+          }
+        },
+        "V-89-2": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Vigiu in piemontese significa Luigi, il capostipite dell'azienda, che in questo vino ha fuso tradizione e sapienza vinificando uve autoctone di Langa. Affina in piccole botti di legno e matura poi in bottiglia. Colore rosso rubino intenso con riflessi tendenti al mattone; al palato è di buona struttura, persistente, armonico, morbido e vellutato, di giusta acidità (6 g/l), con sensazioni di frutti rossi alternate a spezie, vaniglia e rosa canina. Si consiglia di stappare la bottiglia qualche ora prima e di servirlo a 18-20 °C.",
+            "en": "Vigiu is Piedmontese for Luigi, the founder of the estate, who brought tradition and know-how together in this wine made from native Langhe grapes. It ages in small wooden barrels and then matures in bottle. Deep ruby red with brick-tinged highlights; well structured, long, harmonious, soft and velvety on the palate, with balanced acidity (6 g/l) and red fruit alternating with spice, vanilla and dog rose. Best opened a few hours ahead and served at 18-20 °C.",
+            "de": "Vigiu heißt auf Piemontesisch Luigi, der Gründer des Betriebs, der in diesem Wein aus heimischen Langhe-Trauben Tradition und Können vereint hat. Ausbau in kleinen Holzfässern, danach Reifung in der Flasche. Intensives Rubinrot mit ziegelroten Reflexen; am Gaumen gut strukturiert, anhaltend, harmonisch, weich und samtig, mit ausgewogener Säure (6 g/l) und roten Früchten im Wechsel mit Gewürzen, Vanille und Hagebutte. Am besten einige Stunden vorher öffnen und bei 18-20 °C servieren."
+          }
+        },
+        "V-89-3": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Nebbiolo in purezza, messo in vendita dopo un anno di maturazione in vasca e adatto all'affinamento in bottiglia. Rosso rubino non molto intenso; profumo fine, elegante e persistente, con sentori di violetta, fiori appassiti, spezie dolci, pepe, chiodi di garofano e liquirizia. Il sorso è gradevolmente amarognolo e fruttato, vellutato, ordinato e preciso. Nelle annate migliori mantiene ottime caratteristiche anche dopo tre anni di invecchiamento. Acidità 6-7 g/l. Servire a 18 °C con carni brasate, selvaggina e sughi saporiti.",
+            "en": "100% Nebbiolo, released after a year maturing in tank and suited to bottle ageing. Ruby red, not very deep; a fine, elegant and persistent nose with hints of violet, dried flowers, sweet spice, pepper, cloves and liquorice. The palate is pleasantly bitter and fruity, velvety, tidy and precise. In the best vintages it holds its qualities well even after three years of ageing. Acidity 6-7 g/l. Serve at 18 °C with braised meat, game and rich sauces.",
+            "de": "Reinsortiger Nebbiolo, nach einem Jahr Reifung im Tank in den Verkauf gebracht und für die Flaschenreife geeignet. Nicht sehr tiefes Rubinrot; feiner, eleganter und anhaltender Duft mit Anklängen an Veilchen, getrocknete Blüten, süße Gewürze, Pfeffer, Nelken und Lakritz. Am Gaumen angenehm bitter und fruchtig, samtig, geordnet und präzise. In den besten Jahrgängen bewahrt er seine Qualitäten auch nach drei Jahren Reife. Säure 6-7 g/l. Bei 18 °C zu Schmorfleisch, Wild und kräftigen Saucen servieren."
+          }
+        },
+        "V-89-4": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Nebbiolo in purezza: un rosso di corpo e struttura, dal carattere astringente da giovane, più vellutato e aromatico con il tempo. Al naso fiori di campo, in bocca un'esplosione di frutti rossi e frutti di bosco. Acidità 6-7 g/l. È il vino giusto per un pasto importante e si adatta ai piatti tipici della cucina piemontese: carni brasate, selvaggina e sughi saporiti. Servire a 16-18 °C.",
+            "en": "100% Nebbiolo: a red with body and structure, astringent when young, more velvety and aromatic with time. Wild flowers on the nose, a burst of red and forest fruit on the palate. Acidity 6-7 g/l. The right wine for an important meal, it suits the classic dishes of Piedmontese cooking: braised meat, game and rich sauces. Serve at 16-18 °C.",
+            "de": "Reinsortiger Nebbiolo: ein Rotwein mit Körper und Struktur, in der Jugend adstringierend, mit der Zeit samtiger und aromatischer. In der Nase Wiesenblumen, am Gaumen eine Fülle roter Früchte und Waldbeeren. Säure 6-7 g/l. Der richtige Wein für ein großes Essen, passend zu den typischen Gerichten der piemontesischen Küche: Schmorfleisch, Wild und kräftige Saucen. Bei 16-18 °C servieren."
+          }
+        },
+        "V-89-5": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Selezione di uve Barbera in purezza dell'area albese, messa in vendita dopo 8 mesi di affinamento in vasca e adatta all'affinamento in bottiglia. Rosso rubino carico, tendente al granata con il tempo; profumo vinoso, intenso e delicato; sapore rotondo, morbido, quasi vellutato e molto bilanciato, con una vena fresca e fruttata. Acidità 6-6,5 g/l. Servire a 18 °C con carni brasate, bolliti e selvaggina.",
+            "en": "A selection of 100% Barbera grapes from the Alba area, released after 8 months in tank and suited to bottle ageing. Deep ruby red, turning garnet with time; a vinous, intense yet delicate nose; round, soft, almost velvety and very well balanced on the palate, with a fresh, fruity streak. Acidity 6-6.5 g/l. Serve at 18 °C with braised meat, boiled meats and game.",
+            "de": "Auswahl reinsortiger Barbera-Trauben aus dem Gebiet von Alba, nach 8 Monaten im Tank in den Verkauf gebracht und für die Flaschenreife geeignet. Tiefes Rubinrot, mit der Zeit ins Granatrote spielend; weiniger, intensiver und zugleich feiner Duft; rund, weich, fast samtig und sehr ausgewogen am Gaumen, mit frischer, fruchtiger Ader. Säure 6-6,5 g/l. Bei 18 °C zu Schmorfleisch, gekochtem Fleisch und Wild servieren."
+          }
+        },
+        "V-89-6": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il Dolcetto della collina di Diano, il promontorio che si affaccia su Alba e sulle Langhe: solo il territorio del comune di Diano, suddiviso nei suoi sörì, può fregiarsi di questa denominazione. Le uve vengono dai sörì Piani e Pittatori, su marne tufacee bianche. Vinificazione tradizionale in rosso. È un vino strutturato e importante, con profumi che evolvono verso la mora e il lampone; gagliardo al palato, lascia una buona stoffa vellutata e un retrogusto ammandorlato. Longevità 4-5 anni. Regge tutto il pasto e dà il meglio con arrosti, stufati e stracotti, a 18-20 °C.",
+            "en": "Dolcetto from the Diano hill, the ridge overlooking Alba and the Langhe: only the territory of the municipality of Diano, divided into its sörì, may use this appellation. The grapes come from the Piani and Pittatori sörì, on white tufaceous marl. Traditional red vinification. A structured, serious wine whose aromas evolve towards blackberry and raspberry; vigorous on the palate, with a fine velvety texture and an almond aftertaste. Keeps for 4-5 years. It carries a whole meal and is at its best with roasts, stews and braised dishes, at 18-20 °C.",
+            "de": "Dolcetto vom Hügel von Diano, dem Höhenzug über Alba und den Langhe: Nur das Gemeindegebiet von Diano, gegliedert in seine Sörì, darf diese Herkunftsbezeichnung tragen. Die Trauben stammen aus den Sörì Piani und Pittatori, auf weißem Tuffmergel. Traditionelle Rotweinbereitung. Ein strukturierter, gewichtiger Wein, dessen Aromen sich zu Brombeere und Himbeere entwickeln; kraftvoll am Gaumen, mit samtiger Textur und Mandelnote im Nachhall. Haltbarkeit 4-5 Jahre. Begleitet ein ganzes Menü und passt am besten zu Braten, Schmor- und Eintopfgerichten, bei 18-20 °C."
+          }
+        },
+        "V-89-7": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Nasce sulle terre impervie delle colline di Alba e solo nelle annate ritenute idonee: Roberto e Fabrizio Drocco selezionano i grappoli già in vigna e in vendemmia raccolgono soltanto i migliori. Lunga fermentazione e macerazione di 15-20 giorni a temperatura controllata, poi 10 mesi sulle fecce con bâtonnage settimanali; imbottigliato in agosto, esce dal giugno dell'anno successivo. Colore rosso rubino intenso su fondo porporino, profumo di frutto ben espresso, sapore pieno e di bel nerbo, generoso e di carezzevole corposità. Longevità 5-6 anni. A 18-20 °C, in calice ampio, eccelle con primi asciutti, risotti, carni in umido, pollame nobile e ossibuchi.",
+            "en": "Made on the steep slopes of the Alba hills and only in vintages judged suitable: Roberto and Fabrizio Drocco select the bunches in the vineyard and pick only the best at harvest. Long fermentation and maceration of 15-20 days at controlled temperature, then 10 months on the lees with weekly stirring; bottled in August and released from June of the following year. Deep ruby red with a purple base, clearly expressed fruit on the nose, a full palate with good backbone, generous and caressingly full-bodied. Keeps for 5-6 years. At 18-20 °C, in a large glass, it shines with pasta dishes, risotto, stewed meat, fine poultry and ossobuco.",
+            "de": "Entsteht auf den steilen Lagen der Hügel von Alba und nur in Jahrgängen, die als geeignet gelten: Roberto und Fabrizio Drocco selektieren die Trauben schon im Weinberg und lesen nur die besten. Lange Gärung und Maischestandzeit von 15-20 Tagen bei kontrollierter Temperatur, dann 10 Monate auf der Hefe mit wöchentlicher Bâtonnage; Abfüllung im August, im Verkauf ab Juni des Folgejahres. Intensives Rubinrot mit purpurnem Grund, klar ausgeprägte Frucht in der Nase, voller Geschmack mit schönem Rückgrat, großzügig und schmeichelnd körperreich. Haltbarkeit 5-6 Jahre. Bei 18-20 °C im großen Kelch ideal zu Pastagerichten, Risotto, geschmortem Fleisch, edlem Geflügel und Ossobuco."
+          }
+        },
+        "V-89-8": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Vino selezionato da un unico appezzamento esposto a est e sud-est, ai piedi della collina dianese nel comune di Alba. Dolcetto in purezza, in vendita dopo 8 mesi di affinamento in vasca e 3 in bottiglia; raggiunge il massimo dell'espressione l'anno successivo alla produzione. Rosso rubino intenso con unghia viola carico, profumo molto fruttato, sapore rotondo e bilanciato: un rosso strutturato e fresco. Acidità 5,5-6 g/l. Servire a 16-18 °C con piatti importanti di carne o portate elaborate.",
+            "en": "A selected wine from a single plot facing east and south-east, at the foot of the Diano hill in the municipality of Alba. 100% Dolcetto, released after 8 months in tank and 3 in bottle; it reaches its fullest expression the year after production. Deep ruby red with a dark violet rim, a very fruity nose and a round, balanced palate: a structured, fresh red. Acidity 5.5-6 g/l. Serve at 16-18 °C with serious meat dishes or elaborate courses.",
+            "de": "Ausgewählter Wein aus einer einzigen Parzelle in Ost- und Südostlage, am Fuß des Hügels von Diano in der Gemeinde Alba. Reinsortiger Dolcetto, im Verkauf nach 8 Monaten im Tank und 3 in der Flasche; seinen vollen Ausdruck erreicht er im Jahr nach der Erzeugung. Intensives Rubinrot mit dunkelviolettem Rand, sehr fruchtiger Duft, runder und ausgewogener Geschmack: ein strukturierter, frischer Rotwein. Säure 5,5-6 g/l. Bei 16-18 °C zu gehaltvollen Fleischgerichten oder aufwendigen Gängen servieren."
+          }
+        },
+        "V-89-9": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Assemblaggio di uve Dolcetto in purezza da vigneti nel comune di Alba. Un rosso giovane, fresco, vinoso e fruttato: colore rosso rubino con unghia viola, profumo fresco, sapore rotondo e molto bilanciato, tutta la semplicità e l'armonia del Dolcetto. In vendita dopo 6 mesi di affinamento in vasca e uno in bottiglia, dà il meglio di sé a metà dell'anno successivo alla produzione. Acidità 5,5-6 g/l. Servire a 16-18 °C: accompagna un pasto completo.",
+            "en": "A blend of 100% Dolcetto grapes from vineyards in the municipality of Alba. A young, fresh, vinous and fruity red: ruby red with a violet rim, a fresh nose and a round, very balanced palate, with all the simplicity and harmony of Dolcetto. Released after 6 months in tank and one in bottle, it is at its best midway through the year after production. Acidity 5.5-6 g/l. Serve at 16-18 °C: it goes with a whole meal.",
+            "de": "Cuvée reinsortiger Dolcetto-Trauben aus Weinbergen in der Gemeinde Alba. Ein junger, frischer, weiniger und fruchtiger Rotwein: Rubinrot mit violettem Rand, frischer Duft, runder und sehr ausgewogener Geschmack, die ganze Schlichtheit und Harmonie des Dolcetto. Im Verkauf nach 6 Monaten im Tank und einem in der Flasche, am besten zur Mitte des Jahres nach der Erzeugung. Säure 5,5-6 g/l. Bei 16-18 °C servieren: begleitet ein ganzes Menü."
+          }
+        },
+        "V-89-10": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Selezione di uve Arneis in purezza dell'area albese, sulla destra del Tanaro. Un bianco di ottima struttura, giovane, fresco e aromatico, gradevolmente rotondo ed erbaceo, dal profumo intenso e dal gusto persistente. Giallo paglierino più o meno intenso con riflessi verdolini; grazie alla sua struttura mantiene la freschezza nel tempo. Acidità 5-6 g/l. Ottimo come aperitivo e con antipasti, carni bianche, pesce e formaggi. Servire a 9-12 °C.",
+            "en": "A selection of 100% Arneis grapes from the Alba area, on the right bank of the Tanaro. A white with excellent structure, young, fresh and aromatic, pleasantly round and herbaceous, with an intense nose and a lingering taste. Straw yellow of varying depth with greenish highlights; its structure lets it keep its freshness over time. Acidity 5-6 g/l. Excellent as an aperitif and with starters, white meat, fish and cheese. Serve at 9-12 °C.",
+            "de": "Auswahl reinsortiger Arneis-Trauben aus dem Gebiet von Alba, am rechten Ufer des Tanaro. Ein Weißwein mit hervorragender Struktur, jung, frisch und aromatisch, angenehm rund und kräuterig, mit intensivem Duft und anhaltendem Geschmack. Mehr oder weniger kräftiges Strohgelb mit grünlichen Reflexen; dank seiner Struktur bewahrt er lange seine Frische. Säure 5-6 g/l. Hervorragend als Aperitif und zu Vorspeisen, hellem Fleisch, Fisch und Käse. Bei 9-12 °C servieren."
+          }
+        },
+        "V-89-11": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il bianco storico della cantina, che lo vinifica dal 1988, quando si chiamava ancora di Langa perché nessuna DOC lo prevedeva, e che per questo vino ha ricevuto riconoscimenti in campo enologico. Chardonnay in purezza dell'area albese: di giusto corpo, un po' grasso, dal carattere importante, fresco e aromatico, con profumo intenso e gusto persistente. Giallo paglierino con sfumature verdoline, sapore asciutto. Corpo e struttura gli permettono di conservarsi e migliorare anche nell'anno successivo alla vinificazione. Acidità 6-7 g/l. Servire a 8-10 °C come aperitivo, con carni bianche, pesce, piatti saporiti e i formaggi di Langa.",
+            "en": "The winery's historic white, made since 1988, when it was still labelled di Langa because no DOC covered it, and a wine that has earned the estate recognition. 100% Chardonnay from the Alba area: medium-bodied, slightly rich, with real character, fresh and aromatic, with an intense nose and a lingering taste. Straw yellow with greenish tints, dry on the palate. Its body and structure let it keep and improve into the year after vinification. Acidity 6-7 g/l. Serve at 8-10 °C as an aperitif, with white meat, fish, flavourful dishes and Langhe cheeses.",
+            "de": "Der historische Weißwein des Hauses, seit 1988 gekeltert, als er noch di Langa hieß, weil keine DOC ihn vorsah, und für den das Weingut Auszeichnungen erhalten hat. Reinsortiger Chardonnay aus dem Gebiet von Alba: mittlerer Körper, leicht cremig, mit Charakter, frisch und aromatisch, mit intensivem Duft und anhaltendem Geschmack. Strohgelb mit grünlichen Nuancen, trocken am Gaumen. Körper und Struktur lassen ihn auch im Jahr nach der Weinbereitung reifen und gewinnen. Säure 6-7 g/l. Bei 8-10 °C als Aperitif, zu hellem Fleisch, Fisch, würzigen Gerichten und den Käsen der Langhe servieren."
+          }
+        },
+        "V-89-12": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Vitigno a bacca bianca che nei secoli ha conquistato i contadini di Langa fino a diventarne l'uva favorita. Le uve, Favorita in purezza, vengono dai vigneti sulle colline di Alba che digradano verso il Tanaro. Vinificazione in bianco con pressatura soffice e immediata separazione del mosto dalle bucce; fermentazione lenta a 15-17 °C in serbatoi termocondizionati, imbottigliamento nei primi mesi dell'anno. Colore giallo paglierino chiaro con riflessi verdognoli, profumo fresco ed elegante con sentori erbacei, sapore secco e armonico, vivacizzato da un leggero pétillant, con spiccata freschezza e buon corpo. Longevità 2 anni. Servire a 8-10 °C come aperitivo, con antipasti freddi di carne e piatti di pesce.",
+            "en": "A white grape that over the centuries won over the farmers of the Langhe to the point of becoming their favourite. The grapes, 100% Favorita, come from vineyards on the Alba hills sloping down to the Tanaro. White vinification with soft pressing and immediate separation of must from skins; slow fermentation at 15-17 °C in temperature-controlled tanks, bottling in the first months of the year. Pale straw yellow with greenish highlights, a fresh, elegant nose with herbaceous hints, a dry, harmonious palate enlivened by a light spritz, markedly fresh and with good body. Keeps for 2 years. Serve at 8-10 °C as an aperitif, with cold meat starters and fish dishes.",
+            "de": "Eine weiße Rebsorte, die über die Jahrhunderte die Bauern der Langhe für sich gewonnen hat, bis sie zu ihrer Lieblingstraube wurde. Die Trauben, reinsortige Favorita, stammen von den Hügeln von Alba, die zum Tanaro hin abfallen. Weißweinbereitung mit sanfter Pressung und sofortiger Trennung des Mosts von den Schalen; langsame Gärung bei 15-17 °C in temperaturgeführten Tanks, Abfüllung in den ersten Monaten des Jahres. Helles Strohgelb mit grünlichen Reflexen, frischer, eleganter Duft mit Kräuternoten, trockener, harmonischer Geschmack, belebt von leichtem Perlen, ausgeprägt frisch und mit gutem Körper. Haltbarkeit 2 Jahre. Bei 8-10 °C als Aperitif, zu kalten Fleischvorspeisen und Fischgerichten servieren."
+          }
+        },
+        "V-89-13": {
+          "c": [],
+          "d": {
+            "it": "Le uve arrivano dalle vigne di un amico di famiglia, tra Alba sud-est e Treiso, dove sono impiantate varietà di Moscato molto vecchie, preservate dal nonno. Diradamento dei grappoli per una resa di 75 quintali per ettaro, vendemmia manuale in cassetta, pressatura soffice; il mosto è tenuto a 0 °C fino a fine vendemmia e da novembre svolge tre fermentazioni a 14-15 °C per concentrare gli aromi. Dopo un mese di riposo in bottiglia è pronto per le feste. Aroma muschiato, delicato e intenso, con sentori di salvia e biancospino, glicine e tiglio, pesca e albicocca, limone e fiori d'arancio; al palato l'aroma dell'uva, con una vena acida in equilibrio con il dolce. Durata 2 anni. Servire a 7-11 °C con torte e pasticceria; in zona è classico con pane e salame, fichi o melone.",
+            "en": "The grapes come from the vineyards of a family friend, between south-east Alba and Treiso, planted with very old Moscato varieties preserved by his grandfather. Bunch thinning for a yield of 75 quintals per hectare, hand harvest in crates, soft pressing; the must is kept at 0 °C until the end of harvest and from November undergoes three fermentations at 14-15 °C to concentrate the aromas. After a month resting in bottle it is ready for the festive season. A musky, delicate yet intense aroma with hints of sage and hawthorn, wisteria and lime blossom, peach and apricot, lemon and orange blossom; on the palate the aroma of the grape itself, with acidity in balance with the sweetness. Keeps for 2 years. Serve at 7-11 °C with cakes and pastries; locally it is a classic with bread and salami, figs or melon.",
+            "de": "Die Trauben stammen aus den Weinbergen eines Freundes der Familie, zwischen dem Südosten von Alba und Treiso, wo sehr alte Moscato-Spielarten stehen, die schon sein Großvater bewahrt hat. Ausdünnung der Trauben für einen Ertrag von 75 Doppelzentnern pro Hektar, Handlese in Kisten, sanfte Pressung; der Most wird bis zum Ende der Lese bei 0 °C gehalten und durchläuft ab November drei Gärungen bei 14-15 °C, um die Aromen zu konzentrieren. Nach einem Monat Ruhe in der Flasche ist er bereit für die Festtage. Muskatwürziges, feines und intensives Aroma mit Noten von Salbei und Weißdorn, Glyzinie und Lindenblüte, Pfirsich und Aprikose, Zitrone und Orangenblüte; am Gaumen das Aroma der Traube, mit einer Säure im Gleichgewicht mit der Süße. Haltbarkeit 2 Jahre. Bei 7-11 °C zu Kuchen und Gebäck servieren; in der Gegend klassisch zu Brot und Salami, Feigen oder Melone."
+          }
+        },
+        "V-89-14": {
+          "c": [],
+          "d": {
+            "it": "Nato in cantina a metà degli anni '90 dal diradamento pre-vendemmiale delle uve Chardonnay e Arneis dell'azienda: una base fresca, leggera e ricca di profumi, ideale per uno spumante metodo Charmat con 6 mesi di riposo. Vigneti esposti a est e sud-est su terreno calcareo di medio impasto; raccolta manuale, pressatura soffice, fermentazione di 10 giorni a 15-16 °C, poi presa di spuma in autoclave con lieviti selezionati. Profumo fruttato e floreale. Servire a 9-12 °C come aperitivo, con antipasti e fritture, piatti grassi o dessert. L'annata non è al momento disponibile: per la prossima produzione si può chiedere direttamente alla cantina.",
+            "en": "Born in the cellar in the mid-1990s from the pre-harvest thinning of the estate's Chardonnay and Arneis grapes: a fresh, light, fragrant base, ideal for a Charmat-method sparkling wine with 6 months of rest. East and south-east facing vineyards on medium-textured limestone soil; hand harvest, soft pressing, 10 days of fermentation at 15-16 °C, then second fermentation in pressure tank with selected yeasts. Fruity, floral nose. Serve at 9-12 °C as an aperitif, with starters and fried food, rich dishes or dessert. The current vintage is not available at the moment: ask the winery about the next production.",
+            "de": "Entstand Mitte der 1990er-Jahre im Keller aus der Ausdünnung der hauseigenen Chardonnay- und Arneis-Trauben vor der Lese: ein frischer, leichter, duftreicher Grundwein, ideal für einen Schaumwein nach der Charmat-Methode mit 6 Monaten Ruhe. Weinberge in Ost- und Südostlage auf mittelschwerem Kalkboden; Handlese, sanfte Pressung, 10 Tage Gärung bei 15-16 °C, danach zweite Gärung im Drucktank mit ausgewählten Hefen. Fruchtiger, blumiger Duft. Bei 9-12 °C als Aperitif, zu Vorspeisen und Frittiertem, gehaltvollen Gerichten oder Dessert servieren. Der Jahrgang ist derzeit nicht verfügbar: Zur nächsten Produktion gibt das Weingut direkt Auskunft."
+          }
+        },
+        "V-89-15": {
+          "c": [],
+          "d": {
+            "it": "Il vino chinato nasce dalla tradizione contadina piemontese, che dall'infusione della corteccia di china nel vino ricavava un rimedio di uso corrente, offerto anche in segno di ospitalità come aperitivo o digestivo. Luigi Drocco lo propone a base di Dolcetto d'Alba di propria produzione, aromatizzato con un'infusione di erbe i cui principi vengono estratti per macerazione. Si beve a fine pasto o con il cioccolato: una proposta rara della terra di Langa. L'annata non è al momento disponibile: per la prossima produzione si può chiedere direttamente alla cantina.",
+            "en": "Chinato comes from Piedmontese farming tradition, which infused cinchona bark in wine to make an everyday remedy, also offered as a sign of hospitality as an aperitif or digestif. Luigi Drocco makes his from the estate's own Dolcetto d'Alba, flavoured with an infusion of herbs whose active principles are extracted by maceration. Drink it at the end of a meal or with chocolate: a rare speciality of the Langhe. The current vintage is not available at the moment: ask the winery about the next production.",
+            "de": "Der Chinato entstammt der bäuerlichen Tradition des Piemont, die aus dem Ansatz von Chinarinde in Wein ein alltägliches Hausmittel gewann, das auch als Zeichen der Gastfreundschaft als Aperitif oder Digestif gereicht wurde. Luigi Drocco bereitet ihn auf Basis des eigenen Dolcetto d'Alba, aromatisiert mit einem Kräuterauszug, dessen Wirkstoffe durch Mazeration gewonnen werden. Man trinkt ihn nach dem Essen oder zu Schokolade: eine seltene Spezialität der Langhe. Der Jahrgang ist derzeit nicht verfügbar: Zur nächsten Produktion gibt das Weingut direkt Auskunft."
+          }
+        }
+      },
+      "fonti": [
+        "https://vinidrocco.it/",
+        "https://vinidrocco.it/vini-rossi.php",
+        "https://vinidrocco.it/vini-bianchi.php",
+        "https://vinidrocco.it/azienda.php",
+        "https://vinidrocco.it/storia.php",
+        "https://vinidrocco.it/qualita.php",
+        "https://vinidrocco.it/visita-cantina.php"
+      ],
+      "gal": [
+        "gal-V-89-1",
+        "gal-V-89-2",
+        "gal-V-89-3",
+        "gal-V-89-4",
+        "gal-V-89-5",
+        "gal-V-89-6"
+      ],
+      "xs": [
+        {
+          "h": {
+            "it": "Come lavoriamo in vigna e in cantina",
+            "en": "How we work in the vineyard and cellar",
+            "de": "So arbeiten wir im Weinberg und im Keller"
+          },
+          "b": [
+            {
+              "it": "I metodi di lavorazione sono rigorosi e orientati alla salvaguardia dell'ambiente e della salubrità del vino.",
+              "en": "Our working methods are strict and geared to protecting the environment and the wholesomeness of the wine.",
+              "de": "Unsere Arbeitsweise ist streng und auf den Schutz der Umwelt und die Bekömmlichkeit des Weins ausgerichtet."
+            },
+            {
+              "l": {
+                "it": [
+                  "Superficie vitata: 15 ettari tra Alba e Diano d'Alba",
+                  "Diserbanti: non utilizzati su alcun vigneto dal 2016",
+                  "Concimazione: esclusivamente organica",
+                  "Solfiti: impiego molto limitato, in particolare sui vini bianchi",
+                  "Coadiuvanti di origine animale: mai utilizzati in cantina",
+                  "Suolo: viticoltura in simbiosi, con reintegro di funghi e microrganismi",
+                  "Certificazione: The Green Experience dal 2016, come azienda pilota",
+                  "Vendemmia: manuale, in cassetta, con diradamento selettivo in vigna"
+                ],
+                "en": [
+                  "Vineyard area: 15 hectares between Alba and Diano d'Alba",
+                  "Herbicides: not used on any vineyard since 2016",
+                  "Fertilisation: organic only",
+                  "Sulphites: very limited use, especially in white wines",
+                  "Animal-derived processing aids: never used in the cellar",
+                  "Soil: symbiotic viticulture, reintroducing fungi and micro-organisms",
+                  "Certification: The Green Experience since 2016, as a pilot estate",
+                  "Harvest: by hand, in crates, with selective thinning in the vineyard"
+                ],
+                "de": [
+                  "Rebfläche: 15 Hektar zwischen Alba und Diano d'Alba",
+                  "Herbizide: seit 2016 in keinem Weinberg eingesetzt",
+                  "Düngung: ausschließlich organisch",
+                  "Sulfite: sehr sparsamer Einsatz, besonders bei Weißweinen",
+                  "Hilfsstoffe tierischen Ursprungs: im Keller nie verwendet",
+                  "Boden: Weinbau in Symbiose, mit Wiedereinbringung von Pilzen und Mikroorganismen",
+                  "Zertifizierung: The Green Experience seit 2016, als Pilotbetrieb",
+                  "Lese: von Hand, in Kisten, mit selektiver Ausdünnung im Weinberg"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "h": {
+            "it": "Visite e degustazioni in cantina",
+            "en": "Winery visits and tastings",
+            "de": "Kellerbesuche und Verkostungen"
+          },
+          "b": [
+            {
+              "it": "La cantina accoglie esperti, appassionati e gruppi fino a 50 persone, in settimana e nel fine settimana, su prenotazione. Il percorso parte dal vigneto, passa tra serbatoi e botti e si chiude in sala degustazione con 4 vini, 3 classici e 1 superiore, accompagnati da salumi e formaggi del territorio. In stagione la famiglia organizza anche pranzi e cene in vigna, con i tavoli apparecchiati tra i filari.",
+              "en": "The winery welcomes professionals, wine lovers and groups of up to 50 people, on weekdays and at weekends, by appointment. The tour starts in the vineyard, moves through tanks and barrels and ends in the tasting room with 4 wines, 3 classic and 1 superiore, served with local cured meats and cheeses. In season the family also hosts lunches and dinners in the vineyard, with tables laid between the rows.",
+              "de": "Das Weingut empfängt Fachleute, Weinliebhaber und Gruppen bis 50 Personen, werktags und am Wochenende, nach Voranmeldung. Der Rundgang beginnt im Weinberg, führt zwischen Tanks und Fässern hindurch und endet im Verkostungsraum mit 4 Weinen, 3 klassischen und 1 Superiore, begleitet von Wurst und Käse aus der Region. In der Saison organisiert die Familie auch Mittag- und Abendessen im Weinberg, mit gedeckten Tischen zwischen den Rebzeilen."
+            }
+          ]
+        }
+      ]
     }
   ],
   "IMG": {
@@ -35429,6 +35811,29 @@ window.VETRINE = {
     "prod-V-87-1": "https://static.wixstatic.com/media/3353f1_c95f7cfb3ba64a3a9f1849bf47a5d5c1~mv2.png",
     "prod-V-87-2": "https://static.wixstatic.com/media/3353f1_942eab6f70d5443683e81ec95800b69d~mv2.png",
     "prod-V-87-3": "https://static.wixstatic.com/media/3353f1_200137f313774d3eb8e087f81349b1b8~mv2.png",
-    "prod-V-87-4": "https://static.wixstatic.com/media/3353f1_5fef2efd1dcc45a5a5bb93a5c8ed2338~mv2.png"
+    "prod-V-87-4": "https://static.wixstatic.com/media/3353f1_5fef2efd1dcc45a5a5bb93a5c8ed2338~mv2.png",
+    "logo-V-89": "https://vinidrocco.it/images/logo-2.png",
+    "gal-V-89-1": "https://vinidrocco.it/images/famiglia-drocco.png",
+    "gal-V-89-2": "https://vinidrocco.it/images/esperienze/visita-guidata-cantina-drocco.jpg",
+    "gal-V-89-3": "https://vinidrocco.it/images/esperienze/degustazione-vini-drocco-1.jpg",
+    "gal-V-89-4": "https://vinidrocco.it/images/esperienze/cena-in-vigna-tramonto-langhe.jpg",
+    "gal-V-89-5": "https://vinidrocco.it/images/esperienze/pranzo-in-vigna-tavoli-tra-i-filari.jpg",
+    "gal-V-89-6": "https://vinidrocco.it/images/gallery/image-42.jpg",
+    "prod-V-89-0": "https://vinidrocco.it/images/schede-vini/barolo.jpg",
+    "prod-V-89-1": "https://vinidrocco.it/images/schede-vini/alba.jpg",
+    "prod-V-89-2": "https://vinidrocco.it/images/schede-vini/vigiu.jpg",
+    "prod-V-89-3": "https://vinidrocco.it/images/schede-vini/nebbiolo-superiore.jpg",
+    "prod-V-89-4": "https://vinidrocco.it/images/schede-vini/nebbiolo.jpg",
+    "prod-V-89-5": "https://vinidrocco.it/images/schede-vini/barbera-superiore.jpg",
+    "prod-V-89-6": "https://vinidrocco.it/images/schede-vini/diano.jpg",
+    "prod-V-89-7": "https://vinidrocco.it/images/schede-vini/dolcetto-villafelice.jpg",
+    "prod-V-89-8": "https://vinidrocco.it/images/schede-vini/dolcetto-pontepietra.jpg",
+    "prod-V-89-9": "https://vinidrocco.it/images/schede-vini/dolcetto-alba.jpg",
+    "prod-V-89-10": "https://vinidrocco.it/images/schede-vini/arneis.jpg",
+    "prod-V-89-11": "https://vinidrocco.it/images/schede-vini/chardonnay.jpg",
+    "prod-V-89-12": "https://vinidrocco.it/images/schede-vini/favorita.jpg",
+    "prod-V-89-13": "https://vinidrocco.it/images/schede-vini/moscato-asti.jpg",
+    "prod-V-89-14": "https://vinidrocco.it/images/schede-vini/pontepietra-brut.jpg",
+    "prod-V-89-15": "https://vinidrocco.it/images/schede-vini/sanpe.jpg"
   }
 };
