@@ -35227,6 +35227,491 @@ window.VETRINE = {
         "gal-V-92-4",
         "gal-V-92-5"
       ]
+    },
+    {
+      "id": "V-93",
+      "n": "Cantine Fina",
+      "cat": "vino",
+      "reg": "Sicilia",
+      "city": "Marsala (TP)",
+      "lat": 37.8,
+      "lng": 12.48,
+      "y": 2005,
+      "certs": [
+        "DOC",
+        "IGT",
+        "IGP"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Cantine Fina sorge su una collinetta in contrada Bausa, a Marsala, nella Sicilia occidentale. È l'avventura iniziata nel 2005 dall'enologo Bruno Fina e dalla moglie Mariella, un sogno di famiglia che ha coinvolto fin da subito i figli Marco, Sergio e Federica. Con i suoi vini la famiglia racconta la Sicilia come un continente del vino, dove convivono vitigni autoctoni come Grillo, Nero d'Avola, Perricone, Zibibbo e Catarratto e varietà internazionali. Grazie agli studi di zonazione condotti negli anni da Bruno Fina, i vigneti si trovano in zone diverse, dal livello del mare fino a 900 metri, per sfruttare al meglio i microclimi dell'isola. La sostenibilità è un impegno dichiarato: l'obiettivo è la massima qualità nel rispetto dell'ambiente. La cantina è aperta alle visite e alle degustazioni su prenotazione.",
+        "en": "Cantine Fina stands on a small hill in the Bausa district of Marsala, in western Sicily. It is the venture started in 2005 by winemaker Bruno Fina and his wife Mariella, a family dream that from the start involved their children Marco, Sergio and Federica. Through its wines the family presents Sicily as a wine continent, where native grapes such as Grillo, Nero d'Avola, Perricone, Zibibbo and Catarratto grow alongside international varieties. Thanks to zoning studies carried out over the years by Bruno Fina, the vineyards lie in different areas, from sea level up to 900 metres, to make the most of the island's microclimates. Sustainability is a stated commitment: the aim is the highest quality with respect for the environment. The winery is open for visits and tastings by appointment.",
+        "de": "Cantine Fina liegt auf einem kleinen Hügel im Ortsteil Bausa von Marsala im Westen Siziliens. Gegründet wurde das Weingut 2005 von Önologe Bruno Fina und seiner Frau Mariella, ein Familientraum, der von Anfang an auch die Kinder Marco, Sergio und Federica begeisterte. Mit ihren Weinen zeigt die Familie Sizilien als Weinkontinent, in dem autochthone Sorten wie Grillo, Nero d'Avola, Perricone, Zibibbo und Catarratto neben internationalen Sorten wachsen. Dank der Lagenstudien, die Bruno Fina über die Jahre durchgeführt hat, liegen die Weinberge in unterschiedlichen Zonen, vom Meeresspiegel bis auf 900 Meter, um die Mikroklimata der Insel bestmöglich zu nutzen. Nachhaltigkeit ist ein erklärtes Ziel: höchste Qualität im Einklang mit der Umwelt. Das Weingut ist nach Voranmeldung für Besuche und Verkostungen geöffnet."
+      },
+      "sub": [
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "rosati",
+          "cat": "vino",
+          "n": {
+            "it": "Rosato",
+            "en": "Rosé",
+            "de": "Rosé"
+          }
+        },
+        {
+          "k": "bollicine",
+          "cat": "vino",
+          "n": {
+            "it": "Metodo classico",
+            "en": "Classic-method sparkling",
+            "de": "Klassische Flaschengärung"
+          }
+        },
+        {
+          "k": "dolci",
+          "cat": "vino",
+          "n": {
+            "it": "Vendemmia tardiva",
+            "en": "Late harvest",
+            "de": "Spätlese"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Kebrilla, Grillo Sicilia DOC",
+          "vino bianco · 75 cl · 13,5% vol",
+          "bianchi"
+        ],
+        [
+          "Taif, Zibibbo Terre Siciliane IGT",
+          "vino bianco · 75 cl · 13,5% vol",
+          "bianchi"
+        ],
+        [
+          "Kikè, Traminer Aromatico Terre Siciliane IGT",
+          "vino bianco · 75 cl · 13,5% vol",
+          "bianchi"
+        ],
+        [
+          "Mamarì, Sauvignon Blanc Sicilia IGP",
+          "vino bianco · 75 cl · 13% vol",
+          "bianchi"
+        ],
+        [
+          "Vola Vola, Viognier Terre Siciliane IGT",
+          "vino bianco · 75 cl · 13,5% vol",
+          "bianchi"
+        ],
+        [
+          "MaKiSè, Terre Siciliane IGT",
+          "vino bianco · 75 cl · 12% vol",
+          "bianchi"
+        ],
+        [
+          "La Stanza del Re, Chardonnay Terre Siciliane IGT",
+          "vino bianco · 75 cl · 13,5% vol",
+          "bianchi"
+        ],
+        [
+          "Fiorente, Catarratto",
+          "vino bianco · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Firma del Tempo, Grillo",
+          "vino bianco · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Bausa, Nero d'Avola Sicilia DOC",
+          "vino rosso · 75 cl · 14% vol",
+          "rossi"
+        ],
+        [
+          "Caro Maestro, Terre Siciliane IGT",
+          "vino rosso · 75 cl · 14% vol",
+          "rossi"
+        ],
+        [
+          "Vitrarolo",
+          "vino rosso · 75 cl",
+          "rossi"
+        ],
+        [
+          "Nero d'Avola, Sicilia DOC",
+          "vino rosso · 75 cl · 14% vol",
+          "rossi"
+        ],
+        [
+          "Perricone, Terre Siciliane IGT",
+          "vino rosso · 75 cl · 12,5% vol",
+          "rossi"
+        ],
+        [
+          "Syrah, Terre Siciliane IGT",
+          "vino rosso · 75 cl · 14% vol",
+          "rossi"
+        ],
+        [
+          "Merlot, Terre Siciliane IGT",
+          "vino rosso · 75 cl · 14% vol",
+          "rossi"
+        ],
+        [
+          "Hanami, Terre Siciliane IGT",
+          "vino rosato · 75 cl · 13% vol",
+          "rosati"
+        ],
+        [
+          "Metodo Classico Extra Brut, Terre Siciliane IGT",
+          "spumante · 75 cl · 12% vol",
+          "bollicine"
+        ],
+        [
+          "El Aziz, Vendemmia Tardiva Terre Siciliane IGT",
+          "vino dolce · 14% vol",
+          "dolci"
+        ]
+      ],
+      "pd": {
+        "V-93-0": {
+          "c": [
+            "DOC"
+          ],
+          "pr": "10,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il Grillo è uno dei vitigni più antichi della Sicilia, forse quello che meglio ne richiama profumi e ricchezza. Le uve vengono da vigneti tra 150 e 450 metri e si vendemmiano nell'ultima decade di agosto; l'affinamento è per l'80% in acciaio e per il 20% in barrique, poi 3 mesi in bottiglia. Servire a 12-15 °C.",
+            "en": "Grillo is one of Sicily's oldest grapes, perhaps the one that best captures its aromas and richness. The grapes come from vineyards at 150-450 metres and are picked in the last ten days of August; 80% is aged in steel and 20% in barrique, followed by 3 months in bottle. Serve at 12-15 °C.",
+            "de": "Grillo ist eine der ältesten Rebsorten Siziliens und fängt vielleicht am besten ihre Düfte und ihren Reichtum ein. Die Trauben stammen aus Lagen zwischen 150 und 450 Metern und werden in den letzten zehn Augusttagen gelesen; Ausbau zu 80 % im Stahl und zu 20 % im Barrique, danach 3 Monate auf der Flasche. Bei 12-15 °C servieren."
+          }
+        },
+        "V-93-1": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "11,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Zibibbo in purezza da vigneti a 300 metri nella Sicilia occidentale, vendemmiato nell'ultima decade di agosto. Affina in acciaio e poi 6 mesi in bottiglia. Un bianco aromatico e mediterraneo, da servire a 12-15 °C.",
+            "en": "100% Zibibbo from vineyards at 300 metres in western Sicily, picked in the last ten days of August. Aged in steel and then 6 months in bottle. An aromatic Mediterranean white, to be served at 12-15 °C.",
+            "de": "Reinsortiger Zibibbo aus Lagen auf 300 Metern im Westen Siziliens, gelesen in den letzten zehn Augusttagen. Ausbau im Stahl, danach 6 Monate auf der Flasche. Ein aromatischer, mediterraner Weißwein, bei 12-15 °C zu servieren."
+          }
+        },
+        "V-93-2": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "11,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Bianco aromatico da Traminer e Sauvignon Blanc, coltivati a 500 metri e vendemmiati ad agosto. Affina in acciaio e 6 mesi in bottiglia. Uno dei vini più conosciuti della cantina, disponibile anche in magnum e jeroboam. Servire a 12-15 °C.",
+            "en": "An aromatic white from Traminer and Sauvignon Blanc, grown at 500 metres and picked in August. Aged in steel and 6 months in bottle. One of the winery's best-known wines, also available in magnum and jeroboam. Serve at 12-15 °C.",
+            "de": "Aromatischer Weißwein aus Traminer und Sauvignon Blanc, angebaut auf 500 Metern und im August gelesen. Ausbau im Stahl und 6 Monate auf der Flasche. Einer der bekanntesten Weine des Hauses, auch als Magnum und Jeroboam erhältlich. Bei 12-15 °C servieren."
+          }
+        },
+        "V-93-3": {
+          "c": [
+            "IGP"
+          ],
+          "pr": "11,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Sauvignon Blanc in purezza da vigneti tra 400 e 500 metri, vendemmiato ad agosto. Affina in acciaio e 3 mesi in bottiglia. Fresco e profumato, da servire a 10-12 °C.",
+            "en": "100% Sauvignon Blanc from vineyards at 400-500 metres, picked in August. Aged in steel and 3 months in bottle. Fresh and fragrant, to be served at 10-12 °C.",
+            "de": "Reinsortiger Sauvignon Blanc aus Lagen zwischen 400 und 500 Metern, im August gelesen. Ausbau im Stahl und 3 Monate auf der Flasche. Frisch und duftig, bei 10-12 °C zu servieren."
+          }
+        },
+        "V-93-4": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "11,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Viognier coltivato a 600 metri, una delle quote più alte della cantina, e vendemmiato nell'ultima decade di agosto. Affina in acciaio e poi 6 mesi in bottiglia. Servire a 12-15 °C.",
+            "en": "Viognier grown at 600 metres, one of the winery's highest sites, and picked in the last ten days of August. Aged in steel and then 6 months in bottle. Serve at 12-15 °C.",
+            "de": "Viognier aus 600 Metern Höhe, einer der höchsten Lagen des Hauses, gelesen in den letzten zehn Augusttagen. Ausbau im Stahl, danach 6 Monate auf der Flasche. Bei 12-15 °C servieren."
+          }
+        },
+        "V-93-5": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "11,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Bianco da varietà autoctone coltivate tra 150 e 450 metri e vendemmiate nella seconda decade di agosto. Una fermentazione accurata in autoclave a bassa temperatura gli dà brio e freschezza; affina 2 mesi in autoclave e uno in bottiglia. Servire a 10-12 °C.",
+            "en": "A white from native varieties grown at 150-450 metres and picked in mid-August. Careful low-temperature fermentation in a pressure tank gives it liveliness and freshness; it rests 2 months in the tank and one in bottle. Serve at 10-12 °C.",
+            "de": "Weißwein aus autochthonen Sorten von 150 bis 450 Metern, Mitte August gelesen. Eine sorgfältige Gärung im Drucktank bei niedriger Temperatur verleiht ihm Lebendigkeit und Frische; 2 Monate Reife im Tank und einer auf der Flasche. Bei 10-12 °C servieren."
+          }
+        },
+        "V-93-6": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "19,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Chardonnay da vigneti tra 400 e 450 metri, vendemmiato ad agosto. Affina 6 mesi in barrique e 6 mesi in bottiglia: un bianco strutturato, da servire a 12-15 °C.",
+            "en": "Chardonnay from vineyards at 400-450 metres, picked in August. Aged 6 months in barrique and 6 months in bottle: a structured white, to be served at 12-15 °C.",
+            "de": "Chardonnay aus Lagen zwischen 400 und 450 Metern, im August gelesen. 6 Monate Barrique und 6 Monate Flaschenreife: ein strukturierter Weißwein, bei 12-15 °C zu servieren."
+          }
+        },
+        "V-93-7": {
+          "c": [],
+          "pr": "23,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Catarratto in purezza da un vigneto al livello del mare allevato a controspalliera con potatura a guyot, con rese basse, tra 30 e 40 quintali per ettaro. Vendemmia nella prima decade di settembre. Un bianco di selezione, da servire a 14-16 °C.",
+            "en": "100% Catarratto from a sea-level vineyard, trellised and guyot-pruned, with low yields of 30-40 quintals per hectare. Picked in early September. A selection white, to be served at 14-16 °C.",
+            "de": "Reinsortiger Catarratto aus einem Weinberg auf Meereshöhe, Drahtrahmen mit Guyot-Schnitt und niedrigen Erträgen von 30-40 Doppelzentnern pro Hektar. Lese Anfang September. Ein Selektionsweißwein, bei 14-16 °C zu servieren."
+          }
+        },
+        "V-93-8": {
+          "c": [],
+          "pr": "23,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Grillo da un vigneto al livello del mare, allevato a controspalliera con potatura a guyot e una resa di 40 quintali per ettaro. Vendemmia nella prima decade di settembre. Al momento risulta esaurito nel negozio online della cantina: la disponibilità va chiesta direttamente. Servire a 8-12 °C.",
+            "en": "Grillo from a sea-level vineyard, trellised and guyot-pruned, with a yield of 40 quintals per hectare. Picked in early September. It is currently sold out in the winery's online shop: ask the winery about availability. Serve at 8-12 °C.",
+            "de": "Grillo aus einem Weinberg auf Meereshöhe, Drahtrahmen mit Guyot-Schnitt und einem Ertrag von 40 Doppelzentnern pro Hektar. Lese Anfang September. Im Online-Shop des Weinguts derzeit ausverkauft: Verfügbarkeit bitte direkt erfragen. Bei 8-12 °C servieren."
+          }
+        },
+        "V-93-9": {
+          "c": [
+            "DOC"
+          ],
+          "pr": "19,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Bausa è la contrada dove si trova la cantina, il cuore dell'azienda, così come il Nero d'Avola è il perno della sua produzione. Le uve vengono da vigneti a 350 metri, vendemmiati a settembre; il vino affina in acciaio e poi 18 mesi in tonneau. Disponibile anche in jeroboam da 3 litri. Servire a 18-20 °C.",
+            "en": "Bausa is the district where the winery stands, the heart of the estate, just as Nero d'Avola is the core of its production. The grapes come from vineyards at 350 metres, picked in September; the wine is aged in steel and then 18 months in tonneaux. Also available in a 3-litre jeroboam. Serve at 18-20 °C.",
+            "de": "Bausa ist der Ortsteil, in dem das Weingut liegt, das Herz des Betriebs, so wie der Nero d'Avola das Zentrum seiner Produktion ist. Die Trauben stammen aus Lagen auf 350 Metern, im September gelesen; Ausbau im Stahl und danach 18 Monate im Tonneau. Auch als 3-Liter-Jeroboam erhältlich. Bei 18-20 °C servieren."
+          }
+        },
+        "V-93-10": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "26,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il vino più complesso della cantina: un blend di Cabernet Sauvignon, Merlot e Petit Verdot da vigneti tra 300 e 450 metri, che racconta anno dopo anno le differenze di ogni vendemmia. Le uve si raccolgono a mano in cassetta tra agosto e settembre, rispettando la maturazione di ciascuna varietà; affina 24 mesi in barrique. Servire a 16-20 °C.",
+            "en": "The winery's most complex wine: a blend of Cabernet Sauvignon, Merlot and Petit Verdot from vineyards at 300-450 metres, telling the story of each vintage year after year. The grapes are hand-picked into crates between August and September, following the ripening of each variety; it ages 24 months in barrique. Serve at 16-20 °C.",
+            "de": "Der komplexeste Wein des Hauses: eine Cuvée aus Cabernet Sauvignon, Merlot und Petit Verdot aus Lagen zwischen 300 und 450 Metern, die Jahr für Jahr die Eigenheiten jedes Jahrgangs erzählt. Die Trauben werden zwischen August und September von Hand in Kisten gelesen, je nach Reife der Sorte; 24 Monate Barrique. Bei 16-20 °C servieren."
+          }
+        },
+        "V-93-11": {
+          "c": [],
+          "pr": "24,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Rosso di selezione da un vigneto a 100 metri nella Sicilia occidentale, allevato a controspalliera con potatura a guyot e vendemmiato nella prima decade di settembre. Servire a 18-20 °C.",
+            "en": "A selection red from a vineyard at 100 metres in western Sicily, trellised and guyot-pruned, picked in early September. Serve at 18-20 °C.",
+            "de": "Selektionsrotwein aus einem Weinberg auf 100 Metern im Westen Siziliens, Drahtrahmen mit Guyot-Schnitt, Lese Anfang September. Bei 18-20 °C servieren."
+          }
+        },
+        "V-93-12": {
+          "c": [
+            "DOC"
+          ],
+          "pr": "10,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Il Nero d'Avola è il vitigno principale della cantina e della Sicilia del vino. Vigneti a 300 metri, vendemmia a settembre, affinamento in acciaio e 6 mesi in botti grandi. Servire a 18-20 °C.",
+            "en": "Nero d'Avola is the winery's main grape and the heart of Sicilian wine. Vineyards at 300 metres, picked in September, aged in steel and 6 months in large casks. Serve at 18-20 °C.",
+            "de": "Nero d'Avola ist die wichtigste Rebsorte des Hauses und des sizilianischen Weins. Lagen auf 300 Metern, Lese im September, Ausbau im Stahl und 6 Monate im großen Fass. Bei 18-20 °C servieren."
+          }
+        },
+        "V-93-13": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "11,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Perricone, antico vitigno rosso della Sicilia occidentale, da vigneti a 250 metri vendemmiati nell'ultima decade di settembre. Affina in acciaio e 6 mesi in bottiglia. Servire a 17-20 °C.",
+            "en": "Perricone, an ancient red grape of western Sicily, from vineyards at 250 metres picked in late September. Aged in steel and 6 months in bottle. Serve at 17-20 °C.",
+            "de": "Perricone, eine alte rote Rebsorte Westsiziliens, aus Lagen auf 250 Metern, Ende September gelesen. Ausbau im Stahl und 6 Monate auf der Flasche. Bei 17-20 °C servieren."
+          }
+        },
+        "V-93-14": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "13,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Syrah da vigneti a 350 metri, vendemmiato nell'ultima decade di agosto. Affina in acciaio e 12 mesi in barrique. Servire a 16-20 °C.",
+            "en": "Syrah from vineyards at 350 metres, picked in the last ten days of August. Aged in steel and 12 months in barrique. Serve at 16-20 °C.",
+            "de": "Syrah aus Lagen auf 350 Metern, in den letzten zehn Augusttagen gelesen. Ausbau im Stahl und 12 Monate im Barrique. Bei 16-20 °C servieren."
+          }
+        },
+        "V-93-15": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "13,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Merlot da vigneti a 350 metri, vendemmiato nell'ultima decade di agosto. Affina in acciaio e 12 mesi in barrique. Servire a 18-20 °C.",
+            "en": "Merlot from vineyards at 350 metres, picked in the last ten days of August. Aged in steel and 12 months in barrique. Serve at 18-20 °C.",
+            "de": "Merlot aus Lagen auf 350 Metern, in den letzten zehn Augusttagen gelesen. Ausbau im Stahl und 12 Monate im Barrique. Bei 18-20 °C servieren."
+          }
+        },
+        "V-93-16": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "11,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Un rosato da Merlot ispirato alla tradizione francese, che considera queste uve tra le più adatte al rosé. Le uve vengono da vigneti a 850 metri e si vendemmiano a metà agosto; il mosto resta circa 15 giorni a 0-1 °C a contatto con la polpa, poi fermenta 8 giorni in acciaio a 16 °C e affina sui lieviti per circa tre mesi. Servire a 10-12 °C.",
+            "en": "A Merlot rosé inspired by the French tradition, which considers these grapes among the best suited to rosé. The grapes come from vineyards at 850 metres and are picked in mid-August; the must rests about 15 days at 0-1 °C in contact with the pulp, then ferments 8 days in steel at 16 °C and ages on the lees for about three months. Serve at 10-12 °C.",
+            "de": "Ein Rosé aus Merlot nach französischem Vorbild, das diese Trauben zu den geeignetsten für Rosé zählt. Die Trauben stammen aus Lagen auf 850 Metern und werden Mitte August gelesen; der Most ruht rund 15 Tage bei 0-1 °C mit dem Fruchtfleisch, gärt dann 8 Tage im Stahl bei 16 °C und reift rund drei Monate auf der Hefe. Bei 10-12 °C servieren."
+          }
+        },
+        "V-93-17": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "23,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Chardonnay al 70% e Pinot Nero al 30% da vigneti a 900 metri, i più alti della cantina, vendemmiati nella seconda decade di agosto. Fermentazione in acciaio a circa 15 °C e rifermentazione in bottiglia con 36 mesi sui lieviti. Servire a 6-8 °C.",
+            "en": "70% Chardonnay and 30% Pinot Noir from vineyards at 900 metres, the winery's highest, picked in mid-August. Fermentation in steel at about 15 °C and second fermentation in bottle with 36 months on the lees. Serve at 6-8 °C.",
+            "de": "70 % Chardonnay und 30 % Pinot Noir aus Lagen auf 900 Metern, den höchsten des Hauses, Mitte August gelesen. Gärung im Stahl bei etwa 15 °C und Flaschengärung mit 36 Monaten auf der Hefe. Bei 6-8 °C servieren."
+          }
+        },
+        "V-93-18": {
+          "c": [
+            "IGT"
+          ],
+          "pr": "21,50 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Dall'arabo \"il Magnifico\", è la vendemmia tardiva della cantina. Nasce da un unico vigneto a 200 metri: le uve restano ad appassire sulla pianta e si raccolgono rigorosamente a mano nella prima decade di ottobre. Affina in acciaio e 6 mesi in bottiglia. Servire a 12 °C.",
+            "en": "From the Arabic for \"the Magnificent\", this is the winery's late-harvest wine. It comes from a single vineyard at 200 metres: the grapes are left to dry on the vine and are hand-picked in the first ten days of October. Aged in steel and 6 months in bottle. Serve at 12 °C.",
+            "de": "Aus dem Arabischen für \"der Prächtige\": die Spätlese des Hauses. Sie stammt aus einem einzigen Weinberg auf 200 Metern; die Trauben trocknen am Stock und werden in den ersten zehn Oktobertagen von Hand gelesen. Ausbau im Stahl und 6 Monate auf der Flasche. Bei 12 °C servieren."
+          }
+        }
+      },
+      "fonti": [
+        "https://cantinefina.it/",
+        "https://cantinefina.it/chi-siamo/",
+        "https://cantinefina.it/territorio-e-vigneti/",
+        "https://cantinefina.it/i-nostri-vini/",
+        "https://cantinefina.it/enoturismo/"
+      ],
+      "gal": [
+        "gal-V-93-1",
+        "gal-V-93-2",
+        "gal-V-93-3",
+        "gal-V-93-4",
+        "gal-V-93-5",
+        "gal-V-93-6"
+      ]
     }
   ],
   "IMG": {
@@ -36834,6 +37319,32 @@ window.VETRINE = {
     "prod-V-92-14": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/ferdinando-1938_10063s.png",
     "prod-V-92-15": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/bluette_10072s-1.png",
     "prod-V-92-16": "https://storage1390.cdn-immedia.net/wp-content/uploads/2026/05/rose-600-x-800-px.png",
-    "prod-V-92-17": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/passito-nosside_10126us.png"
+    "prod-V-92-17": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/passito-nosside_10126us.png",
+    "logo-V-93": "https://cantinefina.it/wp-content/uploads/2023/02/Path-14-4-1.png",
+    "gal-V-93-1": "https://cantinefina.it/wp-content/uploads/2023/02/per-menu-2.png",
+    "gal-V-93-2": "https://cantinefina.it/wp-content/uploads/2023/06/vigneti-fina-4.png",
+    "gal-V-93-3": "https://cantinefina.it/wp-content/uploads/2023/06/vigneti-fina-2.png",
+    "gal-V-93-4": "https://cantinefina.it/wp-content/uploads/2023/06/chi-siamo-fina-6.png",
+    "gal-V-93-5": "https://cantinefina.it/wp-content/uploads/2023/06/enoturismo-2.png",
+    "gal-V-93-6": "https://cantinefina.it/wp-content/uploads/2023/06/enoturismo-3.png",
+    "prod-V-93-0": "https://cantinefina.it/wp-content/uploads/2019/08/kebrilla.png",
+    "prod-V-93-1": "https://cantinefina.it/wp-content/uploads/2019/08/taif.png",
+    "prod-V-93-2": "https://cantinefina.it/wp-content/uploads/2019/08/kike.png",
+    "prod-V-93-3": "https://cantinefina.it/wp-content/uploads/2019/08/mamari.png",
+    "prod-V-93-4": "https://cantinefina.it/wp-content/uploads/2023/06/vola-vola.png",
+    "prod-V-93-5": "https://cantinefina.it/wp-content/uploads/2019/08/makise-3.png",
+    "prod-V-93-6": "https://cantinefina.it/wp-content/uploads/2019/08/chardonnay.png",
+    "prod-V-93-7": "https://cantinefina.it/wp-content/uploads/2025/04/fiorente.png",
+    "prod-V-93-8": "https://cantinefina.it/wp-content/uploads/2025/04/firma-del-tempo.png",
+    "prod-V-93-9": "https://cantinefina.it/wp-content/uploads/2019/08/bausa-2023.png",
+    "prod-V-93-10": "https://cantinefina.it/wp-content/uploads/2019/08/caro-maestro-2.png",
+    "prod-V-93-11": "https://cantinefina.it/wp-content/uploads/2025/04/vitrarolo.png",
+    "prod-V-93-12": "https://cantinefina.it/wp-content/uploads/2019/08/nero-davola.png",
+    "prod-V-93-13": "https://cantinefina.it/wp-content/uploads/2019/08/perricone.png",
+    "prod-V-93-14": "https://cantinefina.it/wp-content/uploads/2019/08/syrah.png",
+    "prod-V-93-15": "https://cantinefina.it/wp-content/uploads/2019/08/merlot.png",
+    "prod-V-93-16": "https://cantinefina.it/wp-content/uploads/2022/06/hanami.png",
+    "prod-V-93-17": "https://cantinefina.it/wp-content/uploads/2019/08/pas-dose.png",
+    "prod-V-93-18": "https://cantinefina.it/wp-content/uploads/2019/08/el-aziz-nuovo.png"
   }
 };
