@@ -34764,6 +34764,123 @@ window.VETRINE = {
           ]
         }
       ]
+    },
+    {
+      "id": "V-91",
+      "n": "Liquori Primato",
+      "cat": "liquori",
+      "reg": "Calabria",
+      "city": "Lamezia Terme (CZ)",
+      "lat": 38.966,
+      "lng": 16.309,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Liquori Primato è un liquorificio artigianale di Lamezia Terme, in Calabria, fondato e guidato da due giovani donne. L'idea di impresa è esprimere nei liquori non solo la qualità del profumo e del gusto, ma anche l'arte e la storia che le etichette raccontano. Gli agrumi sono coltivati con metodi naturali, senza prodotti chimici, e le due fondatrici seguono di persona ogni passaggio: la cura delle piante, la raccolta, la pelatura dei frutti, l'infusione a freddo e l'etichettatura, tutto rigorosamente a mano. La materia prima viene lavorata a poche ore dal raccolto. Gli ingredienti sono pochi: scorze di agrumi, alcol, zucchero e spezie, senza coloranti né additivi; per questo il colore può cambiare da un'annata all'altra e in bottiglia possono restare residui naturali. I liquori sono due: Lametos, al limone, il primo nato in azienda, e Nàguccia, alle arance di Calabria, premiato con il Platinum del The WineHunter Award. Sul sito dell'azienda compare anche l'argento al Women's International Trophy 2023.",
+        "en": "Liquori Primato is an artisan liqueur maker in Lamezia Terme, Calabria, founded and run by two young women. Their idea of business is to express in their liqueurs not only quality of aroma and taste, but also the art and history told by the labels. The citrus fruit is grown with natural methods, without chemicals, and the two founders personally follow every step: tending the trees, harvesting, peeling the fruit, cold infusion and labelling, all strictly by hand. The fruit is processed within hours of picking. The ingredients are few: citrus peel, alcohol, sugar and spices, with no colourings or additives; this is why the colour can change from one year to the next and natural residues may remain in the bottle. There are two liqueurs: Lametos, made with lemons, the first one created by the company, and Nàguccia, made with Calabrian oranges, winner of the Platinum at The WineHunter Award. The company's website also shows the silver medal at the Women's International Trophy 2023.",
+        "de": "Liquori Primato ist eine handwerkliche Likörmanufaktur in Lamezia Terme in Kalabrien, gegründet und geführt von zwei jungen Frauen. Ihre Unternehmensidee: In den Likören soll nicht nur die Qualität von Duft und Geschmack zum Ausdruck kommen, sondern auch die Kunst und die Geschichte, von denen die Etiketten erzählen. Die Zitrusfrüchte werden mit natürlichen Methoden und ohne Chemie angebaut, und die beiden Gründerinnen begleiten jeden Schritt persönlich: die Pflege der Bäume, die Ernte, das Schälen der Früchte, den Kaltansatz und das Etikettieren, alles konsequent von Hand. Die Früchte werden wenige Stunden nach der Ernte verarbeitet. Die Zutaten sind wenige: Zitrusschalen, Alkohol, Zucker und Gewürze, ohne Farbstoffe und Zusatzstoffe; deshalb kann die Farbe von Jahr zu Jahr variieren, und in der Flasche können natürliche Rückstände bleiben. Es gibt zwei Liköre: Lametos mit Zitronen, den ersten des Hauses, und Nàguccia mit kalabrischen Orangen, ausgezeichnet mit Platinum beim The WineHunter Award. Auf der Website des Unternehmens ist außerdem die Silbermedaille der Women's International Trophy 2023 zu sehen."
+      },
+      "sub": [
+        {
+          "k": "agrumi",
+          "cat": "liquori",
+          "n": {
+            "it": "Liquori agli agrumi di Calabria",
+            "en": "Calabrian citrus liqueurs",
+            "de": "Liköre aus kalabrischen Zitrusfrüchten"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Nàguccia, liquore artigianale alle arance di Calabria",
+          "50 cl · 30% vol",
+          "agrumi"
+        ],
+        [
+          "Lametos, liquore artigianale al limone di Calabria",
+          "50 cl · 30% vol",
+          "agrumi"
+        ]
+      ],
+      "pd": {
+        "V-91-0": {
+          "c": [],
+          "d": {
+            "it": "Nàguccia, che significa una goccia, è un liquore delicato che racchiude l'aroma delle arance di Calabria. Nasce dall'infusione a freddo delle scorze di due varietà di arance: dopo soli sette giorni le scorze vengono separate dall'alcol, che incontra poi oli essenziali ricavati artigianalmente da spezie locali. Al primo sorso arriva la dolcezza naturale liberata dalle scorze, con una lieve vena speziata che arricchisce il profilo senza coprirlo. Gli zuccheri aggiunti sono pochi e la gradazione di 30° lo rende morbido, mai sopraffatto dall'alcol. In etichetta, una fotografia in bianco e nero che racconta la storia del territorio. Premiato con il Platinum del The WineHunter Award.",
+            "en": "Nàguccia, which means a drop, is a delicate liqueur that holds the aroma of Calabrian oranges. It is made by cold infusion of the peel of two orange varieties: after just seven days the peel is separated from the alcohol, which is then joined by essential oils obtained by hand from local spices. The first sip brings the natural sweetness released by the peel, with a light spicy streak that enriches the profile without covering it. There is little added sugar, and at 30% it is smooth, never overwhelmed by alcohol. On the label, a black-and-white photograph that tells the story of the area. Winner of the Platinum at The WineHunter Award.",
+            "de": "Nàguccia, was ein Tropfen bedeutet, ist ein feiner Likör, der das Aroma kalabrischer Orangen in sich trägt. Er entsteht durch Kaltansatz der Schalen zweier Orangensorten: Nach nur sieben Tagen werden die Schalen vom Alkohol getrennt, der anschließend auf ätherische Öle trifft, die handwerklich aus heimischen Gewürzen gewonnen werden. Der erste Schluck bringt die natürliche Süße der Schalen, mit einer leichten Würznote, die das Profil bereichert, ohne es zu überdecken. Es wird nur wenig Zucker zugesetzt, und mit 30 % vol ist er weich und nie vom Alkohol dominiert. Auf dem Etikett eine Schwarz-Weiß-Fotografie, die die Geschichte der Gegend erzählt. Ausgezeichnet mit Platinum beim The WineHunter Award."
+          }
+        },
+        "V-91-1": {
+          "c": [],
+          "d": {
+            "it": "Lametos prende il nome dal fiume Lametos ed è il primo liquore creato dall'azienda. È un limoncello intenso e rinfrescante, ottenuto dall'infusione a freddo delle scorze di limoni di Lamezia Terme, sulla Riviera dei Tramonti, a cui si aggiungono alcol, zucchero e oli essenziali di cinque spezie. L'infuso di scorze di limone è il 15% del liquore. Pochi zuccheri e 30° di gradazione: un fine pasto che racchiude i sapori mediterranei, da servire freddo come digestivo. In etichetta, un'illustrazione che richiama la storia e il mito del territorio.",
+            "en": "Lametos takes its name from the river Lametos and is the first liqueur the company created. It is an intense, refreshing limoncello, made by cold infusion of the peel of lemons from Lamezia Terme, on the Riviera dei Tramonti, with alcohol, sugar and the essential oils of five spices. Lemon peel infusion makes up 15% of the liqueur. Little sugar and 30% alcohol: an after-dinner drink that holds the flavours of the Mediterranean, to be served cold as a digestif. On the label, an illustration recalling the history and myth of the area.",
+            "de": "Lametos ist nach dem Fluss Lametos benannt und der erste Likör des Hauses. Ein intensiver, erfrischender Limoncello aus dem Kaltansatz der Schalen von Zitronen aus Lamezia Terme an der Riviera dei Tramonti, dazu Alkohol, Zucker und die ätherischen Öle von fünf Gewürzen. Der Zitronenschalenauszug macht 15 % des Likörs aus. Wenig Zucker und 30 % vol: ein Digestif, der die Aromen des Mittelmeers in sich trägt und kalt serviert wird. Auf dem Etikett eine Illustration, die an Geschichte und Mythos der Gegend erinnert."
+          }
+        }
+      },
+      "fonti": [
+        "https://liquoriprimato.com/",
+        "https://liquoriprimato.com/content/4-chi-siamo",
+        "https://liquoriprimato.com/3-liquori",
+        "https://foodoteka.com/liquori-primato/14620/liquore-artigianale-alle-arance-naguccia",
+        "https://foodoteka.com/liquori-primato/14619/liquore-artigianale-al-limone-lametos"
+      ],
+      "gal": [
+        "gal-V-91-2",
+        "gal-V-91-3",
+        "gal-V-91-4",
+        "gal-V-91-5",
+        "gal-V-91-6",
+        "gal-V-91-7"
+      ],
+      "xs": [
+        {
+          "h": {
+            "it": "Come nascono i nostri liquori",
+            "en": "How our liqueurs are made",
+            "de": "So entstehen unsere Liköre"
+          },
+          "b": [
+            {
+              "l": {
+                "it": [
+                  "Agrumi di Calabria coltivati con metodi naturali, senza prodotti chimici",
+                  "Raccolta, pelatura e selezione fatte a mano dalle due fondatrici",
+                  "Lavorazione a poche ore dal raccolto",
+                  "Infusione a freddo delle scorze, per conservare gli aromi naturali",
+                  "Pochi zuccheri aggiunti, nessun colorante e nessun additivo",
+                  "Etichettatura a mano, bottiglia per bottiglia"
+                ],
+                "en": [
+                  "Calabrian citrus fruit grown with natural methods, without chemicals",
+                  "Harvesting, peeling and selection done by hand by the two founders",
+                  "Processed within hours of picking",
+                  "Cold infusion of the peel, to preserve the natural aromas",
+                  "Little added sugar, no colourings and no additives",
+                  "Hand-labelled, bottle by bottle"
+                ],
+                "de": [
+                  "Kalabrische Zitrusfrüchte, natürlich und ohne Chemie angebaut",
+                  "Ernte, Schälen und Auslese von Hand durch die beiden Gründerinnen",
+                  "Verarbeitung wenige Stunden nach der Ernte",
+                  "Kaltansatz der Schalen, um die natürlichen Aromen zu bewahren",
+                  "Wenig zugesetzter Zucker, keine Farbstoffe und keine Zusatzstoffe",
+                  "Von Hand etikettiert, Flasche für Flasche"
+                ]
+              }
+            }
+          ]
+        }
+      ]
     }
   ],
   "IMG": {
@@ -36338,6 +36455,15 @@ window.VETRINE = {
     "prod-V-90-16": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6420.jpg?width=800",
     "prod-V-90-17": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/FullSizeRender.jpg?width=800",
     "prod-V-90-18": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6415.jpg?width=800",
-    "prod-V-90-19": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6414.jpg?width=800"
+    "prod-V-90-19": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6414.jpg?width=800",
+    "logo-V-91": "https://liquoriprimato.com/img/logo-1733308378.jpg",
+    "gal-V-91-2": "https://liquoriprimato.com/img/cms/primato_yellow_slider.jpg",
+    "gal-V-91-3": "https://liquoriprimato.com/img/cms/primato_david.jpg",
+    "gal-V-91-4": "https://liquoriprimato.com/img/cms/5924606969505760276.jpg",
+    "gal-V-91-5": "https://liquoriprimato.com/img/cms/home/5924606969505760286.jpg",
+    "gal-V-91-6": "https://liquoriprimato.com/img/cms/home/5924606969505760290.jpg",
+    "gal-V-91-7": "https://liquoriprimato.com/img/cms/home/5924606969505760284.jpg",
+    "prod-V-91-0": "img/v91-naguccia.jpg",
+    "prod-V-91-1": "https://liquoriprimato.com/img/cms/5924606969505760256-Photoroom.png"
   }
 };
