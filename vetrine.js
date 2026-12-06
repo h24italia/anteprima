@@ -34881,6 +34881,352 @@ window.VETRINE = {
           ]
         }
       ]
+    },
+    {
+      "id": "V-92",
+      "n": "Statti",
+      "cat": "vino",
+      "reg": "Calabria",
+      "city": "Lamezia Terme (CZ)",
+      "lat": 38.938,
+      "lng": 16.268,
+      "y": null,
+      "certs": [
+        "DOC",
+        "IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Statti è la cantina della famiglia dei Baroni Statti, che dal Settecento vive sugli stessi cinquecento ettari nella piana di Lamezia Terme, in Calabria, l'antica Enotria Tellus, la terra del vino. Oggi l'azienda è guidata da Alberto e Antonio Statti, che legano la storia della famiglia a uno sguardo rivolto all'innovazione. La tenuta comprende uliveto, agrumeto, seminativi e circa 100 ettari di vigneto, protetti da una collina dai venti che arrivano dal mare. Negli ultimi vent'anni la famiglia ha investito molto in vigna e in cantina, convinta che il grande vino nasca prima di tutto nel vigneto: impianti a spalliera con cordone speronato, rese per ettaro volutamente basse grazie alla potatura verde e una vendemmia che va da metà agosto a ottobre inoltrato, dalle uve bianche e internazionali fino agli autoctoni. Proprio i vitigni autoctoni calabresi, come Gaglioppo, Magliocco, Greco, Greco Nero e Mantonico, sono il patrimonio che Statti vuole riscoprire. I vini sono stati premiati da 5StarWines, Concours Mondial de Bruxelles, Vinous, Bibenda e altre guide.",
+        "en": "Statti is the winery of the family of the Barons Statti, who since the 18th century have lived on the same five hundred hectares in the plain of Lamezia Terme, in Calabria, the ancient Enotria Tellus, the land of wine. Today the estate is run by Alberto and Antonio Statti, who combine the family's history with a focus on innovation. The estate includes olive groves, citrus orchards, arable land and about 100 hectares of vineyards, sheltered by a hill from the winds blowing in from the sea. Over the last twenty years the family has invested heavily in the vineyard and the cellar, convinced that great wine starts in the vineyard: trellised vines with spurred cordon training, deliberately low yields per hectare thanks to green pruning, and a harvest that runs from mid-August to late October, from white and international grapes through to the native varieties. These native Calabrian grapes, such as Gaglioppo, Magliocco, Greco, Greco Nero and Mantonico, are the heritage Statti sets out to rediscover. Its wines have won awards from 5StarWines, Concours Mondial de Bruxelles, Vinous, Bibenda and other guides.",
+        "de": "Statti ist das Weingut der Familie der Barone Statti, die seit dem 18. Jahrhundert auf denselben fünfhundert Hektar in der Ebene von Lamezia Terme in Kalabrien lebt, dem antiken Enotria Tellus, dem Land des Weins. Heute führen Alberto und Antonio Statti den Betrieb und verbinden die Geschichte der Familie mit dem Blick auf Innovation. Zum Gut gehören Olivenhaine, Zitrusgärten, Ackerland und rund 100 Hektar Rebfläche, die ein Hügel vor den Winden vom Meer schützt. In den letzten zwanzig Jahren hat die Familie viel in Weinberg und Keller investiert, überzeugt, dass großer Wein zuerst im Weinberg entsteht: Drahtrahmenerziehung mit Zapfenschnitt, bewusst niedrige Hektarerträge dank Grünschnitt und eine Lese von Mitte August bis Ende Oktober, von den weißen und internationalen Sorten bis zu den autochthonen. Gerade die kalabrischen Rebsorten wie Gaglioppo, Magliocco, Greco, Greco Nero und Mantonico sind das Erbe, das Statti neu entdecken will. Die Weine wurden unter anderem von 5StarWines, dem Concours Mondial de Bruxelles, Vinous und Bibenda ausgezeichnet."
+      },
+      "sub": [
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "rosati",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rosati",
+            "en": "Rosé wines",
+            "de": "Roséweine"
+          }
+        },
+        {
+          "k": "bollicine",
+          "cat": "vino",
+          "n": {
+            "it": "Spumanti e frizzanti",
+            "en": "Sparkling and semi-sparkling wines",
+            "de": "Schaum- und Perlweine"
+          }
+        },
+        {
+          "k": "passito",
+          "cat": "vino",
+          "n": {
+            "it": "Passito",
+            "en": "Sweet wine",
+            "de": "Süßwein"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Batasarro, Lamezia Riserva DOC",
+          "vino rosso · Gaglioppo",
+          "rossi"
+        ],
+        [
+          "Arvino, Calabria IGT",
+          "vino rosso · Magliocco",
+          "rossi"
+        ],
+        [
+          "Cauro, Calabria IGT",
+          "vino rosso · varietà internazionali",
+          "rossi"
+        ],
+        [
+          "Gaglioppo, Calabria IGT",
+          "vino rosso · Gaglioppo",
+          "rossi"
+        ],
+        [
+          "Lamezia Rosso DOC",
+          "vino rosso · varietà autoctone",
+          "rossi"
+        ],
+        [
+          "Gelsi Rosso",
+          "vino rosso · varietà internazionali",
+          "rossi"
+        ],
+        [
+          "Mantonico, Lamezia DOC",
+          "vino bianco · Mantonico",
+          "bianchi"
+        ],
+        [
+          "Greco, Calabria IGT",
+          "vino bianco · Greco",
+          "bianchi"
+        ],
+        [
+          "Lamezia Bianco DOC",
+          "vino bianco · varietà autoctone",
+          "bianchi"
+        ],
+        [
+          "Gelsi Bianco",
+          "vino bianco · varietà internazionali",
+          "bianchi"
+        ],
+        [
+          "Lamezia Rosato DOC",
+          "vino rosato · Gaglioppo, Magliocco, Greco Nero",
+          "rosati"
+        ],
+        [
+          "Greco Nero, Calabria IGT",
+          "vino rosato · Greco Nero",
+          "rosati"
+        ],
+        [
+          "Gelsi Rosato",
+          "vino rosato · varietà internazionali",
+          "rosati"
+        ],
+        [
+          "Ferdinando 1938 Brut, Metodo Classico",
+          "vino spumante di qualità · Greco",
+          "bollicine"
+        ],
+        [
+          "Ferdinando 1938 Rosé, Metodo Classico",
+          "vino spumante di qualità · Greco Nero",
+          "bollicine"
+        ],
+        [
+          "Bluette, bianco frizzante",
+          "vino bianco frizzante · Chardonnay e autoctoni",
+          "bollicine"
+        ],
+        [
+          "Rosé, rosato frizzante",
+          "vino rosato frizzante",
+          "bollicine"
+        ],
+        [
+          "Nosside, Lamezia DOC Passito",
+          "vino passito · Greco",
+          "passito"
+        ]
+      ],
+      "pd": {
+        "V-92-0": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il rosso di punta della cantina, da uve Gaglioppo, il grande autoctono calabrese. Vinificazione tradizionale in rosso a 22-26 °C con 15 giorni di macerazione sulle bucce, poi 18 mesi in botti di rovere da 30 ettolitri e altri 12 mesi in bottiglia. Struttura imponente e colore denso, quasi impenetrabile: l'espressione più ricca ed elegante della terra calabrese. Premiato da 5StarWines 2025.",
+            "en": "The winery's flagship red, made from Gaglioppo, the great native grape of Calabria. Traditional red vinification at 22-26 °C with 15 days on the skins, then 18 months in 30-hectolitre oak casks and a further 12 months in bottle. Powerful structure and a dense, almost impenetrable colour: the richest and most elegant expression of Calabria. Awarded by 5StarWines 2025.",
+            "de": "Der Spitzenrotwein des Hauses aus Gaglioppo, der großen autochthonen Rebsorte Kalabriens. Klassische Rotweinbereitung bei 22-26 °C mit 15 Tagen Maischestandzeit, dann 18 Monate in 30-Hektoliter-Eichenfässern und weitere 12 Monate auf der Flasche. Mächtige Struktur und eine dichte, fast undurchdringliche Farbe: der reichste und eleganteste Ausdruck Kalabriens. Ausgezeichnet von 5StarWines 2025."
+          }
+        },
+        "V-92-1": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Magliocco in purezza, l'altro grande vitigno rosso della Calabria. Vinificato in rosso a 22-26 °C con 15 giorni di macerazione sulle bucce, affina 18 mesi in botti di rovere da 30 ettolitri e 12 mesi in bottiglia. Un rosso di grande struttura e colore profondo, ricco al naso e al palato.",
+            "en": "100% Magliocco, Calabria's other great red grape. Red vinification at 22-26 °C with 15 days on the skins, then 18 months in 30-hectolitre oak casks and 12 months in bottle. A red of great structure and deep colour, rich on the nose and palate.",
+            "de": "Reinsortiger Magliocco, die andere große rote Rebsorte Kalabriens. Rotweinbereitung bei 22-26 °C mit 15 Tagen Maischestandzeit, danach 18 Monate in 30-Hektoliter-Eichenfässern und 12 Monate auf der Flasche. Ein Rotwein mit großer Struktur und tiefer Farbe, reich in Nase und Gaumen."
+          }
+        },
+        "V-92-2": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Rosso da varietà internazionali coltivate nella tenuta. Dopo diraspatura e pigiatura fermenta in vasche d'acciaio da 150 ettolitri a 22-26 °C, con 15 giorni sulle bucce, e affina 12 mesi tra barrique di rovere francese e botti da 30 ettolitri. Elegante, equilibrato e persistente.",
+            "en": "A red from international varieties grown on the estate. After destemming and crushing it ferments in 150-hectolitre steel tanks at 22-26 °C, with 15 days on the skins, and ages 12 months in French oak barriques and 30-hectolitre casks. Elegant, balanced and long.",
+            "de": "Rotwein aus internationalen Sorten des Guts. Nach Entrappen und Quetschen gärt er in 150-Hektoliter-Stahltanks bei 22-26 °C mit 15 Tagen Maischestandzeit und reift 12 Monate in Barriques aus französischer Eiche und 30-Hektoliter-Fässern. Elegant, ausgewogen und anhaltend."
+          }
+        },
+        "V-92-3": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Il Gaglioppo nella sua versione più fresca e diretta: 7 giorni di macerazione sulle bucce a 22-26 °C e 3 mesi in acciaio, per rispettare il frutto originario del vitigno. Un rosso elegante e piacevole, da tutto pasto.",
+            "en": "Gaglioppo in its freshest, most direct style: 7 days on the skins at 22-26 °C and 3 months in steel, to respect the grape's natural fruit. An elegant, enjoyable red for the whole meal.",
+            "de": "Gaglioppo in seiner frischesten, direktesten Form: 7 Tage Maischestandzeit bei 22-26 °C und 3 Monate im Stahl, um die ursprüngliche Frucht der Rebsorte zu bewahren. Ein eleganter, angenehmer Rotwein für das ganze Menü."
+          }
+        },
+        "V-92-4": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Rosso della denominazione Lamezia da uve autoctone. Vinificazione in rosso a 22-26 °C con 10 giorni di macerazione e 3 mesi in acciaio. Colore intenso e brillante, profumi giovani e tipici: il racconto più immediato del terroir lametino.",
+            "en": "A Lamezia DOC red from native grapes. Red vinification at 22-26 °C with 10 days of maceration and 3 months in steel. Bright, intense colour and young, typical aromas: the most immediate expression of the Lamezia terroir.",
+            "de": "Rotwein der Herkunftsbezeichnung Lamezia aus autochthonen Trauben. Rotweinbereitung bei 22-26 °C mit 10 Tagen Maischestandzeit und 3 Monaten im Stahl. Intensive, leuchtende Farbe und junge, typische Aromen: der unmittelbarste Ausdruck des Terroirs von Lamezia."
+          }
+        },
+        "V-92-5": {
+          "c": [],
+          "d": {
+            "it": "Rosso della linea Gelsi da varietà internazionali, vinificato in rosso a 22-26 °C con 7 giorni di macerazione sulle bucce e 3 mesi in acciaio. Un vino fresco e versatile, pensato per il consumo quotidiano.",
+            "en": "A red from the Gelsi line, made from international varieties: red vinification at 22-26 °C with 7 days on the skins and 3 months in steel. A fresh, versatile everyday wine.",
+            "de": "Rotwein der Linie Gelsi aus internationalen Sorten: Rotweinbereitung bei 22-26 °C mit 7 Tagen Maischestandzeit und 3 Monaten im Stahl. Ein frischer, vielseitiger Wein für jeden Tag."
+          }
+        },
+        "V-92-6": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Da Mantonico, antico vitigno bianco calabrese. Pressatura soffice e fermentazione in botti di acacia da 30 ettolitri a 16-18 °C, poi 4 mesi sulle fecce fini nelle stesse botti e 3 mesi in bottiglia. Un bianco complesso, con la struttura di un rosso e la freschezza del frutto bianco. Premiato da 5StarWines 2025.",
+            "en": "From Mantonico, an ancient white grape of Calabria. Soft pressing and fermentation in 30-hectolitre acacia casks at 16-18 °C, then 4 months on the fine lees in the same casks and 3 months in bottle. A complex white with the structure of a red and the freshness of white fruit. Awarded by 5StarWines 2025.",
+            "de": "Aus Mantonico, einer alten weißen Rebsorte Kalabriens. Sanfte Pressung und Gärung in 30-Hektoliter-Akazienfässern bei 16-18 °C, dann 4 Monate auf der Feinhefe in denselben Fässern und 3 Monate auf der Flasche. Ein komplexer Weißwein mit der Struktur eines Roten und der Frische weißer Frucht. Ausgezeichnet von 5StarWines 2025."
+          }
+        },
+        "V-92-7": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Greco in purezza, pressatura soffice e fermentazione in acciaio a 16-18 °C, con affinamento in acciaio. Un bianco pieno e sicuro, di carattere, che la cantina paragona a una corsa su una Alfa Romeo Duetto rossa. Premiato da 5StarWines 2025.",
+            "en": "100% Greco, soft pressing and fermentation in steel at 16-18 °C, aged in steel. A full, confident white with character, which the winery likens to a drive in a red Alfa Romeo Duetto. Awarded by 5StarWines 2025.",
+            "de": "Reinsortiger Greco, sanfte Pressung und Gärung im Stahl bei 16-18 °C, Ausbau im Stahl. Ein voller, selbstbewusster Weißwein mit Charakter, den das Weingut mit einer Fahrt im roten Alfa Romeo Duetto vergleicht. Ausgezeichnet von 5StarWines 2025."
+          }
+        },
+        "V-92-8": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Bianco della denominazione Lamezia da uve autoctone, con pressatura soffice, fermentazione e affinamento in acciaio a 16-18 °C. Fresco e giovane, mostra la tipicità della piana lametina.",
+            "en": "A Lamezia DOC white from native grapes, soft-pressed, fermented and aged in steel at 16-18 °C. Fresh and young, it shows the character of the Lamezia plain.",
+            "de": "Weißwein der Herkunftsbezeichnung Lamezia aus autochthonen Trauben, sanft gepresst, bei 16-18 °C im Stahl vergoren und ausgebaut. Frisch und jung, zeigt er die Typizität der Ebene von Lamezia."
+          }
+        },
+        "V-92-9": {
+          "c": [],
+          "d": {
+            "it": "Bianco della linea Gelsi da varietà internazionali, con pressatura soffice, fermentazione e affinamento in acciaio a 16-18 °C. Leggero e fresco, per l'aperitivo e la tavola di ogni giorno.",
+            "en": "A white from the Gelsi line, made from international varieties, soft-pressed, fermented and aged in steel at 16-18 °C. Light and fresh, for aperitifs and everyday meals.",
+            "de": "Weißwein der Linie Gelsi aus internationalen Sorten, sanft gepresst, bei 16-18 °C im Stahl vergoren und ausgebaut. Leicht und frisch, für den Aperitif und den Alltag."
+          }
+        },
+        "V-92-10": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Nasce dall'unione dei tre autoctoni più importanti della Calabria: Gaglioppo, Magliocco e Greco Nero. Pressatura soffice, fermentazione e affinamento in acciaio a 16-18 °C. Colore buccia di cipolla pieno; in bocca è fresco, elegante e delicato, con buona struttura e una vena salina.",
+            "en": "A blend of Calabria's three most important native grapes: Gaglioppo, Magliocco and Greco Nero. Soft pressing, fermentation and ageing in steel at 16-18 °C. Deep onion-skin colour; fresh, elegant and delicate on the palate, with good structure and a saline streak.",
+            "de": "Aus den drei wichtigsten autochthonen Rebsorten Kalabriens: Gaglioppo, Magliocco und Greco Nero. Sanfte Pressung, Gärung und Ausbau im Stahl bei 16-18 °C. Kräftige Zwiebelschalenfarbe; am Gaumen frisch, elegant und zart, mit guter Struktur und salziger Note."
+          }
+        },
+        "V-92-11": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Rosato da Greco Nero, antico vitigno coltivato soprattutto nella provincia di Catanzaro. Dopo una breve macerazione a freddo delle uve in pressa fermenta in acciaio a 16-18 °C.",
+            "en": "A rosé from Greco Nero, an ancient grape grown mainly in the province of Catanzaro. After a short cold maceration of the grapes in the press it ferments in steel at 16-18 °C.",
+            "de": "Rosé aus Greco Nero, einer alten Rebsorte, die vor allem in der Provinz Catanzaro angebaut wird. Nach kurzer Kaltmazeration der Trauben in der Presse gärt er im Stahl bei 16-18 °C."
+          }
+        },
+        "V-92-12": {
+          "c": [],
+          "d": {
+            "it": "Rosato della linea Gelsi da varietà internazionali: breve macerazione a freddo in pressa, poi fermentazione e affinamento in acciaio a 16-18 °C. Fresco e beverino.",
+            "en": "A rosé from the Gelsi line, made from international varieties: a short cold maceration in the press, then fermentation and ageing in steel at 16-18 °C. Fresh and easy to drink.",
+            "de": "Rosé der Linie Gelsi aus internationalen Sorten: kurze Kaltmazeration in der Presse, dann Gärung und Ausbau im Stahl bei 16-18 °C. Frisch und süffig."
+          }
+        },
+        "V-92-13": {
+          "c": [],
+          "d": {
+            "it": "Spumante metodo classico da uve Greco, con sboccatura a novembre. Una scelta coraggiosa in una regione solare e mediterranea, resa possibile dalla duttilità del Greco e dalla vocazione dei vigneti della tenuta. Un vino per le grandi occasioni.",
+            "en": "A classic-method sparkling wine from Greco grapes, disgorged in November. A bold choice in a sunny Mediterranean region, made possible by the versatility of Greco and the character of the estate's vineyards. A wine for special occasions.",
+            "de": "Schaumwein nach klassischer Methode aus Greco, degorgiert im November. Eine mutige Entscheidung in einer sonnigen Mittelmeerregion, möglich gemacht durch die Vielseitigkeit des Greco und die Lagen des Guts. Ein Wein für besondere Anlässe."
+          }
+        },
+        "V-92-14": {
+          "c": [],
+          "d": {
+            "it": "Metodo classico rosé da Greco Nero, frutto di anni di sperimentazione su questo antico vitigno. Colore rosa antico con riflessi ramati, profumi fruttati e floreali, perlage fine e gusto armonico.",
+            "en": "A classic-method rosé from Greco Nero, the result of years of experimentation with this ancient grape. Antique pink with copper highlights, fruity and floral aromas, fine perlage and a harmonious palate.",
+            "de": "Rosé-Schaumwein nach klassischer Methode aus Greco Nero, Ergebnis jahrelanger Versuche mit dieser alten Rebsorte. Altrosa mit kupfernen Reflexen, fruchtige und blumige Aromen, feine Perlage und harmonischer Geschmack."
+          }
+        },
+        "V-92-15": {
+          "c": [],
+          "d": {
+            "it": "Frizzante bianco da Chardonnay e varietà autoctone, con pressatura soffice e fermentazione in acciaio a 16-18 °C. Giallo chiaro con riflessi verdi, brioso, fresco e bilanciato, con note di pesca bianca.",
+            "en": "A semi-sparkling white from Chardonnay and native varieties, soft-pressed and fermented in steel at 16-18 °C. Pale yellow with green tints, lively, fresh and balanced, with notes of white peach.",
+            "de": "Weißer Perlwein aus Chardonnay und autochthonen Sorten, sanft gepresst und im Stahl bei 16-18 °C vergoren. Hellgelb mit grünen Reflexen, lebhaft, frisch und ausgewogen, mit Noten von weißem Pfirsich."
+          }
+        },
+        "V-92-16": {
+          "c": [],
+          "d": {
+            "it": "Frizzante rosato, con pressatura soffice e fermentazione in acciaio a 16-18 °C. Rosa tenue con riflessi cerasuoli, profumi di fragoline di bosco, melograno e petali di rosa; fresco, equilibrato e piacevolmente persistente.",
+            "en": "A semi-sparkling rosé, soft-pressed and fermented in steel at 16-18 °C. Pale pink with cherry highlights, aromas of wild strawberry, pomegranate and rose petals; fresh, balanced and pleasantly long.",
+            "de": "Rosé-Perlwein, sanft gepresst und im Stahl bei 16-18 °C vergoren. Zartrosa mit kirschroten Reflexen, Duft von Walderdbeeren, Granatapfel und Rosenblättern; frisch, ausgewogen und angenehm anhaltend."
+          }
+        },
+        "V-92-17": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Passito da uve Greco lasciate appassire sulla pianta fino ai primi di novembre. Criomacerazione a 8 °C e fermentazione in acciaio con le bucce a 15 °C. Colore oro brillante, profumi di albicocca secca, marmellata di agrumi e miele; la dolcezza è bilanciata da una bella acidità che lo rende fresco.",
+            "en": "A passito from Greco grapes left to dry on the vine until early November. Cold maceration at 8 °C and fermentation in steel with the skins at 15 °C. Bright gold, with aromas of dried apricot, citrus marmalade and honey; the sweetness is balanced by lively acidity that keeps it fresh.",
+            "de": "Passito aus Greco-Trauben, die bis Anfang November am Stock trocknen. Kaltmazeration bei 8 °C und Gärung mit den Schalen im Stahl bei 15 °C. Leuchtendes Gold, Duft von getrockneter Aprikose, Zitrusmarmelade und Honig; die Süße wird von einer lebendigen Säure ausgeglichen, die ihn frisch hält."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.statti.com/",
+        "https://www.statti.com/azienda/",
+        "https://www.statti.com/vini/",
+        "https://www.statti.com/palmares/",
+        "https://www.statti.com/distribuzione/"
+      ],
+      "gal": [
+        "gal-V-92-1",
+        "gal-V-92-2",
+        "gal-V-92-3",
+        "gal-V-92-4",
+        "gal-V-92-5"
+      ]
     }
   ],
   "IMG": {
@@ -36464,6 +36810,30 @@ window.VETRINE = {
     "gal-V-91-6": "https://liquoriprimato.com/img/cms/home/5924606969505760290.jpg",
     "gal-V-91-7": "https://liquoriprimato.com/img/cms/home/5924606969505760284.jpg",
     "prod-V-91-0": "img/v91-naguccia.jpg",
-    "prod-V-91-1": "https://liquoriprimato.com/img/cms/5924606969505760256-Photoroom.png"
+    "prod-V-91-1": "https://liquoriprimato.com/img/cms/5924606969505760256-Photoroom.png",
+    "logo-V-92": "https://storage1390.cdn-immedia.net/wp-content/themes/statti.com/assets/img/share/logo-statti-primary.svg",
+    "gal-V-92-1": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/02/vigneto-6-800x800.jpg",
+    "gal-V-92-2": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/07/cantine-statti-800x800.jpg",
+    "gal-V-92-3": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/02/foto-53.jpg",
+    "gal-V-92-4": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/02/foto-64-1-600x400.jpg",
+    "gal-V-92-5": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/02/foto-4.jpg",
+    "prod-V-92-0": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/BATASARRO.png",
+    "prod-V-92-1": "https://storage1390.cdn-immedia.net/wp-content/uploads/2025/01/arvino-s-_10018.png",
+    "prod-V-92-2": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/cauro_10003s.png",
+    "prod-V-92-3": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/gaglioppo_10020s.png",
+    "prod-V-92-4": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/lamezia-2023-s_10121-2.png",
+    "prod-V-92-5": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/g.-rosso.png",
+    "prod-V-92-6": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/mantonico_10034s.png",
+    "prod-V-92-7": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/Greco-Summer-2.png",
+    "prod-V-92-8": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/lamezia-rosso_10047.png",
+    "prod-V-92-9": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/gelsi-bianco.png",
+    "prod-V-92-10": "https://storage1390.cdn-immedia.net/wp-content/uploads/2025/01/lamezia-rose_10049s.png",
+    "prod-V-92-11": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/greco-nero_10069s.png",
+    "prod-V-92-12": "https://storage1390.cdn-immedia.net/wp-content/uploads/2023/12/G-ROSATO.png",
+    "prod-V-92-13": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/ferdinando-1938_10084s.png",
+    "prod-V-92-14": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/ferdinando-1938_10063s.png",
+    "prod-V-92-15": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/bluette_10072s-1.png",
+    "prod-V-92-16": "https://storage1390.cdn-immedia.net/wp-content/uploads/2026/05/rose-600-x-800-px.png",
+    "prod-V-92-17": "https://storage1390.cdn-immedia.net/wp-content/uploads/2024/01/passito-nosside_10126us.png"
   }
 };
