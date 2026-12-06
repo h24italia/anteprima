@@ -34283,6 +34283,487 @@ window.VETRINE = {
           ]
         }
       ]
+    },
+    {
+      "id": "V-90",
+      "n": "MannaTerrAcqua",
+      "cat": "dolci",
+      "cat2": "misti",
+      "reg": "Sicilia",
+      "city": "Pollina (PA)",
+      "lat": 37.993,
+      "lng": 14.146,
+      "y": 2005,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#14a02e",
+      "d": {
+        "it": "MannaTerrAcqua è un'azienda agricola siciliana che produce manna pura dagli alberi di frassino, nei territori di Pollina e Castelbuono, in provincia di Palermo: a pochi passi da Cefalù e dalla costa tirrenica, ai piedi delle Madonie. È tra le poche aziende rimaste a occuparsi di questa produzione. Nasce nel 2005 dalla curiosità e dal coraggio di Ottavio Canale, che lavorava già in agricoltura quando ha incontrato per caso la manna e ne è rimasto affascinato. Ha acquistato terreni con alcuni frassini già presenti, ne ha piantati di nuovi e d'estate ha lavorato come stagionale nella raccolta presso altri produttori, per imparare il mestiere dai più anziani. Sono i frassini a dettare tempi e modi del lavoro. Il nome unisce manna, terra e acqua, perché l'azienda vuole essere il punto di congiunzione tra la terra e il mare che si vede all'orizzonte. Accanto alla manna pura, in cannoli, polvere e cristalli, propone un amaro, tisane e preparati di frassino e una linea di cosmetici artigianali alla manna.",
+        "en": "MannaTerrAcqua is a Sicilian farm that produces pure manna from ash trees in the territories of Pollina and Castelbuono, in the province of Palermo: a short distance from Cefalù and the Tyrrhenian coast, at the foot of the Madonie mountains. It is one of the few farms still devoted to this production. It was founded in 2005 out of the curiosity and courage of Ottavio Canale, who was already working in agriculture when he came across manna by chance and was fascinated by it. He bought land with a few ash trees already on it, planted new ones and spent his summers as a seasonal harvester for other producers, learning the craft from the elders. The ash trees set the pace and the method of the work. The name joins manna, earth and water, because the farm wants to be the link between the land and the sea visible on the horizon. Alongside pure manna, in cannoli, powder and crystals, it offers a bitter liqueur, ash herbal teas and preparations and a line of handmade manna cosmetics.",
+        "de": "MannaTerrAcqua ist ein sizilianischer Landwirtschaftsbetrieb, der reines Manna aus Eschen gewinnt, in den Gebieten von Pollina und Castelbuono in der Provinz Palermo: unweit von Cefalù und der tyrrhenischen Küste, am Fuß der Madonie. Er gehört zu den wenigen Betrieben, die sich noch dieser Erzeugung widmen. Gegründet wurde er 2005 aus der Neugier und dem Mut von Ottavio Canale, der bereits in der Landwirtschaft arbeitete, als er zufällig auf das Manna stieß und davon fasziniert war. Er kaufte Land, auf dem schon einige Eschen standen, pflanzte neue und arbeitete im Sommer als Saisonkraft bei der Ernte anderer Erzeuger, um das Handwerk von den Älteren zu lernen. Die Eschen geben Zeit und Art der Arbeit vor. Der Name verbindet Manna, Erde und Wasser, denn der Betrieb will das Bindeglied zwischen dem Land und dem Meer sein, das am Horizont zu sehen ist. Neben reinem Manna, als Cannoli, Pulver und Kristalle, bietet er einen Kräuterbitter, Eschentees und Eschenzubereitungen sowie eine Linie handwerklicher Manna-Kosmetik."
+      },
+      "sub": [
+        {
+          "k": "manna",
+          "cat": "dolci",
+          "n": {
+            "it": "Manna pura",
+            "en": "Pure manna",
+            "de": "Reines Manna"
+          }
+        },
+        {
+          "k": "amaro",
+          "cat": "liquori",
+          "n": {
+            "it": "Amaro alla manna",
+            "en": "Manna bitter liqueur",
+            "de": "Manna-Kräuterbitter"
+          }
+        },
+        {
+          "k": "frassino",
+          "cat": "misti",
+          "n": {
+            "it": "Tisane e preparati di frassino",
+            "en": "Ash herbal teas and preparations",
+            "de": "Eschentees und Eschenzubereitungen"
+          }
+        },
+        {
+          "k": "cosmetici",
+          "cat": "misti",
+          "n": {
+            "it": "Cosmetici alla manna",
+            "en": "Manna cosmetics",
+            "de": "Manna-Kosmetik"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Cannoli di manna pura",
+          "30 g · 50 g",
+          "manna"
+        ],
+        [
+          "Polvere di manna",
+          "30 g · 50 g",
+          "manna"
+        ],
+        [
+          "Cristalli di manna",
+          "bustina o vasetto in vetro",
+          "manna"
+        ],
+        [
+          "Amaro alla Manna e Frassino",
+          "100 ml · 500 ml",
+          "amaro"
+        ],
+        [
+          "Tisana di frassino",
+          "confezione",
+          "frassino"
+        ],
+        [
+          "Capsule di frassino",
+          "flacone",
+          "frassino"
+        ],
+        [
+          "Macerato glicerico di frassino con manna",
+          "50 ml",
+          "frassino"
+        ],
+        [
+          "Crema viso nutriente alla manna",
+          "flacone airless",
+          "cosmetici"
+        ],
+        [
+          "Siero viso alla manna",
+          "flacone",
+          "cosmetici"
+        ],
+        [
+          "Latte detergente alla manna",
+          "flacone con dosatore",
+          "cosmetici"
+        ],
+        [
+          "Tonico astringente alla manna",
+          "flacone",
+          "cosmetici"
+        ],
+        [
+          "Crema esfoliante con granuli alla manna",
+          "tubo",
+          "cosmetici"
+        ],
+        [
+          "Crema corpo fluida alla manna",
+          "flacone",
+          "cosmetici"
+        ],
+        [
+          "Crema mani alla manna",
+          "tubo",
+          "cosmetici"
+        ],
+        [
+          "Unguento alla manna con cera d'api",
+          "30 g · 60 g",
+          "cosmetici"
+        ],
+        [
+          "Candela da massaggio alla manna",
+          "60 g · 100 g",
+          "cosmetici"
+        ],
+        [
+          "Sapone alla manna",
+          "saponetta",
+          "cosmetici"
+        ],
+        [
+          "Bagnoschiuma alla manna",
+          "flacone",
+          "cosmetici"
+        ],
+        [
+          "Shampoo uso frequente alla manna da frassino",
+          "flacone",
+          "cosmetici"
+        ],
+        [
+          "Crema corpo con manna",
+          "flacone",
+          "cosmetici"
+        ]
+      ],
+      "pd": {
+        "V-90-0": {
+          "c": [],
+          "pr": "9,00 € (30 g) · 15,00 € (50 g)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "La manna nella sua forma più pregiata: i cannoli sono le stalattiti bianche che si formano quando la linfa del frassino cola lungo la corteccia incisa e solidifica all'aria. Raccolti a mano uno a uno tra Pollina e Castelbuono, sono manna pura, senza alcuna aggiunta. Si sciolgono in bocca o in una bevanda calda e si usano come dolcificante naturale.",
+            "en": "Manna in its finest form: cannoli are the white stalactites that form when the ash sap runs down the cut bark and hardens in the air. Gathered by hand one by one between Pollina and Castelbuono, they are pure manna with nothing added. They melt in the mouth or in a hot drink and are used as a natural sweetener.",
+            "de": "Manna in seiner edelsten Form: Cannoli sind die weißen Stalaktiten, die entstehen, wenn der Eschensaft an der eingeschnittenen Rinde herabläuft und an der Luft erstarrt. Einzeln von Hand zwischen Pollina und Castelbuono gesammelt, sind sie reines Manna ohne jeden Zusatz. Sie zergehen im Mund oder in einem heißen Getränk und dienen als natürliches Süßungsmittel."
+          }
+        },
+        "V-90-1": {
+          "c": [],
+          "pr": "8,00 € (30 g) · 13,00 € (50 g)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Manna pura ridotta in polvere, in vasetto: la forma più pratica per dosarla. Si scioglie facilmente in latte, tè e tisane e si presta all'uso in pasticceria come dolcificante naturale dal gusto delicato.",
+            "en": "Pure manna ground to a powder, in a jar: the handiest form for measuring it out. It dissolves easily in milk, tea and herbal teas and works well in pastry-making as a natural sweetener with a delicate taste.",
+            "de": "Reines Manna, zu Pulver vermahlen, im Glas: die praktischste Form zum Dosieren. Es löst sich leicht in Milch, Tee und Kräutertee und eignet sich in der Patisserie als natürliches Süßungsmittel mit feinem Geschmack."
+          }
+        },
+        "V-90-2": {
+          "c": [],
+          "pr": "13,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Cristalli edibili di manna pura, in bustina o in vasetto di vetro: piccoli frammenti da sciogliere in bocca o da usare per dolcificare. Al momento risultano esauriti nel negozio online del produttore: la disponibilità va chiesta direttamente all'azienda.",
+            "en": "Edible crystals of pure manna, in a sachet or a glass jar: small pieces to melt in the mouth or to use for sweetening. They are currently sold out in the producer's online shop: ask the farm directly about availability.",
+            "de": "Essbare Kristalle aus reinem Manna, im Beutel oder im Glas: kleine Stücke, die im Mund zergehen oder zum Süßen dienen. Im Online-Shop des Erzeugers sind sie derzeit ausverkauft: Die Verfügbarkeit ist direkt beim Betrieb zu erfragen."
+          }
+        },
+        "V-90-3": {
+          "c": [],
+          "pr": "11,00 € (100 ml) · 19,00 € (500 ml)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Un amaro che contiene manna e tutte le parti del frassino, l'albero da cui la manna nasce. Imbottigliato in due formati, con etichetta a rombo ispirata alle maioliche siciliane: da servire a fine pasto, liscio o con ghiaccio.",
+            "en": "A bitter liqueur made with manna and every part of the ash tree from which manna comes. Bottled in two sizes, with a diamond-shaped label inspired by Sicilian majolica tiles: to be served after a meal, neat or on ice.",
+            "de": "Ein Kräuterbitter mit Manna und allen Teilen der Esche, des Baumes, von dem das Manna stammt. In zwei Größen abgefüllt, mit rautenförmigem Etikett nach Art sizilianischer Majolika: nach dem Essen pur oder auf Eis zu servieren."
+          }
+        },
+        "V-90-4": {
+          "c": [],
+          "pr": "9,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Una tisana che unisce tutte le parti del frassino: foglie, corteccia, gemme e semi, essiccati e confezionati in azienda. Le foglie di frassino sono usate per tradizione nelle tisane drenanti.",
+            "en": "A herbal tea that brings together every part of the ash tree: leaves, bark, buds and seeds, dried and packed on the farm. Ash leaves are traditionally used in draining herbal teas.",
+            "de": "Ein Kräutertee, der alle Teile der Esche vereint: Blätter, Rinde, Knospen und Samen, im Betrieb getrocknet und abgepackt. Eschenblätter werden traditionell in entwässernden Kräutertees verwendet."
+          }
+        },
+        "V-90-5": {
+          "c": [],
+          "pr": "19,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Capsule che contengono tutte le parti del frassino, cioè foglie, corteccia e gemme, con l'aggiunta di manna. Il modo più semplice per portare con sé il frassino delle Madonie.",
+            "en": "Capsules containing every part of the ash tree, namely leaves, bark and buds, with added manna. The simplest way to take Madonie ash with you.",
+            "de": "Kapseln mit allen Teilen der Esche, also Blättern, Rinde und Knospen, mit Zusatz von Manna. Die einfachste Art, die Esche der Madonie bei sich zu haben."
+          }
+        },
+        "V-90-6": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Macerato glicerico in flacone con contagocce, che unisce tutte le parti del frassino, foglie, corteccia e gemme, con l'aggiunta di manna.",
+            "en": "A glycerine macerate in a dropper bottle, combining every part of the ash tree, leaves, bark and buds, with added manna.",
+            "de": "Glycerinmazerat in der Pipettenflasche, das alle Teile der Esche, Blätter, Rinde und Knospen, mit Zusatz von Manna vereint."
+          }
+        },
+        "V-90-7": {
+          "c": [],
+          "pr": "26,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema nutriente e idratante per il viso. La manna, l'acido ialuronico e i bioflavonoidi contribuiscono a rendere la pelle tonica e idratata.",
+            "en": "A nourishing, moisturising face cream. Manna, hyaluronic acid and bioflavonoids help keep the skin toned and hydrated.",
+            "de": "Nährende, feuchtigkeitsspendende Gesichtscreme. Manna, Hyaluronsäure und Bioflavonoide tragen dazu bei, die Haut straff und mit Feuchtigkeit versorgt zu halten."
+          }
+        },
+        "V-90-8": {
+          "c": [],
+          "pr": "26,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Siero tonificante, elasticizzante e rigenerante, ottimo anche come contorno occhi. Formulato per la pelle secca e matura, con manna, acido ialuronico e vitamine C, B2, B5 ed E. Bastano poche gocce su viso e collo dopo la detersione. Senza SLS e SLES, PEG, coloranti, lanoline, oli minerali, parabeni ed EDTA.",
+            "en": "A toning, firming and regenerating serum, also excellent around the eyes. Formulated for dry and mature skin, with manna, hyaluronic acid and vitamins C, B2, B5 and E. A few drops on face and neck after cleansing are enough. Free from SLS and SLES, PEG, colourings, lanolin, mineral oils, parabens and EDTA.",
+            "de": "Straffendes, elastizitätsförderndes und regenerierendes Serum, auch ideal für die Augenpartie. Für trockene und reife Haut entwickelt, mit Manna, Hyaluronsäure und den Vitaminen C, B2, B5 und E. Wenige Tropfen auf Gesicht und Hals nach der Reinigung genügen. Ohne SLS und SLES, PEG, Farbstoffe, Lanolin, Mineralöle, Parabene und EDTA."
+          }
+        },
+        "V-90-9": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Prodotto artigianale. Emulsione detergente e delicata: l'insaponificabile d'olio d'oliva e la manna nutrono la pelle e la lasciano morbida e luminosa, rimuovendo da viso e collo le tracce di trucco. Arricchito con estratto di calendula biologica, che lenisce gli arrossamenti.",
+            "en": "Handmade. A gentle cleansing emulsion: the unsaponifiable fraction of olive oil and manna nourish the skin and leave it soft and radiant, removing traces of make-up from face and neck. Enriched with organic calendula extract, which soothes redness.",
+            "de": "Handwerklich hergestellt. Sanfte Reinigungsemulsion: Das Unverseifbare des Olivenöls und Manna nähren die Haut und machen sie weich und strahlend, während Make-up-Reste von Gesicht und Hals entfernt werden. Angereichert mit Bio-Calendulaextrakt, der Rötungen lindert."
+          }
+        },
+        "V-90-10": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Prodotto artigianale. Deterge e rimuove delicatamente le impurità, mentre l'azione decongestionante, potenziata dalla manna e dalla calendula, lascia la pelle vellutata.",
+            "en": "Handmade. It cleanses and gently removes impurities, while its decongesting action, boosted by manna and calendula, leaves the skin velvety.",
+            "de": "Handwerklich hergestellt. Reinigt und entfernt sanft Unreinheiten, während die abschwellende Wirkung, verstärkt durch Manna und Calendula, die Haut samtig hinterlässt."
+          }
+        },
+        "V-90-11": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema esfoliante per viso e corpo, a base di granuli vegetali, per la pulizia e la rigenerazione della pelle. Da evitare su pelli delicate, arrossate o lesionate.",
+            "en": "An exfoliating cream for face and body, based on plant granules, to cleanse and renew the skin. Not for use on delicate, reddened or broken skin.",
+            "de": "Peelingcreme für Gesicht und Körper auf Basis pflanzlicher Granulate, zur Reinigung und Erneuerung der Haut. Nicht auf empfindlicher, geröteter oder verletzter Haut anwenden."
+          }
+        },
+        "V-90-12": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema fluida nutriente e idratante per il corpo, senza coloranti e senza parabeni, con estratti di piante officinali. Contiene estratti biologici di calendula e malva, manna, olio di mandorle dolci, olio extravergine d'oliva biologico, avocado, burro di karité biologico e vitamina E.",
+            "en": "A nourishing, moisturising fluid body cream, free from colourings and parabens, with medicinal plant extracts. It contains organic calendula and mallow extracts, manna, sweet almond oil, organic extra virgin olive oil, avocado, organic shea butter and vitamin E.",
+            "de": "Nährende, feuchtigkeitsspendende Körperfluidcreme, ohne Farbstoffe und ohne Parabene, mit Heilpflanzenextrakten. Enthält Bio-Extrakte aus Calendula und Malve, Manna, Süßmandelöl, Bio-Olivenöl extra vergine, Avocado, Bio-Sheabutter und Vitamin E."
+          }
+        },
+        "V-90-13": {
+          "c": [],
+          "pr": "9,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema idratante con manna, pensata per le mani secche e disidratate.",
+            "en": "A moisturising cream with manna, made for dry, dehydrated hands.",
+            "de": "Feuchtigkeitscreme mit Manna für trockene, feuchtigkeitsarme Hände."
+          }
+        },
+        "V-90-14": {
+          "c": [],
+          "pr": "10,00 € (30 g) · 15,00 € (60 g)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Unguento idratante per il corpo con tre soli ingredienti: manna, olio extravergine d'oliva e cera d'api.",
+            "en": "A moisturising body balm with just three ingredients: manna, extra virgin olive oil and beeswax.",
+            "de": "Feuchtigkeitsspendender Körperbalsam mit nur drei Zutaten: Manna, Olivenöl extra vergine und Bienenwachs."
+          }
+        },
+        "V-90-15": {
+          "c": [],
+          "pr": "9,00 € (60 g) · 13,00 € (100 g)",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Una candela da sciogliere a bagnomaria e usare per i massaggi. Ingredienti: cera di soia, olio d'oliva biologico e manna da frassino biologica.",
+            "en": "A candle to melt in a bain-marie and use for massage. Ingredients: soy wax, organic olive oil and organic ash manna.",
+            "de": "Eine Kerze, die im Wasserbad geschmolzen und für Massagen verwendet wird. Zutaten: Sojawachs, Bio-Olivenöl und Bio-Eschenmanna."
+          }
+        },
+        "V-90-16": {
+          "c": [],
+          "pr": "5,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Sapone artigianale ottenuto dalla saponificazione a freddo degli oli: olio d'oliva per le sue proprietà emollienti, olio di cocco per dare compattezza e schiuma, olio di girasole e manna da frassino. Naturale e biodegradabile, delicato, indicato per le pelli sensibili, anche quella dei neonati. Senza SLS e SLES, PEG, coloranti, lanoline, oli minerali, parabeni ed EDTA.",
+            "en": "Handmade soap produced by cold saponification of oils: olive oil for its emollient properties, coconut oil for firmness and lather, sunflower oil and ash manna. Natural and biodegradable, gentle, suitable for sensitive skin, including babies' skin. Free from SLS and SLES, PEG, colourings, lanolin, mineral oils, parabens and EDTA.",
+            "de": "Handwerkliche Seife aus der Kaltverseifung von Ölen: Olivenöl wegen seiner rückfettenden Eigenschaften, Kokosöl für Festigkeit und Schaum, Sonnenblumenöl und Eschenmanna. Natürlich und biologisch abbaubar, mild, für empfindliche Haut geeignet, auch für die von Neugeborenen. Ohne SLS und SLES, PEG, Farbstoffe, Lanolin, Mineralöle, Parabene und EDTA."
+          }
+        },
+        "V-90-17": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Bagnoschiuma delicato a base di manna da frassino, senza parabeni, profumato ai frutti di bosco.",
+            "en": "A gentle bath foam based on ash manna, paraben-free, scented with forest fruits.",
+            "de": "Mildes Schaumbad auf Basis von Eschenmanna, ohne Parabene, mit Waldbeerenduft."
+          }
+        },
+        "V-90-18": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Shampoo per lavaggi frequenti con manna da frassino, al profumo di cedro e senza parabeni. Contiene olio d'oliva, proteine del grano, olio essenziale di cedro e manna.",
+            "en": "A shampoo for frequent washing with ash manna, citron-scented and paraben-free. It contains olive oil, wheat proteins, citron essential oil and manna.",
+            "de": "Shampoo für die häufige Haarwäsche mit Eschenmanna, mit Zedratduft und ohne Parabene. Enthält Olivenöl, Weizenproteine, ätherisches Zedratöl und Manna."
+          }
+        },
+        "V-90-19": {
+          "c": [],
+          "pr": "17,00 €",
+          "prl": {
+            "it": "Prezzo di vendita online",
+            "en": "Online retail price",
+            "de": "Online-Verkaufspreis"
+          },
+          "d": {
+            "it": "Crema fluida nutriente per il corpo, senza coloranti e senza parabeni, con estratti di piante officinali: calendula e malva biologiche, manna, olio di mandorle dolci, olio extravergine d'oliva biologico, avocado, burro di karité biologico e vitamina E. Nutre e idrata l'epidermide.",
+            "en": "A nourishing fluid body cream, free from colourings and parabens, with medicinal plant extracts: organic calendula and mallow, manna, sweet almond oil, organic extra virgin olive oil, avocado, organic shea butter and vitamin E. It nourishes and hydrates the skin.",
+            "de": "Nährende Körperfluidcreme, ohne Farbstoffe und ohne Parabene, mit Heilpflanzenextrakten: Bio-Calendula und Bio-Malve, Manna, Süßmandelöl, Bio-Olivenöl extra vergine, Avocado, Bio-Sheabutter und Vitamin E. Nährt die Haut und spendet ihr Feuchtigkeit."
+          }
+        }
+      },
+      "fonti": [
+        "https://mannaterracqua.com/",
+        "https://mannaterracqua.com/collections/all",
+        "https://mannaterracqua.com/pages/chi-siamo",
+        "https://mannaterracqua.com/pages/storia-della-manna"
+      ],
+      "gal": [
+        "gal-V-90-1",
+        "gal-V-90-2"
+      ],
+      "xs": [
+        {
+          "h": {
+            "it": "Che cos'è la manna",
+            "en": "What manna is",
+            "de": "Was Manna ist"
+          },
+          "b": [
+            {
+              "it": "La manna da frassino è una sostanza naturale estratta dal Fraxinus ornus, un frassino che cresce soprattutto in Sicilia, in particolare a Pollina e Castelbuono. Ha una storia antichissima: già gli Egizi la usavano come dolcificante.",
+              "en": "Ash manna is a natural substance obtained from Fraxinus ornus, an ash tree that grows mainly in Sicily, especially in Pollina and Castelbuono. Its history is very old: the Egyptians already used it as a sweetener.",
+              "de": "Eschenmanna ist eine natürliche Substanz, die aus Fraxinus ornus gewonnen wird, einer Esche, die vor allem auf Sizilien wächst, besonders in Pollina und Castelbuono. Seine Geschichte ist uralt: Schon die Ägypter nutzten es als Süßungsmittel."
+            },
+            {
+              "it": "La produzione avviene d'estate, in genere tra giugno e settembre, quando gli alberi sono in pieno vigore. Si incide la corteccia e ne esce una linfa che, a contatto con l'aria, solidifica in cristalli bianchi. La manna viene poi raccolta a mano, purificata e proposta in cannoli, scaglie o polvere.",
+              "en": "It is produced in summer, usually between June and September, when the trees are at their most vigorous. The bark is cut and a sap flows out which, on contact with the air, hardens into white crystals. The manna is then gathered by hand, cleaned and sold as cannoli, flakes or powder.",
+              "de": "Erzeugt wird es im Sommer, meist zwischen Juni und September, wenn die Bäume in vollem Saft stehen. Die Rinde wird eingeschnitten, und es tritt ein Saft aus, der an der Luft zu weißen Kristallen erstarrt. Das Manna wird dann von Hand gesammelt, gereinigt und als Cannoli, Flocken oder Pulver angeboten."
+            },
+            {
+              "it": "In cucina si usa come dolcificante naturale, soprattutto in Sicilia; in cosmetica è apprezzata per le sue qualità idratanti e lenitive; per tradizione è nota anche per il contenuto di mannite.",
+              "en": "In the kitchen it is used as a natural sweetener, especially in Sicily; in cosmetics it is valued for its moisturising and soothing qualities; by tradition it is also known for its mannitol content.",
+              "de": "In der Küche dient es als natürliches Süßungsmittel, vor allem auf Sizilien; in der Kosmetik wird es für seine feuchtigkeitsspendenden und beruhigenden Eigenschaften geschätzt; traditionell ist es auch für seinen Gehalt an Mannit bekannt."
+            }
+          ]
+        }
+      ]
     }
   ],
   "IMG": {
@@ -35834,6 +36315,29 @@ window.VETRINE = {
     "prod-V-89-12": "https://vinidrocco.it/images/schede-vini/favorita.jpg",
     "prod-V-89-13": "https://vinidrocco.it/images/schede-vini/moscato-asti.jpg",
     "prod-V-89-14": "https://vinidrocco.it/images/schede-vini/pontepietra-brut.jpg",
-    "prod-V-89-15": "https://vinidrocco.it/images/schede-vini/sanpe.jpg"
+    "prod-V-89-15": "https://vinidrocco.it/images/schede-vini/sanpe.jpg",
+    "logo-V-90": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/01E8C2A7-9813-4713-83DC-FC9FC89D9F46.png?crop=region&crop_left=50&crop_top=58&crop_width=232&crop_height=232&width=464",
+    "gal-V-90-1": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG_6410.jpg?width=1400",
+    "gal-V-90-2": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG_6408.jpg?width=1400",
+    "prod-V-90-0": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/4EA03E26-FC10-4476-99F6-2F4208B4177B.jpg?width=800",
+    "prod-V-90-1": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/9B2A60D2-FB5F-4089-94F1-27ADA9E7110C.png?width=800",
+    "prod-V-90-2": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/FullSizeRender_69865b4a-4500-4a5e-bc96-53262e988be1.jpg?width=800",
+    "prod-V-90-3": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-7705.png?width=800",
+    "prod-V-90-4": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6458.jpg?width=800",
+    "prod-V-90-5": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6413.jpg?width=800",
+    "prod-V-90-6": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6412.jpg?width=800",
+    "prod-V-90-7": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/5285D972-BA09-4014-B10A-1975584E6D9A.png?width=800",
+    "prod-V-90-8": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-2269.png?width=800",
+    "prod-V-90-9": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-2270.png?width=800",
+    "prod-V-90-10": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-2271.png?width=800",
+    "prod-V-90-11": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/E138E851-83F8-4009-A580-FB5EF23B741F.png?width=800",
+    "prod-V-90-12": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/FullSizeRender_a0b9166b-a39d-41e1-bf9a-2f288717f8c9.jpg?width=800",
+    "prod-V-90-13": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/FullSizeRender_b8f61e8d-e9a2-4b23-812e-b19dd6dd0fca.jpg?width=800",
+    "prod-V-90-14": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6460.jpg?width=800",
+    "prod-V-90-15": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/9108CE41-920D-449C-A394-497E4640E341.png?width=800",
+    "prod-V-90-16": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6420.jpg?width=800",
+    "prod-V-90-17": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/FullSizeRender.jpg?width=800",
+    "prod-V-90-18": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6415.jpg?width=800",
+    "prod-V-90-19": "https://cdn.shopify.com/s/files/1/0889/5106/2862/files/IMG-6414.jpg?width=800"
   }
 };
