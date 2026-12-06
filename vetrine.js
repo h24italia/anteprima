@@ -35712,6 +35712,246 @@ window.VETRINE = {
         "gal-V-93-5",
         "gal-V-93-6"
       ]
+    },
+    {
+      "id": "V-94",
+      "n": "Costadoro",
+      "cat": "caffe",
+      "reg": "Piemonte",
+      "city": "Torino (TO)",
+      "lat": 45.07,
+      "lng": 7.69,
+      "y": 1890,
+      "certs": [
+        "Biologico",
+        "Fairtrade",
+        "B Corp",
+        "IFS Food",
+        "ISO 9001",
+        "ISO 14001",
+        "Kosher",
+        "Halal"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Costadoro è una torrefazione nata a Torino nel 1890, quando il Commendator Beccuti aprì una piccola bottega con vendita al minuto che divenne presto un punto di riferimento per gli amanti del caffè. Tra il 1977 e il 1982 confluirono nel marchio la Fratelli Trombetta, la Caffè Abbo di Pinerolo e la torrefazione Beccuti, dando vita alla società per azioni di oggi. Costadoro produce caffè tostato di alta gamma, è presente in oltre 40 Paesi e destina all'estero circa il 55% della produzione, con filiali in Francia, Principato di Monaco e Spagna. La filiera è controllata dall'origine: ogni caffè viene assaggiato, tostato e valutato da un team qualificato prima dell'acquisto. Dal 2007 la Costadoro Coffee Lab Academy forma baristi e professionisti, e a Torino il flagship store Costadoro Social Coffee Factory è dedicato alla cultura del caffè. L'azienda è certificata B Corp, biologico, Fairtrade, IFS Food, ISO 9001 e 14001, Kosher e Halal; le miscele RespecTo e Lab sono certificate dall'Istituto Espresso Italiano.",
+        "en": "Costadoro is a coffee roaster founded in Turin in 1890, when Commendator Beccuti opened a small retail shop that soon became a landmark for coffee lovers. Between 1977 and 1982 Fratelli Trombetta, Caffè Abbo of Pinerolo and the Beccuti roastery merged under the brand, creating today's joint-stock company. Costadoro produces premium roasted coffee, is present in over 40 countries and exports about 55% of its output, with subsidiaries in France, Monaco and Spain. The supply chain is controlled from origin: every coffee is cupped, roasted and assessed by a qualified team before it is bought. Since 2007 the Costadoro Coffee Lab Academy has trained baristas and professionals, and in Turin the Costadoro Social Coffee Factory flagship store is devoted to coffee culture. The company is certified B Corp, organic, Fairtrade, IFS Food, ISO 9001 and 14001, Kosher and Halal; the RespecTo and Lab blends are certified by the Istituto Espresso Italiano.",
+        "de": "Costadoro ist eine Kaffeerösterei, die 1890 in Turin entstand, als Commendator Beccuti ein kleines Ladengeschäft eröffnete, das bald zur Anlaufstelle für Kaffeeliebhaber wurde. Zwischen 1977 und 1982 gingen Fratelli Trombetta, Caffè Abbo aus Pinerolo und die Rösterei Beccuti in der Marke auf und bildeten die heutige Aktiengesellschaft. Costadoro erzeugt hochwertigen Röstkaffee, ist in über 40 Ländern vertreten und exportiert rund 55 % der Produktion, mit Niederlassungen in Frankreich, Monaco und Spanien. Die Lieferkette wird ab dem Ursprung kontrolliert: Jeder Kaffee wird vor dem Kauf von einem qualifizierten Team verkostet, geröstet und bewertet. Seit 2007 bildet die Costadoro Coffee Lab Academy Baristas und Fachleute aus, und in Turin ist der Flagship-Store Costadoro Social Coffee Factory der Kaffeekultur gewidmet. Das Unternehmen ist zertifiziert als B Corp, Bio, Fairtrade, IFS Food, ISO 9001 und 14001, Kosher und Halal; die Mischungen RespecTo und Lab sind vom Istituto Espresso Italiano zertifiziert."
+      },
+      "sub": [
+        {
+          "k": "costadoro",
+          "cat": "caffe",
+          "n": {
+            "it": "Miscele Costadoro per bar",
+            "en": "Costadoro blends for cafés",
+            "de": "Costadoro-Mischungen für die Gastronomie"
+          }
+        },
+        {
+          "k": "francisco",
+          "cat": "caffe",
+          "n": {
+            "it": "Torrefazione Francisco",
+            "en": "Torrefazione Francisco",
+            "de": "Torrefazione Francisco"
+          }
+        },
+        {
+          "k": "retail",
+          "cat": "caffe",
+          "n": {
+            "it": "Linea per la casa",
+            "en": "Home range",
+            "de": "Linie für zu Hause"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Costadoro RespecTo",
+          "caffè in grani · 100% Arabica",
+          "costadoro"
+        ],
+        [
+          "Costadoro Lab",
+          "caffè in grani · 100% Arabica",
+          "costadoro"
+        ],
+        [
+          "Costadoro Master",
+          "caffè in grani · 100% Arabica",
+          "costadoro"
+        ],
+        [
+          "Costadoro Extra",
+          "caffè in grani · 90% Arabica, 10% Robusta",
+          "costadoro"
+        ],
+        [
+          "Costadoro Super",
+          "caffè in grani · Arabica e Robusta",
+          "costadoro"
+        ],
+        [
+          "Costadoro Regular",
+          "caffè in grani · Arabica e Robusta",
+          "costadoro"
+        ],
+        [
+          "Costadoro Decaffeinato",
+          "caffè in grani · 100% Arabica decaffeinato",
+          "costadoro"
+        ],
+        [
+          "Francisco Suave",
+          "caffè in grani · 100% Arabica",
+          "francisco"
+        ],
+        [
+          "Francisco Dulce",
+          "caffè in grani · 90% Arabica, 10% Robusta",
+          "francisco"
+        ],
+        [
+          "Francisco Fuerte",
+          "caffè in grani · 30% Arabica, 70% Robusta",
+          "francisco"
+        ],
+        [
+          "Francisco Brutal",
+          "caffè in grani · 50% Arabica, 50% Robusta",
+          "francisco"
+        ],
+        [
+          "Linea Retail Costadoro",
+          "macinato 180 g · grani 180 g e 1 kg · capsule",
+          "retail"
+        ]
+      ],
+      "pd": {
+        "V-94-0": {
+          "c": [
+            "Biologico",
+            "Fairtrade"
+          ],
+          "d": {
+            "it": "Miscela d'eccellenza 100% Arabica da coltivazioni biologiche del Centro e Sud America, con filiera controllata e certificata Fairtrade; tutti caffè lavati. Buon corpo, sentori di cioccolato e biscotto e una gradevole acidità di frutti rossi, con una crema compatta e persistente. Sacchetti e valvole sono compostabili. Tre medaglie d'oro all'International Coffee Tasting (2019, 2021, 2022), Tre Macinini del Gambero Rosso 2025 e certificazione dell'Istituto Espresso Italiano.",
+            "en": "A premium 100% Arabica blend from organic farms in Central and South America, with a controlled, Fairtrade-certified supply chain; all washed coffees. Good body, notes of chocolate and biscuit and a pleasant red-fruit acidity, with a compact, lasting crema. Bags and valves are compostable. Three gold medals at the International Coffee Tasting (2019, 2021, 2022), Tre Macinini from Gambero Rosso 2025 and certified by the Istituto Espresso Italiano.",
+            "de": "Hochwertige Mischung aus 100 % Arabica aus biologischem Anbau in Mittel- und Südamerika, mit kontrollierter, Fairtrade-zertifizierter Lieferkette; ausschließlich gewaschene Kaffees. Guter Körper, Noten von Schokolade und Keks und eine angenehme Säure roter Früchte, mit dichter, langer Crema. Beutel und Ventile sind kompostierbar. Drei Goldmedaillen beim International Coffee Tasting (2019, 2021, 2022), Tre Macinini des Gambero Rosso 2025 und Zertifizierung des Istituto Espresso Italiano."
+          }
+        },
+        "V-94-1": {
+          "c": [],
+          "d": {
+            "it": "Miscela 100% Arabica equilibrata e armoniosa, pensata per bar e pasticcerie: le migliori Arabica d'altura del Centro e Sud America si uniscono alla complessità degli Arabica africani. Molto dolce e delicata, con note agrumate e floreali che si fondono con cioccolato, nocciola e miele. Quattro medaglie d'oro all'International Coffee Tasting, Tre Macinini del Gambero Rosso 2025 e certificazione dell'Istituto Espresso Italiano.",
+            "en": "A balanced, harmonious 100% Arabica blend designed for cafés and pastry shops: the best high-grown Arabicas from Central and South America meet the complexity of African Arabicas. Very sweet and delicate, with citrus and floral notes blending into chocolate, hazelnut and honey. Four gold medals at the International Coffee Tasting, Tre Macinini from Gambero Rosso 2025 and certified by the Istituto Espresso Italiano.",
+            "de": "Ausgewogene, harmonische Mischung aus 100 % Arabica für Bars und Konditoreien: die besten Hochland-Arabicas aus Mittel- und Südamerika treffen auf die Komplexität afrikanischer Arabicas. Sehr süß und zart, mit Zitrus- und Blütennoten, die in Schokolade, Haselnuss und Honig übergehen. Vier Goldmedaillen beim International Coffee Tasting, Tre Macinini des Gambero Rosso 2025 und Zertifizierung des Istituto Espresso Italiano."
+          }
+        },
+        "V-94-2": {
+          "c": [],
+          "d": {
+            "it": "Miscela 100% Arabica che punta sugli Arabica lavati d'altura. Note di frutta secca, mandorla e spezie, con il pepe come tratto distintivo, e una leggera acidità di frutti di bosco e mela verde. La crema è vellutata e lascia la bocca fresca e pulita. Erede della Master Club Coffee, lanciata nel 1980 per i professionisti.",
+            "en": "A 100% Arabica blend built on high-grown washed Arabicas. Notes of dried fruit, almond and spice, with pepper as its signature, and a light acidity of berries and green apple. The crema is velvety and leaves the mouth fresh and clean. Heir to Master Club Coffee, launched in 1980 for professionals.",
+            "de": "Mischung aus 100 % Arabica mit Schwerpunkt auf gewaschenen Hochland-Arabicas. Noten von Trockenfrüchten, Mandel und Gewürzen, mit Pfeffer als Kennzeichen, und eine leichte Säure von Waldbeeren und grünem Apfel. Die Crema ist samtig und hinterlässt einen frischen, sauberen Mund. Nachfolger des Master Club Coffee, 1980 für Profis eingeführt."
+          }
+        },
+        "V-94-3": {
+          "c": [],
+          "d": {
+            "it": "Arabica naturali brasiliani e Arabica lavati del Centro America, bilanciati da Robusta di qualità. È il tipico espresso italiano: corpo pieno e sciropposo, crema ricca, note di cacao amaro, mandorla tostata, pane tostato e caramello. Medaglia d'oro all'International Coffee Tasting 2022.",
+            "en": "Natural Brazilian Arabicas and washed Central American Arabicas, balanced with quality Robusta. The classic Italian espresso: full, syrupy body, rich crema, notes of bitter cocoa, toasted almond, toast and caramel. Gold medal at the International Coffee Tasting 2022.",
+            "de": "Naturbelassene brasilianische und gewaschene mittelamerikanische Arabicas, ausgewogen durch hochwertigen Robusta. Der typische italienische Espresso: voller, sirupartiger Körper, reiche Crema, Noten von bitterem Kakao, gerösteter Mandel, Röstbrot und Karamell. Goldmedaille beim International Coffee Tasting 2022."
+          }
+        },
+        "V-94-4": {
+          "c": [],
+          "d": {
+            "it": "La rotondità degli Arabica brasiliani d'altura incontra l'intensità delle migliori Robusta. Lavorabilità molto costante; in espresso ha corpo sciropposo, grande intensità olfattiva e sapore deciso di cacao e cioccolato fondente, con aromi di tostato, frutta secca e liquirizia.",
+            "en": "The roundness of high-grown Brazilian Arabicas meets the intensity of the best Robustas. Very consistent to work with; as espresso it has a syrupy body, great aromatic intensity and a bold taste of cocoa and dark chocolate, with notes of roast, nuts and liquorice.",
+            "de": "Die Rundheit brasilianischer Hochland-Arabicas trifft auf die Intensität der besten Robustas. Sehr gleichmäßig in der Verarbeitung; als Espresso mit sirupartigem Körper, großer aromatischer Intensität und kräftigem Geschmack nach Kakao und Zartbitterschokolade, mit Röst-, Nuss- und Lakritznoten."
+          }
+        },
+        "V-94-5": {
+          "c": [],
+          "d": {
+            "it": "Miscela intensa e molto cremosa, caratterizzata dall'aroma pieno dei caffè Robusta. Sapore pieno e ben equilibrato, con note di prodotti da forno e cacao che si fondono in un gusto ricco e persistente.",
+            "en": "An intense, very creamy blend marked by the full aroma of Robusta coffees. Full, well-balanced flavour, with notes of baked goods and cocoa blending into a rich, lasting taste.",
+            "de": "Intensive, sehr cremige Mischung, geprägt vom vollen Aroma der Robusta-Kaffees. Voller, ausgewogener Geschmack mit Noten von Backwaren und Kakao, die zu einem reichen, langen Geschmack verschmelzen."
+          }
+        },
+        "V-94-6": {
+          "c": [],
+          "d": {
+            "it": "Miscela 100% Arabica decaffeinata, aromatica e bilanciata, per non rinunciare al gusto di un buon caffè di qualità.",
+            "en": "A decaffeinated 100% Arabica blend, aromatic and balanced, so you never have to give up the taste of a good quality coffee.",
+            "de": "Entkoffeinierte Mischung aus 100 % Arabica, aromatisch und ausgewogen, um nie auf den Geschmack eines guten Qualitätskaffees verzichten zu müssen."
+          }
+        },
+        "V-94-7": {
+          "c": [],
+          "d": {
+            "it": "Dalla Torrefazione Francisco, il marchio che unisce l'espresso italiano allo spirito creativo sudamericano. Un 100% Arabica equilibrato e armonioso, ideale per bar e pasticcerie, dolce e delicato, con note di agrumi, fiori e miele.",
+            "en": "From Torrefazione Francisco, the brand that combines Italian espresso with South American creative spirit. A balanced, harmonious 100% Arabica, ideal for cafés and pastry shops, sweet and delicate, with notes of citrus, flowers and honey.",
+            "de": "Von der Torrefazione Francisco, der Marke, die italienischen Espresso mit südamerikanischem Kreativgeist verbindet. Ein ausgewogener, harmonischer 100 % Arabica, ideal für Bars und Konditoreien, süß und zart, mit Noten von Zitrus, Blüten und Honig."
+          }
+        },
+        "V-94-8": {
+          "c": [],
+          "d": {
+            "it": "Miscela della Torrefazione Francisco al 90% Arabica e 10% Robusta, dal profumo intenso e dal gusto equilibrato, con note di cacao, mandorla tostata e caramello.",
+            "en": "A Torrefazione Francisco blend of 90% Arabica and 10% Robusta, with an intense aroma and balanced taste, and notes of cocoa, toasted almond and caramel.",
+            "de": "Mischung der Torrefazione Francisco aus 90 % Arabica und 10 % Robusta, mit intensivem Duft und ausgewogenem Geschmack, mit Noten von Kakao, gerösteter Mandel und Karamell."
+          }
+        },
+        "V-94-9": {
+          "c": [],
+          "d": {
+            "it": "Miscela della Torrefazione Francisco con il 70% di Robusta e il 30% di Arabica, con note di cioccolato fondente, frutta secca e liquirizia.",
+            "en": "A Torrefazione Francisco blend of 70% Robusta and 30% Arabica, with notes of dark chocolate, nuts and liquorice.",
+            "de": "Mischung der Torrefazione Francisco aus 70 % Robusta und 30 % Arabica, mit Noten von Zartbitterschokolade, Nüssen und Lakritz."
+          }
+        },
+        "V-94-10": {
+          "c": [],
+          "d": {
+            "it": "Miscela della Torrefazione Francisco metà Arabica e metà Robusta, intensa e molto cremosa, dall'aroma ricco, con note di cacao e prodotti da forno.",
+            "en": "A Torrefazione Francisco blend of half Arabica and half Robusta, intense and very creamy, with a rich aroma and notes of cocoa and baked goods.",
+            "de": "Mischung der Torrefazione Francisco aus halb Arabica und halb Robusta, intensiv und sehr cremig, mit reichem Aroma und Noten von Kakao und Backwaren."
+          }
+        },
+        "V-94-11": {
+          "c": [],
+          "d": {
+            "it": "La linea dedicata alla grande distribuzione, con miscele esclusive nei principali formati per la casa: caffè macinato per moka in sacchetti da 180 g (tre miscele), capsule compatibili Nespresso in astucci da 10 (quattro miscele), capsule compatibili A Modo Mio in sacchetti da 16 (due miscele) e caffè in grani, 100% Arabica da 180 g o 50% Arabica e 50% Robusta da 1 kg. I marchi Nespresso e A Modo Mio non appartengono a Costadoro.",
+            "en": "The range for retail, with exclusive blends in the main home formats: ground coffee for moka in 180 g bags (three blends), Nespresso-compatible capsules in boxes of 10 (four blends), A Modo Mio-compatible capsules in bags of 16 (two blends) and whole beans, 100% Arabica in 180 g or 50% Arabica and 50% Robusta in 1 kg. The Nespresso and A Modo Mio trademarks do not belong to Costadoro.",
+            "de": "Die Linie für den Lebensmittelhandel mit exklusiven Mischungen in den wichtigsten Formaten für zu Hause: gemahlener Kaffee für die Moka in 180-g-Beuteln (drei Mischungen), Nespresso-kompatible Kapseln in 10er-Packungen (vier Mischungen), A-Modo-Mio-kompatible Kapseln in 16er-Beuteln (zwei Mischungen) und ganze Bohnen, 100 % Arabica in 180 g oder 50 % Arabica und 50 % Robusta in 1 kg. Die Marken Nespresso und A Modo Mio gehören nicht Costadoro."
+          }
+        }
+      },
+      "fonti": [
+        "https://costadoro.it/",
+        "https://costadoro.it/chi-siamo/",
+        "https://costadoro.it/chi-siamo/storia/",
+        "https://costadoro.it/caffe/",
+        "https://costadoro.it/torrefazione-francisco/",
+        "https://costadoro.it/linea-retail-caffe-costadoro/",
+        "https://costadoro.it/certificazioni-e-riconoscimenti/"
+      ],
+      "gal": [
+        "gal-V-94-1",
+        "gal-V-94-2",
+        "gal-V-94-3",
+        "gal-V-94-4",
+        "gal-V-94-5",
+        "gal-V-94-6"
+      ]
     }
   ],
   "IMG": {
@@ -37345,6 +37585,25 @@ window.VETRINE = {
     "prod-V-93-15": "https://cantinefina.it/wp-content/uploads/2019/08/merlot.png",
     "prod-V-93-16": "https://cantinefina.it/wp-content/uploads/2022/06/hanami.png",
     "prod-V-93-17": "https://cantinefina.it/wp-content/uploads/2019/08/pas-dose.png",
-    "prod-V-93-18": "https://cantinefina.it/wp-content/uploads/2019/08/el-aziz-nuovo.png"
+    "prod-V-93-18": "https://cantinefina.it/wp-content/uploads/2019/08/el-aziz-nuovo.png",
+    "logo-V-94": "https://costadoro.it/wp-content/uploads/costadoro-logo-big.svg",
+    "gal-V-94-1": "https://costadoro.it/wp-content/uploads/costadoro-factory-torino-italia-00010.jpg",
+    "gal-V-94-2": "https://costadoro.it/wp-content/uploads/costadoro-factory-torino-italia-00011.jpg",
+    "gal-V-94-3": "https://costadoro.it/wp-content/uploads/costadoro-factory-torino-italia-00003.jpg",
+    "gal-V-94-4": "https://costadoro.it/wp-content/uploads/costadoro-factory-torino-italia-00013.jpg",
+    "gal-V-94-5": "https://costadoro.it/wp-content/uploads/storia-01.jpg",
+    "gal-V-94-6": "https://costadoro.it/wp-content/uploads/caffe-thumb.jpg",
+    "prod-V-94-0": "https://costadoro.it/wp-content/uploads/COSTADORO_respecto.png",
+    "prod-V-94-1": "https://costadoro.it/wp-content/uploads/COSTADORO_lab.png",
+    "prod-V-94-2": "https://costadoro.it/wp-content/uploads/Miscela-Costadoro-Master.png",
+    "prod-V-94-3": "https://costadoro.it/wp-content/uploads/COSTADORO_extra.png",
+    "prod-V-94-4": "https://costadoro.it/wp-content/uploads/Miscela-Costadoro-Super.png",
+    "prod-V-94-5": "https://costadoro.it/wp-content/uploads/COSTADORO_regular.png",
+    "prod-V-94-6": "https://costadoro.it/wp-content/uploads/Miscela-Costadoro-Decaffeinato.png",
+    "prod-V-94-7": "https://costadoro.it/wp-content/uploads/MOCKUP_SUAVE.png",
+    "prod-V-94-8": "https://costadoro.it/wp-content/uploads/MOCKUP_DULCE.png",
+    "prod-V-94-9": "https://costadoro.it/wp-content/uploads/MOCKUP_FUERTE.png",
+    "prod-V-94-10": "https://costadoro.it/wp-content/uploads/MOCKUP_BRUTAL.png",
+    "prod-V-94-11": "https://costadoro.it/wp-content/uploads/Linea-Retail-Costadoro-Completa-1-1024x336.jpg"
   }
 };
