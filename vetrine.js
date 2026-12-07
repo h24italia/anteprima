@@ -36658,6 +36658,367 @@ window.VETRINE = {
         "gal-V-97-4",
         "gal-V-97-5"
       ]
+    },
+    {
+      "id": "V-98",
+      "n": "JAS Juicy And Sparkling",
+      "cat": "liquori",
+      "reg": "Lazio",
+      "city": "Roma",
+      "lat": 41.97,
+      "lng": 12.72,
+      "y": 2021,
+      "certs": [
+        "Biologico (ICEA)",
+        "ISO 14001:2015",
+        "Natura in Campo Regione Lazio",
+        "Parità di genere UNI/PdR 125:2022"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "JAS, Juicy And Sparkling, è un liquorificio romano attivo dal 2021 che prepara cocktail pronti da bere e da servire. Nato come startup innovativa, iscritto dal 2022 nella sezione speciale del Registro delle Imprese di Roma, lavora nella sede operativa del Centro Agroalimentare di Roma, a Guidonia. La filosofia è semplice: solo i migliori ingredienti, privilegiando materie prime rare, naturali e artigianali, per cocktail equilibrati e fatti a regola d'arte, con zero attesa e zero sprechi. Nelle ricette entrano il Mandarino Tardivo di Ciaculli, Presidio Slow Food, i fiori di sambuco spontaneo raccolti in Val di Sole, il lime siciliano e un'acqua tonica artigianale. I cocktail arrivano in fustini da 3 litri con spillatore riutilizzabile che non richiede corrente né gas, in keg da 10 e 20 litri, in lattine da 20 cl e in bottiglie da 10 e 70 cl. JAS sviluppa anche ricette originali e personalizzate per conto terzi. È operatore biologico certificato dal 2023, controllato da ICEA, ha la certificazione ambientale ISO 14001:2015, il riconoscimento Natura in Campo della Regione Lazio per le pratiche sostenibili e un sistema di gestione per la parità di genere secondo la UNI/PdR 125:2022.",
+        "en": "JAS, Juicy And Sparkling, is a Rome-based liqueur maker active since 2021, producing ready-to-drink and ready-to-serve cocktails. Founded as an innovative startup and listed since 2022 in the special section of the Rome Companies Register, it operates from the Rome Agri-Food Centre in Guidonia. The philosophy is simple: only the best ingredients, favouring rare, natural and artisanal raw materials, for balanced, expertly made cocktails with zero waiting and zero waste. The recipes use Ciaculli late mandarin, a Slow Food Presidium, wild elderflowers picked in Val di Sole, Sicilian lime and an artisanal tonic water. The cocktails come in 3-litre kegs with a reusable tap that needs neither power nor gas, 10 and 20-litre kegs, 20 cl cans and 10 and 70 cl bottles. JAS also develops original and custom recipes for private label. It has been a certified organic operator since 2023, inspected by ICEA, holds ISO 14001:2015 environmental certification, the Lazio Region's Natura in Campo recognition for sustainable practices, and a gender equality management system under UNI/PdR 125:2022.",
+        "de": "JAS, Juicy And Sparkling, ist eine römische Likörmanufaktur, seit 2021 aktiv, die trinkfertige und servierfertige Cocktails herstellt. Als innovatives Startup gegründet und seit 2022 in der Sonderabteilung des Handelsregisters Rom eingetragen, arbeitet sie im Agrar-Lebensmittelzentrum Rom in Guidonia. Die Philosophie ist einfach: nur die besten Zutaten, bevorzugt seltene, natürliche und handwerkliche Rohstoffe, für ausgewogene, fachgerecht gemixte Cocktails ohne Wartezeit und ohne Verschwendung. In die Rezepte kommen die späte Mandarine aus Ciaculli, ein Slow-Food-Presidio, wilde Holunderblüten aus dem Val di Sole, sizilianische Limette und ein handwerkliches Tonic Water. Die Cocktails gibt es in 3-Liter-Fässchen mit wiederverwendbarem Zapfhahn, der weder Strom noch Gas braucht, in Keg zu 10 und 20 Litern, in 20-cl-Dosen und in Flaschen zu 10 und 70 cl. JAS entwickelt auch eigene und individuelle Rezepte für Handelsmarken. Seit 2023 zertifizierter Bio-Betrieb, kontrolliert von ICEA, mit Umweltzertifizierung ISO 14001:2015, der Anerkennung Natura in Campo der Region Latium für nachhaltige Praktiken und einem Managementsystem für Geschlechtergleichstellung nach UNI/PdR 125:2022."
+      },
+      "sub": [
+        {
+          "k": "keg",
+          "cat": "liquori",
+          "n": {
+            "it": "Cocktail alla spina, fustino 3 litri",
+            "en": "Draught cocktails, 3-litre keg",
+            "de": "Cocktails vom Fass, 3-Liter-Fässchen"
+          }
+        },
+        {
+          "k": "analcolici",
+          "cat": "liquori",
+          "n": {
+            "it": "Analcolici",
+            "en": "Alcohol-free",
+            "de": "Alkoholfrei"
+          }
+        },
+        {
+          "k": "lattine",
+          "cat": "liquori",
+          "n": {
+            "it": "Cocktail in lattina",
+            "en": "Canned cocktails",
+            "de": "Cocktails in der Dose"
+          }
+        },
+        {
+          "k": "bottiglie",
+          "cat": "liquori",
+          "n": {
+            "it": "Gin e box cocktail",
+            "en": "Gin and cocktail boxes",
+            "de": "Gin und Cocktailboxen"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Spritz9",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Hugo Spritz",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Citru Spritz",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Mandarino Spritz Puccini",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Melagrana Spritz Tintoretto",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Gin Tonic",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Gin Lemon",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Vodka Lime",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Mojito",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Moscow Mule",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "AmericanStar",
+          "fustino 3 litri, circa 22 cocktail",
+          "keg"
+        ],
+        [
+          "Spritz Zero",
+          "fustino 3 litri, circa 22 cocktail",
+          "analcolici"
+        ],
+        [
+          "Hugo Zero",
+          "fustino 3 litri, circa 22 cocktail",
+          "analcolici"
+        ],
+        [
+          "Ginger Beer",
+          "fustino 3 litri, circa 22 cocktail",
+          "analcolici"
+        ],
+        [
+          "Spritz9 in lattina",
+          "lattina 20 cl, un cocktail",
+          "lattine"
+        ],
+        [
+          "Jason's Acqua Tonica Apothecary Original",
+          "lattina 15 cl",
+          "lattine"
+        ],
+        [
+          "Preciso London Dry Gin",
+          "bottiglia 70 cl",
+          "bottiglie"
+        ],
+        [
+          "Box Negroni",
+          "Preciso Gin, Micidiale bitter ed Esagerato vermut, 3 bottiglie da 10 cl",
+          "bottiglie"
+        ],
+        [
+          "Box Mi.To.",
+          "Micidiale bitter ed Esagerato vermut, 2 bottiglie da 10 cl",
+          "bottiglie"
+        ],
+        [
+          "Box Gin Tonic",
+          "Preciso Gin 10 cl e 2 Jason's Tonica 15 cl",
+          "bottiglie"
+        ]
+      ],
+      "pd": {
+        "V-98-0": {
+          "c": [],
+          "pr": "36,00 €",
+          "d": {
+            "it": "Lo Spritz di JAS, a 9 gradi. Frizzante, tra il dolce e l'amaro, perfetto per l'aperitivo con snack o stuzzichini di carne, pesce e formaggi. Vol. alc. 9%.",
+            "en": "JAS's own Spritz at 9% abv. Sparkling, between sweet and bitter, perfect for aperitivo with snacks or meat, fish and cheese bites. 9% abv.",
+            "de": "Der Spritz von JAS mit 9 %. Spritzig, zwischen süß und bitter, ideal zum Aperitif mit Snacks oder Häppchen mit Fleisch, Fisch und Käse. 9 % vol."
+          }
+        },
+        "V-98-1": {
+          "c": [],
+          "pr": "36,00 €",
+          "d": {
+            "it": "Lo spritz altoatesino ai fiori di sambuco, con sciroppo ottenuto per infusione a freddo dei fiori freschi di sambuco spontaneo raccolti in Val di Sole da aprile a luglio. Vol. alc. 10%.",
+            "en": "The South Tyrolean elderflower spritz, made with a syrup cold-infused from fresh wild elderflowers picked in Val di Sole from April to July. 10% abv.",
+            "de": "Der Südtiroler Holunderblüten-Spritz, mit einem Sirup aus frischen, kalt angesetzten wilden Holunderblüten aus dem Val di Sole, gepflückt von April bis Juli. 10 % vol."
+          }
+        },
+        "V-98-2": {
+          "c": [],
+          "pr": "36,00 €",
+          "d": {
+            "it": "Spritz poco alcolico con vero succo di agrumi antichi e rari e vino pregiato: profumo intenso, gusto raffinato e rinfrescante. Vol. alc. 6%.",
+            "en": "A low-alcohol spritz with real juice from rare heritage citrus and fine wine: intensely fragrant, refined and refreshing. 6% abv.",
+            "de": "Leichter Spritz mit echtem Saft alter, seltener Zitrusfrüchte und feinem Wein: intensiver Duft, raffiniert und erfrischend. 6 % vol."
+          }
+        },
+        "V-98-3": {
+          "c": [],
+          "pr": "36,00 €",
+          "d": {
+            "it": "Spritz al Mandarino Tardivo di Ciaculli, coltivato da secoli nella Conca d'Oro di Palermo e Presidio Slow Food. I frutti si raccolgono a marzo e portano i primi profumi di primavera. Vol. alc. 8%. Disponibile anche in lattina da 20 cl.",
+            "en": "Spritz with Ciaculli late mandarin, grown for centuries in Palermo's Conca d'Oro and a Slow Food Presidium. Picked in March, the fruit brings the first scents of spring. 8% abv. Also in 20 cl cans.",
+            "de": "Spritz mit der späten Mandarine aus Ciaculli, seit Jahrhunderten in der Conca d'Oro von Palermo angebaut und Slow-Food-Presidio. Im März geerntet, bringt sie die ersten Frühlingsdüfte. 8 % vol. Auch in der 20-cl-Dose."
+          }
+        },
+        "V-98-4": {
+          "c": [],
+          "pr": "44,00 €",
+          "d": {
+            "it": "Spritz al melograno: frutti coltivati con pratiche sostenibili, raccolti a ottobre, pressati subito e pastorizzati a basse temperature. Vol. alc. 8%. Disponibile anche in lattina da 20 cl.",
+            "en": "Pomegranate spritz: fruit grown sustainably, picked in October, pressed straight away and pasteurised at low temperatures. 8% abv. Also in 20 cl cans.",
+            "de": "Granatapfel-Spritz: nachhaltig angebaute Früchte, im Oktober geerntet, sofort gepresst und schonend pasteurisiert. 8 % vol. Auch in der 20-cl-Dose."
+          }
+        },
+        "V-98-5": {
+          "c": [],
+          "pr": "44,00 €",
+          "d": {
+            "it": "London Dry Gin con una leggera infusione di cardamomo e ginepro, in acqua tonica aromatizzata con pepe bianco, lavanda e agrumi, miscelati a bassa temperatura. Leggero, pulito, con lievi note balsamiche. Vol. alc. 12%.",
+            "en": "London Dry Gin lightly infused with cardamom and juniper, in a tonic flavoured with white pepper, lavender and citrus, blended cold. Light and clean, with subtle balsamic notes. 12% abv.",
+            "de": "London Dry Gin, leicht mit Kardamom und Wacholder angesetzt, in einem Tonic mit weißem Pfeffer, Lavendel und Zitrus, kalt gemischt. Leicht und klar, mit feinen balsamischen Noten. 12 % vol."
+          }
+        },
+        "V-98-6": {
+          "c": [],
+          "pr": "44,00 €",
+          "d": {
+            "it": "Gin e succo di limone, alleggerito da soda e acqua tonica: il long drink nato negli anni Venti, semplice e fresco. Vol. alc. 12%.",
+            "en": "Gin and lemon juice, lightened with soda and tonic: the long drink born in the 1920s, simple and fresh. 12% abv.",
+            "de": "Gin und Zitronensaft, mit Soda und Tonic aufgefüllt: der Longdrink aus den 1920er-Jahren, schlicht und frisch. 12 % vol."
+          }
+        },
+        "V-98-7": {
+          "c": [],
+          "pr": "44,00 €",
+          "d": {
+            "it": "Vodka italiana in succo fresco di lime siciliano, con una tonica artigianale molto asciutta. Da servire con ghiaccio e una fetta di lime. Vol. alc. 12%.",
+            "en": "Italian vodka in fresh Sicilian lime juice, with a very dry artisanal tonic. Serve over ice with a slice of lime. 12% abv.",
+            "de": "Italienischer Wodka in frischem sizilianischem Limettensaft, mit einem sehr trockenen handwerklichen Tonic. Mit Eis und einer Limettenscheibe servieren. 12 % vol."
+          }
+        },
+        "V-98-8": {
+          "c": [],
+          "pr": "48,00 €",
+          "d": {
+            "it": "Una lenta infusione di menta nel rum e vero succo di lime siciliano: il gusto e la freschezza del cocktail cubano. Vol. alc. 13,5%.",
+            "en": "A slow infusion of mint in rum and real Sicilian lime juice: the taste and freshness of the Cuban classic. 13.5% abv.",
+            "de": "Eine langsame Minzinfusion in Rum und echter sizilianischer Limettensaft: Geschmack und Frische des kubanischen Klassikers. 13,5 % vol."
+          }
+        },
+        "V-98-9": {
+          "c": [],
+          "pr": "44,00 €",
+          "d": {
+            "it": "Vodka e ginger beer, il cocktail da servire nella classica tazza di rame. Vol. alc. 13,5%.",
+            "en": "Vodka and ginger beer, to be served in the classic copper mug. 13.5% abv.",
+            "de": "Wodka und Ginger Beer, serviert im klassischen Kupferbecher. 13,5 % vol."
+          }
+        },
+        "V-98-10": {
+          "c": [],
+          "pr": "48,00 €",
+          "d": {
+            "it": "Bitter, vermouth e seltz: l'Americano reinterpretato, con l'amaro che si fonde nella dolcezza, per tutti i palati. Vol. alc. 15%.",
+            "en": "Bitter, vermouth and soda: the Americano reinterpreted, its bitterness melting into sweetness, for every palate. 15% abv.",
+            "de": "Bitter, Wermut und Soda: der Americano neu interpretiert, die Bitterkeit verschmilzt mit Süße, für jeden Geschmack. 15 % vol."
+          }
+        },
+        "V-98-11": {
+          "c": [],
+          "pr": "25,00 €",
+          "d": {
+            "it": "Lo Spritz di JAS in versione analcolica: frizzante, tra il dolce e l'amaro, per l'aperitivo.",
+            "en": "JAS's Spritz in an alcohol-free version: sparkling, between sweet and bitter, for aperitivo.",
+            "de": "Der Spritz von JAS alkoholfrei: spritzig, zwischen süß und bitter, für den Aperitif."
+          }
+        },
+        "V-98-12": {
+          "c": [],
+          "pr": "25,00 €",
+          "d": {
+            "it": "La versione analcolica dello spritz ai fiori di sambuco della Val di Sole: lo stesso sapore dell'originale, senza alcol.",
+            "en": "The alcohol-free version of the Val di Sole elderflower spritz: the same taste as the original, without alcohol.",
+            "de": "Die alkoholfreie Version des Holunderblüten-Spritz aus dem Val di Sole: derselbe Geschmack wie das Original, ohne Alkohol."
+          }
+        },
+        "V-98-13": {
+          "c": [],
+          "pr": "25,00 €",
+          "d": {
+            "it": "Ginger beer analcolica da bere da sola o per preparare Moscow Mule e London Mule: una parte di vodka in tre di ginger beer.",
+            "en": "Alcohol-free ginger beer to drink on its own or to mix Moscow Mule and London Mule: one part vodka to three of ginger beer.",
+            "de": "Alkoholfreies Ginger Beer pur oder für Moscow Mule und London Mule: ein Teil Wodka auf drei Teile Ginger Beer."
+          }
+        },
+        "V-98-14": {
+          "c": [],
+          "pr": "4,50 €",
+          "d": {
+            "it": "Lo Spritz9 in porzione singola, pronto da bere. Disponibili in lattina anche Hugo Spritz, Mandarino Spritz Puccini e Melagrana Spritz Tintoretto. Ogni 4 lattine, una box in omaggio.",
+            "en": "Spritz9 in a single serve, ready to drink. Hugo Spritz, Mandarin Spritz Puccini and Pomegranate Spritz Tintoretto also come in cans. A free box with every 4 cans.",
+            "de": "Spritz9 als Einzelportion, trinkfertig. Auch Hugo Spritz, Mandarinen-Spritz Puccini und Granatapfel-Spritz Tintoretto gibt es in der Dose. Zu je 4 Dosen eine Box gratis."
+          }
+        },
+        "V-98-15": {
+          "c": [],
+          "pr": "2,50 €",
+          "d": {
+            "it": "La tonica artigianale di JAS, in lattina da 15 cl pensata per il perfect serve: la dose giusta per un cocktail, senza sprechi.",
+            "en": "JAS's artisanal tonic in a 15 cl can designed for the perfect serve: the right dose for one cocktail, with no waste.",
+            "de": "Das handwerkliche Tonic von JAS in der 15-cl-Dose für den Perfect Serve: die richtige Menge für einen Cocktail, ohne Verschwendung."
+          }
+        },
+        "V-98-16": {
+          "c": [],
+          "pr": "32,00 €",
+          "d": {
+            "it": "Il gin di JAS, distillato con dieci botaniche, in parte raccolte da loro: ginepro, coriandolo, angelica e scorze di agrumi. Il nome viene dal romanesco «tutto preciso», sempre curato ed elegante. Vol. alc. 42%.",
+            "en": "JAS's gin, distilled with ten botanicals, some foraged by the team: juniper, coriander, angelica and citrus peel. The name comes from the Roman saying 'tutto preciso', always neat and elegant. 42% abv.",
+            "de": "Der Gin von JAS, mit zehn Botanicals destilliert, teils selbst gesammelt: Wacholder, Koriander, Engelwurz und Zitrusschalen. Der Name kommt vom römischen «tutto preciso», immer gepflegt und elegant. 42 % vol."
+          }
+        },
+        "V-98-17": {
+          "c": [],
+          "pr": "25,00 €",
+          "d": {
+            "it": "Tutto il necessario per il Negroni: Preciso London Dry Gin, Micidiale bitter alpino con 25 estratti di erbe e frutti, senza coloranti, ed Esagerato vermut naturale da vino rosso toscano e 16 erbe aromatiche.",
+            "en": "Everything for a Negroni: Preciso London Dry Gin, Micidiale alpine bitter with 25 herb and fruit extracts and no artificial colours, and Esagerato natural vermouth from Tuscan red wine and 16 botanicals.",
+            "de": "Alles für einen Negroni: Preciso London Dry Gin, Micidiale Alpenbitter mit 25 Kräuter- und Fruchtextrakten ohne Farbstoffe und Esagerato, natürlicher Wermut aus toskanischem Rotwein mit 16 Kräutern."
+          }
+        },
+        "V-98-18": {
+          "c": [],
+          "pr": "18,00 €",
+          "d": {
+            "it": "Il Milano-Torino: Micidiale bitter alpino e Esagerato vermut naturale, i due liquori alla base dei grandi classici.",
+            "en": "The Milano-Torino: Micidiale alpine bitter and Esagerato natural vermouth, the two liqueurs behind the great classics.",
+            "de": "Der Milano-Torino: Micidiale Alpenbitter und Esagerato, natürlicher Wermut, die beiden Liköre hinter den großen Klassikern."
+          }
+        },
+        "V-98-19": {
+          "c": [],
+          "pr": "15,00 €",
+          "d": {
+            "it": "Due Gin Tonic pronti da preparare: Preciso London Dry Gin e due lattine di acqua tonica artigianale Jason's.",
+            "en": "Two Gin & Tonics ready to mix: Preciso London Dry Gin and two cans of Jason's artisanal tonic.",
+            "de": "Zwei Gin Tonics zum Mixen: Preciso London Dry Gin und zwei Dosen handwerkliches Jason's Tonic."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.the-jas.com/it/home/",
+        "https://www.the-jas.com/it/politica-della-parita-di-genere/",
+        "https://www.instagram.com/jas_drinks/"
+      ],
+      "gal": [
+        "gal-V-98-1",
+        "gal-V-98-2",
+        "gal-V-98-3",
+        "gal-V-98-4"
+      ]
     }
   ],
   "IMG": {
@@ -38360,6 +38721,31 @@ window.VETRINE = {
     "prod-V-97-9": "https://forestaforte.com/wp-content/uploads/2026/02/ff_pate02-1.jpg",
     "prod-V-97-10": "https://forestaforte.com/wp-content/uploads/2024/12/ff_pate01.jpg",
     "prod-V-97-11": "https://forestaforte.com/wp-content/uploads/2021/03/ffet_ceramiche_ulivo02.jpg",
-    "prod-V-97-12": "https://forestaforte.com/wp-content/uploads/2026/11/500mloliera.jpeg"
+    "prod-V-97-12": "https://forestaforte.com/wp-content/uploads/2026/11/500mloliera.jpeg",
+    "logo-V-98": "https://www.the-jas.com/wp-content/uploads/2024/11/LOGOjasCocktail2.png",
+    "gal-V-98-1": "https://www.the-jas.com/wp-content/uploads/2024/11/2HomeEventI2024.jpg",
+    "gal-V-98-2": "https://www.the-jas.com/wp-content/uploads/2025/12/BottigliePerWebHome.jpg",
+    "gal-V-98-3": "https://www.the-jas.com/wp-content/uploads/2024/11/keg300x300.png",
+    "gal-V-98-4": "https://www.the-jas.com/wp-content/uploads/2024/11/BicchiereBioJzasLogo.png",
+    "prod-V-98-0": "https://www.the-jas.com/wp-content/uploads/2024/11/Spritz9EshopUP.png",
+    "prod-V-98-1": "https://www.the-jas.com/wp-content/uploads/2024/11/JasHugoEshopUP.png",
+    "prod-V-98-2": "https://www.the-jas.com/wp-content/uploads/2024/12/CitruSpritzEshopUP.png",
+    "prod-V-98-3": "https://www.the-jas.com/wp-content/uploads/2024/11/PucciniEshopUP2.png",
+    "prod-V-98-4": "https://www.the-jas.com/wp-content/uploads/2024/11/TintorettoEshopUP-1.png",
+    "prod-V-98-5": "https://www.the-jas.com/wp-content/uploads/2024/11/JasGinTonicEshopUP.png",
+    "prod-V-98-6": "https://www.the-jas.com/wp-content/uploads/2025/09/GinLemonEshopUP.png",
+    "prod-V-98-7": "https://www.the-jas.com/wp-content/uploads/2024/12/vodkaLimeEshop.png",
+    "prod-V-98-8": "https://www.the-jas.com/wp-content/uploads/2024/11/MojitoEshop.png",
+    "prod-V-98-9": "https://www.the-jas.com/wp-content/uploads/2025/09/MoscowMuleEshopUP.png",
+    "prod-V-98-10": "https://www.the-jas.com/wp-content/uploads/2024/11/AmericanStarEshop.png",
+    "prod-V-98-11": "https://www.the-jas.com/wp-content/uploads/2024/11/SpritzZeroEshopUP.png",
+    "prod-V-98-12": "https://www.the-jas.com/wp-content/uploads/2024/11/HugoZeroEshopUP.png",
+    "prod-V-98-13": "https://www.the-jas.com/wp-content/uploads/2024/11/KegGingerWebsite.jpg",
+    "prod-V-98-14": "https://www.the-jas.com/wp-content/uploads/2024/11/2Spritz9LattinaEshopUP.png",
+    "prod-V-98-15": "https://www.the-jas.com/wp-content/uploads/2025/03/TonicaEshop.jpg",
+    "prod-V-98-16": "https://www.the-jas.com/wp-content/uploads/2025/12/PrecisoGinBottigliaEshop.jpg",
+    "prod-V-98-17": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxNegroniEshop.jpg",
+    "prod-V-98-18": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxMitoEshop.jpg",
+    "prod-V-98-19": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxGintonicEshop.jpg"
   }
 };
