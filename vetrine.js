@@ -35952,6 +35952,370 @@ window.VETRINE = {
         "gal-V-94-5",
         "gal-V-94-6"
       ]
+    },
+    {
+      "id": "V-95",
+      "n": "Tenuta San Tommaso",
+      "cat": "vino",
+      "reg": "Abruzzo",
+      "city": "Ortona (CH)",
+      "lat": 42.33,
+      "lng": 14.37,
+      "y": 1880,
+      "certs": [
+        "DOC",
+        "IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#2b0a16",
+      "d": {
+        "it": "Tenuta San Tommaso si trova a Villa Sarchese, nelle campagne di Ortona, in provincia di Chieti, tra il mare Adriatico e la Majella. La famiglia Sarchese fa vino dal 1880 e all'inizio del Novecento uno dei suoi membri contribuì a fondare la prima cantina sociale della zona di Ortona. Negli anni Settanta nacque l'Azienda Agricola Sarchese Tommaso, che produceva vino, olio extravergine e uva da tavola. Nel 2010 l'ingresso di Antonino Sarchese ha cambiato la storia dell'azienda: è nata Tenuta San Tommaso, dedicata soltanto al vino. Le vigne crescono su terreni in gran parte sabbiosi e ben drenati, in un microclima adatto alla vite e all'olivo. In cantina si lavorano solo i vitigni autoctoni abruzzesi, Montepulciano, Trebbiano, Pecorino e Passerina, unendo la tradizione di famiglia a metodi attenti all'ambiente. Ne escono cinque linee: il Nazzareni Montepulciano d'Abruzzo Riserva, Vestrum, Quattroviti, Villa Sarchese e Antico Casale. La tenuta organizza anche visite in vigna e in cantina con degustazione.",
+        "en": "Tenuta San Tommaso lies in Villa Sarchese, in the countryside of Ortona in the province of Chieti, between the Adriatic Sea and the Majella mountains. The Sarchese family has been making wine since 1880, and in the early twentieth century one of its members helped found the first cooperative winery in the Ortona area. In the 1970s the family set up Azienda Agricola Sarchese Tommaso, producing wine, extra virgin olive oil and table grapes. In 2010 Antonino Sarchese joined and changed the course of the business: Tenuta San Tommaso was born, devoted to wine alone. The vines grow on mostly sandy, well-drained soils in a microclimate suited to both vines and olive trees. The winery works only Abruzzo's native grapes, Montepulciano, Trebbiano, Pecorino and Passerina, pairing family tradition with environmentally careful methods. The result is five lines: Nazzareni Montepulciano d'Abruzzo Riserva, Vestrum, Quattroviti, Villa Sarchese and Antico Casale. The estate also offers vineyard and cellar tours with tastings.",
+        "de": "Tenuta San Tommaso liegt in Villa Sarchese, im Hinterland von Ortona in der Provinz Chieti, zwischen der Adria und dem Majella-Massiv. Die Familie Sarchese macht seit 1880 Wein, und Anfang des 20. Jahrhunderts half eines ihrer Mitglieder, die erste Genossenschaftskellerei der Gegend um Ortona zu gründen. In den 1970er-Jahren entstand die Azienda Agricola Sarchese Tommaso, die Wein, natives Olivenöl extra und Tafeltrauben erzeugte. 2010 stieg Antonino Sarchese ein und gab dem Betrieb eine neue Richtung: Es entstand Tenuta San Tommaso, die sich ausschließlich dem Wein widmet. Die Reben wachsen auf überwiegend sandigen, gut drainierten Böden in einem Mikroklima, das Rebe und Olivenbaum gleichermaßen begünstigt. Im Keller werden nur die autochthonen Sorten der Abruzzen verarbeitet, Montepulciano, Trebbiano, Pecorino und Passerina, mit Familientradition und umweltschonenden Methoden. Daraus entstehen fünf Linien: Nazzareni Montepulciano d'Abruzzo Riserva, Vestrum, Quattroviti, Villa Sarchese und Antico Casale. Das Weingut bietet auch Führungen durch Weinberg und Keller mit Verkostung an."
+      },
+      "sub": [
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "rosati",
+          "cat": "vino",
+          "n": {
+            "it": "Cerasuolo d'Abruzzo",
+            "en": "Cerasuolo d'Abruzzo rosé",
+            "de": "Cerasuolo d'Abruzzo (Rosé)"
+          }
+        },
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "box",
+          "cat": "vino",
+          "n": {
+            "it": "Confezioni degustazione",
+            "en": "Tasting boxes",
+            "de": "Probierboxen"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Nazzareni, Montepulciano d'Abruzzo DOC Riserva",
+          "vino rosso · Montepulciano · 75 cl",
+          "rossi"
+        ],
+        [
+          "Vestrum, Montepulciano d'Abruzzo DOC",
+          "vino rosso · Montepulciano · 75 cl",
+          "rossi"
+        ],
+        [
+          "Vestrum, Cerasuolo d'Abruzzo DOC",
+          "vino rosato · Montepulciano · 75 cl",
+          "rosati"
+        ],
+        [
+          "Vestrum, Pecorino d'Abruzzo IGT",
+          "vino bianco · Pecorino · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Vestrum, Trebbiano d'Abruzzo DOC",
+          "vino bianco · Trebbiano · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Quattroviti, Montepulciano d'Abruzzo DOC",
+          "vino rosso · Montepulciano · 75 cl",
+          "rossi"
+        ],
+        [
+          "Quattroviti, Cerasuolo d'Abruzzo DOC",
+          "vino rosato · Montepulciano · 75 cl",
+          "rosati"
+        ],
+        [
+          "Quattroviti, Pecorino d'Abruzzo IGT",
+          "vino bianco · Pecorino · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Quattroviti, Passerina d'Abruzzo IGT",
+          "vino bianco · Passerina · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Quattroviti, Trebbiano d'Abruzzo DOC",
+          "vino bianco · Trebbiano · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Villa Sarchese, Montepulciano d'Abruzzo DOC",
+          "vino rosso · Montepulciano · 75 cl",
+          "rossi"
+        ],
+        [
+          "Villa Sarchese, Cerasuolo d'Abruzzo DOC",
+          "vino rosato · Montepulciano · 75 cl",
+          "rosati"
+        ],
+        [
+          "Villa Sarchese, Pecorino d'Abruzzo IGT",
+          "vino bianco · Pecorino · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Villa Sarchese, Trebbiano d'Abruzzo DOC",
+          "vino bianco · Trebbiano · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Antico Casale, Montepulciano d'Abruzzo DOC",
+          "vino rosso · Montepulciano · 75 cl",
+          "rossi"
+        ],
+        [
+          "Antico Casale, Cerasuolo d'Abruzzo DOC",
+          "vino rosato · Montepulciano · 75 cl",
+          "rosati"
+        ],
+        [
+          "Antico Casale, Pecorino d'Abruzzo IGT",
+          "vino bianco · Pecorino · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Antico Casale, Trebbiano d'Abruzzo DOC",
+          "vino bianco · Trebbiano · 75 cl",
+          "bianchi"
+        ],
+        [
+          "Box degustazione Antico Casale",
+          "3 bottiglie da 75 cl a scelta",
+          "box"
+        ]
+      ],
+      "pd": {
+        "V-95-0": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il rosso più importante della tenuta, la Riserva di Montepulciano d'Abruzzo. Bouquet vinoso e avvolgente con note di frutti rossi maturi; al palato è asciutto e sapido, con tannini morbidi e una lunga persistenza. Da carni rosse, brasati e selvaggina, ma anche da meditazione. Servire a 16-17 °C.",
+            "en": "The estate's flagship red, a Montepulciano d'Abruzzo Riserva. A rich, vinous bouquet with notes of ripe red fruit; dry and savoury on the palate, with soft tannins and a long finish. For red meat, braises and game, and also a wine for sipping on its own. Serve at 16-17 °C.",
+            "de": "Der wichtigste Rotwein des Hauses, ein Montepulciano d'Abruzzo Riserva. Weiniges, volles Bukett mit Noten reifer roter Früchte; am Gaumen trocken und würzig, mit weichen Tanninen und langem Abgang. Zu rotem Fleisch, Schmorgerichten und Wild, aber auch als Meditationswein. Bei 16-17 °C servieren."
+          }
+        },
+        "V-95-1": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Rosso rubino intenso con riflessi violacei che con il tempo virano al granato. Profumo vinoso con note di frutta rossa matura; in bocca asciutto, sapido e rotondo, con una trama tannica leggera. Con arrosti di carni bianche e rosse, brasati e selvaggina.",
+            "en": "Deep ruby red with violet hints that turn garnet with age. A vinous nose with notes of ripe red fruit; dry, savoury and round in the mouth, with light tannins. With roast white and red meats, braises and game.",
+            "de": "Intensives Rubinrot mit violetten Reflexen, die mit der Zeit ins Granatrot übergehen. Weinige Nase mit Noten reifer roter Früchte; im Mund trocken, würzig und rund, mit leichter Tanninstruktur. Zu gebratenem hellem und rotem Fleisch, Schmorgerichten und Wild."
+          }
+        },
+        "V-95-2": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Cerasuolo da uve Montepulciano, color rosso ciliegia brillante. Al naso ciliegia, melograno, note floreali e un tocco agrumato; in bocca fresco ed equilibrato. Con antipasti, pesce, carni bianche e cucina mediterranea, ottimo anche come aperitivo. Servire a 13-14 °C.",
+            "en": "A Cerasuolo from Montepulciano grapes, bright cherry red. Cherry, pomegranate, floral notes and a hint of citrus on the nose; fresh and balanced in the mouth. With starters, fish, white meat and Mediterranean dishes, and very good as an aperitif. Serve at 13-14 °C.",
+            "de": "Cerasuolo aus Montepulciano-Trauben, leuchtendes Kirschrot. In der Nase Kirsche, Granatapfel, florale Noten und ein Hauch Zitrus; im Mund frisch und ausgewogen. Zu Vorspeisen, Fisch, hellem Fleisch und mediterraner Küche, sehr gut auch als Aperitif. Bei 13-14 °C servieren."
+          }
+        },
+        "V-95-3": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Pecorino in purezza dal profilo aromatico intenso: note floreali, frutta a polpa bianca e sfumature agrumate. Fresco, sapido ed equilibrato, con un finale persistente. Con pesce, crostacei, formaggi freschi e piatti leggeri. Circa 13% vol, servire a 8-10 °C.",
+            "en": "100% Pecorino with an intense aromatic profile: floral notes, white-fleshed fruit and citrus hints. Fresh, savoury and balanced, with a lasting finish. With fish, shellfish, fresh cheeses and light dishes. Around 13% abv, serve at 8-10 °C.",
+            "de": "Reinsortiger Pecorino mit intensivem Aromaprofil: florale Noten, weißfleischiges Obst und Zitrusanklänge. Frisch, würzig und ausgewogen, mit anhaltendem Abgang. Zu Fisch, Krustentieren, Frischkäse und leichten Gerichten. Etwa 13 % vol, bei 8-10 °C servieren."
+          }
+        },
+        "V-95-4": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Trebbiano d'Abruzzo (90%) con un 10% di altre uve bianche autoctone. Giallo paglierino luminoso, profumi di fiori bianchi, mela verde e agrumi; armonico e fresco, con una chiusura pulita. Da aperitivo, pesce, crostacei e formaggi freschi. 12,5% vol, servire a 8-10 °C.",
+            "en": "Trebbiano d'Abruzzo (90%) with 10% other native white grapes. Bright straw yellow, with aromas of white flowers, green apple and citrus; harmonious and fresh, with a clean finish. For aperitifs, fish, shellfish and fresh cheeses. 12.5% abv, serve at 8-10 °C.",
+            "de": "Trebbiano d'Abruzzo (90 %) mit 10 % anderen autochthonen weißen Sorten. Leuchtendes Strohgelb, Düfte von weißen Blüten, grünem Apfel und Zitrus; harmonisch und frisch, mit sauberem Abgang. Zum Aperitif, zu Fisch, Krustentieren und Frischkäse. 12,5 % vol, bei 8-10 °C servieren."
+          }
+        },
+        "V-95-5": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Montepulciano in purezza, rosso rubino profondo con riflessi violacei. Bouquet di ciliegia, prugna e frutti rossi maturi con sentori speziati, cacao e vaniglia; corposo, con tannini morbidi e ben integrati. Con carni rosse, primi strutturati e formaggi stagionati. 13,5% vol, servire a 16-18 °C.",
+            "en": "100% Montepulciano, deep ruby red with violet hints. A bouquet of cherry, plum and ripe red fruit with spice, cocoa and vanilla; full-bodied, with soft, well-integrated tannins. With red meat, hearty pasta dishes and aged cheeses. 13.5% abv, serve at 16-18 °C.",
+            "de": "Reinsortiger Montepulciano, tiefes Rubinrot mit violetten Reflexen. Bukett von Kirsche, Pflaume und reifen roten Früchten mit Würze, Kakao und Vanille; körperreich, mit weichen, gut eingebundenen Tanninen. Zu rotem Fleisch, kräftigen Pastagerichten und gereiftem Käse. 13,5 % vol, bei 16-18 °C servieren."
+          }
+        },
+        "V-95-6": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Montepulciano d'Abruzzo in purezza vinificato in rosato, rosso ciliegia brillante. Profumi di ciliegia fresca, melograno e fiori con una leggera nota speziata; fresco, armonico e sapido. Con antipasti, salumi, pesce e carni bianche, o come aperitivo. Servire a 13-14 °C.",
+            "en": "100% Montepulciano d'Abruzzo made as a rosé, bright cherry red. Aromas of fresh cherry, pomegranate and flowers with a light touch of spice; fresh, harmonious and savoury. With starters, cured meats, fish and white meat, or as an aperitif. Serve at 13-14 °C.",
+            "de": "Reinsortiger Montepulciano d'Abruzzo, als Rosé ausgebaut, leuchtendes Kirschrot. Düfte von frischer Kirsche, Granatapfel und Blüten mit leichter Würze; frisch, harmonisch und würzig. Zu Vorspeisen, Wurstwaren, Fisch und hellem Fleisch oder als Aperitif. Bei 13-14 °C servieren."
+          }
+        },
+        "V-95-7": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Pecorino in purezza, giallo paglierino con riflessi dorati. Al naso frutta a polpa bianca, fiori e sfumature minerali; in bocca fresco, strutturato e avvolgente, con un finale lungo. Con pesce, crostacei, formaggi freschi e primi delicati. Circa 13% vol, servire a 8-10 °C.",
+            "en": "100% Pecorino, straw yellow with golden glints. White-fleshed fruit, flowers and mineral hints on the nose; fresh, structured and round in the mouth, with a long finish. With fish, shellfish, fresh cheeses and delicate pasta dishes. Around 13% abv, serve at 8-10 °C.",
+            "de": "Reinsortiger Pecorino, Strohgelb mit goldenen Reflexen. In der Nase weißfleischiges Obst, Blüten und mineralische Anklänge; im Mund frisch, strukturiert und rund, mit langem Abgang. Zu Fisch, Krustentieren, Frischkäse und feinen Pastagerichten. Etwa 13 % vol, bei 8-10 °C servieren."
+          }
+        },
+        "V-95-8": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Bianco da uve Passerina selezionate, giallo paglierino luminoso. Profumi delicati di fiori bianchi, agrumi e frutta fresca; fresco, armonico e piacevolmente sapido. Da aperitivo, con antipasti leggeri, pesce, crostacei e formaggi freschi. Servire a 8-10 °C.",
+            "en": "A white from selected Passerina grapes, bright straw yellow. Delicate aromas of white flowers, citrus and fresh fruit; fresh, harmonious and pleasantly savoury. For aperitifs, light starters, fish, shellfish and fresh cheeses. Serve at 8-10 °C.",
+            "de": "Weißwein aus ausgewählten Passerina-Trauben, leuchtendes Strohgelb. Zarte Düfte von weißen Blüten, Zitrus und frischem Obst; frisch, harmonisch und angenehm würzig. Zum Aperitif, zu leichten Vorspeisen, Fisch, Krustentieren und Frischkäse. Bei 8-10 °C servieren."
+          }
+        },
+        "V-95-9": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Trebbiano d'Abruzzo (90%) con un 10% di altre uve bianche autoctone. Note di fiori bianchi, mela verde e agrumi; fresco, equilibrato e sapido. Con pesce, crostacei, verdure e formaggi freschi. 12,5% vol, servire a 8-10 °C.",
+            "en": "Trebbiano d'Abruzzo (90%) with 10% other native white grapes. Notes of white flowers, green apple and citrus; fresh, balanced and savoury. With fish, shellfish, vegetables and fresh cheeses. 12.5% abv, serve at 8-10 °C.",
+            "de": "Trebbiano d'Abruzzo (90 %) mit 10 % anderen autochthonen weißen Sorten. Noten von weißen Blüten, grünem Apfel und Zitrus; frisch, ausgewogen und würzig. Zu Fisch, Krustentieren, Gemüse und Frischkäse. 12,5 % vol, bei 8-10 °C servieren."
+          }
+        },
+        "V-95-10": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "La linea che porta il nome della contrada di famiglia. Rosso rubino con sfumature violacee, profumo vinoso e fruttato; asciutto, sapido e rotondo, con tannini leggeri. Con arrosti, brasati e selvaggina. Servire a 16-18 °C.",
+            "en": "The line named after the family's home district. Ruby red with violet hints, a vinous and fruity nose; dry, savoury and round, with light tannins. With roasts, braises and game. Serve at 16-18 °C.",
+            "de": "Die Linie, die den Namen des Familienortsteils trägt. Rubinrot mit violetten Nuancen, weinige und fruchtige Nase; trocken, würzig und rund, mit leichten Tanninen. Zu Braten, Schmorgerichten und Wild. Bei 16-18 °C servieren."
+          }
+        },
+        "V-95-11": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Rosso ciliegia brillante, profumo vinoso e fruttato con piccoli frutti rossi e petali di fiori. Fresco, sapido e rotondo, con una leggera vena amarognola che allunga il finale. Con antipasti, minestre e piatti di mare, ottimo con la zuppa di pesce alla vastese.",
+            "en": "Bright cherry red, with a vinous, fruity nose of small red berries and flower petals. Fresh, savoury and round, with a slight bitter streak that lengthens the finish. With starters, soups and seafood, excellent with Vasto-style fish soup.",
+            "de": "Leuchtendes Kirschrot, weinige, fruchtige Nase mit kleinen roten Beeren und Blütenblättern. Frisch, würzig und rund, mit einem leicht bitteren Zug, der den Abgang verlängert. Zu Vorspeisen, Suppen und Meeresgerichten, hervorragend zur Fischsuppe nach Art von Vasto."
+          }
+        },
+        "V-95-12": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Giallo paglierino brillante, profumo fresco e persistente di fiori bianchi e agrumi. Secco, sapido e armonioso. Con antipasti di pesce, minestre, zuppe e carni bianche, oppure da aperitivo.",
+            "en": "Bright straw yellow, with a fresh, lasting nose of white flowers and citrus. Dry, savoury and harmonious. With seafood starters, soups and white meat, or as an aperitif.",
+            "de": "Leuchtendes Strohgelb, frische, anhaltende Nase von weißen Blüten und Zitrus. Trocken, würzig und harmonisch. Zu Fischvorspeisen, Suppen und hellem Fleisch oder als Aperitif."
+          }
+        },
+        "V-95-13": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Giallo paglierino scarico, profumo delicato con sentori di frutta acerba. Secco, sapido e armonioso, facile da bere. Con antipasti di pesce, minestre, zuppe e carni bianche.",
+            "en": "Pale straw yellow, with a delicate nose of unripe fruit. Dry, savoury and harmonious, easy to drink. With seafood starters, soups and white meat.",
+            "de": "Helles Strohgelb, zarte Nase mit Noten von unreifem Obst. Trocken, würzig und harmonisch, leicht zu trinken. Zu Fischvorspeisen, Suppen und hellem Fleisch."
+          }
+        },
+        "V-95-14": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Il Montepulciano di tutti i giorni della tenuta. Rosso rubino con riflessi violacei, profumo vinoso con note di frutta rossa matura; asciutto, sapido e rotondo. Con arrosti di carne bianca e rossa, brasati e selvaggina.",
+            "en": "The estate's everyday Montepulciano. Ruby red with violet hints, a vinous nose with notes of ripe red fruit; dry, savoury and round. With roast white and red meats, braises and game.",
+            "de": "Der Montepulciano für jeden Tag. Rubinrot mit violetten Reflexen, weinige Nase mit Noten reifer roter Früchte; trocken, würzig und rund. Zu gebratenem hellem und rotem Fleisch, Schmorgerichten und Wild."
+          }
+        },
+        "V-95-15": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Rosso ciliegia vivace, profumo delicatamente vinoso con piccoli frutti rossi e note floreali. Fresco e sapido, con una piacevole vena amarognola. Per la tavola di ogni giorno: antipasti, minestre e piatti di mare.",
+            "en": "Lively cherry red, with a delicately vinous nose of small red berries and floral notes. Fresh and savoury, with a pleasant bitter streak. For everyday meals: starters, soups and seafood.",
+            "de": "Lebhaftes Kirschrot, zart weinige Nase mit kleinen roten Beeren und floralen Noten. Frisch und würzig, mit angenehm bitterem Zug. Für den Alltagstisch: Vorspeisen, Suppen und Meeresgerichte."
+          }
+        },
+        "V-95-16": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Giallo paglierino brillante, profumi floreali di fiori bianchi e agrumi. Secco, sapido e armonioso. Con antipasti di pesce, zuppe e carni bianche, o come aperitivo.",
+            "en": "Bright straw yellow, with floral aromas of white flowers and citrus. Dry, savoury and harmonious. With seafood starters, soups and white meat, or as an aperitif.",
+            "de": "Leuchtendes Strohgelb, florale Düfte von weißen Blüten und Zitrus. Trocken, würzig und harmonisch. Zu Fischvorspeisen, Suppen und hellem Fleisch oder als Aperitif."
+          }
+        },
+        "V-95-17": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Bianco fresco e versatile, giallo paglierino scarico con sentori di frutta acerba. Secco e sapido. Con antipasti di pesce, minestre e carni bianche.",
+            "en": "A fresh, versatile white, pale straw yellow with hints of unripe fruit. Dry and savoury. With seafood starters, soups and white meat.",
+            "de": "Ein frischer, vielseitiger Weißwein, helles Strohgelb mit Noten von unreifem Obst. Trocken und würzig. Zu Fischvorspeisen, Suppen und hellem Fleisch."
+          }
+        },
+        "V-95-18": {
+          "c": [
+            "DOC"
+          ],
+          "d": {
+            "it": "Scatola con tre bottiglie Antico Casale da comporre a piacere, anche uguali, tra Montepulciano, Cerasuolo e Trebbiano d'Abruzzo DOC. Pensata come idea regalo o per una degustazione dei tre colori del vino abruzzese.",
+            "en": "A box of three Antico Casale bottles to mix as you like, even all the same, from Montepulciano, Cerasuolo and Trebbiano d'Abruzzo DOC. Designed as a gift or as a tasting of the three colours of Abruzzo wine.",
+            "de": "Box mit drei Flaschen Antico Casale nach Wahl, auch drei gleiche, aus Montepulciano, Cerasuolo und Trebbiano d'Abruzzo DOC. Gedacht als Geschenk oder als Verkostung der drei Farben des Abruzzen-Weins."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.tenutasantommaso.eu/",
+        "https://www.tenutasantommaso.eu/vigneto/",
+        "https://www.tenutasantommaso.eu/cantina-online/",
+        "https://www.tenutasantommaso.eu/distributori/",
+        "https://www.ice.it/en/my-home/find-your-italian-partner/company-details/448137/TENUTA-SAN-TOMMASO"
+      ],
+      "gal": [
+        "gal-V-95-1",
+        "gal-V-95-2",
+        "gal-V-95-3"
+      ]
     }
   ],
   "IMG": {
@@ -37604,6 +37968,29 @@ window.VETRINE = {
     "prod-V-94-8": "https://costadoro.it/wp-content/uploads/MOCKUP_DULCE.png",
     "prod-V-94-9": "https://costadoro.it/wp-content/uploads/MOCKUP_FUERTE.png",
     "prod-V-94-10": "https://costadoro.it/wp-content/uploads/MOCKUP_BRUTAL.png",
-    "prod-V-94-11": "https://costadoro.it/wp-content/uploads/Linea-Retail-Costadoro-Completa-1-1024x336.jpg"
+    "prod-V-94-11": "https://costadoro.it/wp-content/uploads/Linea-Retail-Costadoro-Completa-1-1024x336.jpg",
+    "logo-V-95": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/logo-tenuta-san-tommaso-retina.png",
+    "gal-V-95-1": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/slide-tst-homepage.jpg",
+    "gal-V-95-2": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/raccolta-uva.jpg",
+    "gal-V-95-3": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/montepulciano-abruzzo.jpg",
+    "prod-V-95-0": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/nazzareni-riserva.png",
+    "prod-V-95-1": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/vestrum-montepulciano-new.png",
+    "prod-V-95-2": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/vestrum-cerasuolo.png",
+    "prod-V-95-3": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/vestrum-pecorino.png",
+    "prod-V-95-4": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/vestrum-trebbiano.png",
+    "prod-V-95-5": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/quattroviti-montepulciano.png",
+    "prod-V-95-6": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/quattroviti-cerasuolo.png",
+    "prod-V-95-7": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/quattroviti-pecorino.png",
+    "prod-V-95-8": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/quattroviti-passerina.png",
+    "prod-V-95-9": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/04/quattroviti-trebbiano.png",
+    "prod-V-95-10": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/montepulciamo-et-vs.png",
+    "prod-V-95-11": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/cerasuolo-et-vs.png",
+    "prod-V-95-12": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/pecorino-et-vs.png",
+    "prod-V-95-13": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/trebbiano-et-vs.png",
+    "prod-V-95-14": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/antico-casale-montepulciano.png",
+    "prod-V-95-15": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/antico-casale-cerasuolo.png",
+    "prod-V-95-16": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/antico-casale-pecorino.png",
+    "prod-V-95-17": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/antico-casale-trebbiano.png",
+    "prod-V-95-18": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/box-mix-AC.png"
   }
 };
