@@ -37019,6 +37019,504 @@ window.VETRINE = {
         "gal-V-98-3",
         "gal-V-98-4"
       ]
+    },
+    {
+      "id": "V-99",
+      "n": "Casa Rinaldi",
+      "cat": "conserve",
+      "reg": "Emilia-Romagna",
+      "city": "Castelnuovo Rangone (MO)",
+      "lat": 44.55,
+      "lng": 10.94,
+      "y": 1979,
+      "certs": [
+        "Aceto Balsamico Tradizionale DOP",
+        "Aceto Balsamico di Modena IGP",
+        "Biologico",
+        "EcoVadis Bronze 2026"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en",
+        "de"
+      ],
+      "moq": null,
+      "logoBg": "#111111",
+      "d": {
+        "it": "Casa Rinaldi nasce nel 1979 nelle campagne di Modena, nel cuore della food valley emiliana, dalla passione della famiglia Rinaldi per l'aceto balsamico. Il nome viene dall'edificio del 1888 che ospita nelle sue soffitte l'antica acetaia di famiglia: qui, in batterie di quaranta barili dei secoli XVI e XVII, invecchia ancora oggi l'Aceto Balsamico Tradizionale di Modena. Nel 1990 il Tradizionale di Casa Rinaldi vince il primo posto al Super Palio di San Giovanni della Consorteria di Spilamberto, nel 1998 arriva Duetto, aceto balsamico e olio extravergine in un'unica confezione, premiato con l'Oscar per l'innovazione a Cibus, e nel 2022 il primo premio Cibus per il miglior imballaggio per condimenti. Dal balsamico l'azienda è cresciuta fino a selezionare e distribuire le eccellenze italiane: oli, pasta, riso, conserve, sughi, prodotti al tartufo, ittici, formaggi, salumi e dolci, oltre alla linea biologica Casa Rinaldi Organic. Ha siti produttivi propri, come Tuscany per oli, aceti e oli infusi anche private label e Biotuscany per i condimenti biologici, sedi in Russia, Ucraina, Moldavia, Ungheria, Mongolia e Thailandia ed esporta in decine di Paesi. La sede di Castelnuovo Rangone ha un magazzino di oltre 7.000 mq e più di 1.500 pannelli fotovoltaici; nel 2026 Casa Rinaldi ha ottenuto la medaglia di bronzo EcoVadis per la sostenibilità.",
+        "en": "Casa Rinaldi was founded in 1979 in the countryside of Modena, in the heart of Emilia's food valley, from the Rinaldi family's passion for balsamic vinegar. The name comes from the 1888 building whose attics house the family's old vinegar loft: here, in sets of forty barrels from the 16th and 17th centuries, Traditional Balsamic Vinegar of Modena still ages today. In 1990 Casa Rinaldi's Traditional won first place at the Super Palio di San Giovanni of the Spilamberto Consorteria; in 1998 came Duetto, balsamic vinegar and extra virgin olive oil in a single pack, awarded the Oscar for innovation at Cibus; and in 2022 the Cibus first prize for best condiment packaging. From balsamic the company has grown to select and distribute Italian excellence: oils, pasta, rice, preserves, sauces, truffle products, seafood, cheeses, cured meats and sweets, plus the Casa Rinaldi Organic line. It has its own production sites, such as Tuscany for oils, vinegars and infused oils, including private label, and Biotuscany for organic condiments, branches in Russia, Ukraine, Moldova, Hungary, Mongolia and Thailand, and exports to dozens of countries. The Castelnuovo Rangone headquarters has a warehouse of over 7,000 m² and more than 1,500 solar panels; in 2026 Casa Rinaldi earned the EcoVadis bronze medal for sustainability.",
+        "de": "Casa Rinaldi wurde 1979 im Umland von Modena gegründet, im Herzen des emilianischen Food Valley, aus der Leidenschaft der Familie Rinaldi für Balsamessig. Der Name stammt von dem Gebäude aus dem Jahr 1888, in dessen Dachböden die alte Essigsiederei der Familie liegt: Hier reift in Batterien aus vierzig Fässern aus dem 16. und 17. Jahrhundert bis heute der Traditionelle Balsamessig aus Modena. 1990 gewann der Traditionelle von Casa Rinaldi den ersten Platz beim Super Palio di San Giovanni der Consorteria von Spilamberto, 1998 kam Duetto, Balsamessig und natives Olivenöl extra in einer Packung, ausgezeichnet mit dem Oscar für Innovation auf der Cibus, und 2022 der erste Cibus-Preis für die beste Würzmittelverpackung. Vom Balsamico aus ist das Unternehmen gewachsen und wählt heute italienische Spezialitäten aus und vertreibt sie: Öle, Pasta, Reis, Konserven, Saucen, Trüffelprodukte, Fischkonserven, Käse, Wurst und Süßes, dazu die Bio-Linie Casa Rinaldi Organic. Es hat eigene Produktionsstätten, etwa Tuscany für Öle, Essige und aromatisierte Öle auch als Handelsmarke und Biotuscany für Bio-Würzmittel, Niederlassungen in Russland, der Ukraine, Moldau, Ungarn, der Mongolei und Thailand und exportiert in Dutzende Länder. Der Sitz in Castelnuovo Rangone hat ein Lager von über 7.000 m² und mehr als 1.500 Solarmodule; 2026 erhielt Casa Rinaldi die EcoVadis-Bronzemedaille für Nachhaltigkeit."
+      },
+      "sub": [
+        {
+          "k": "aceti",
+          "cat": "conserve",
+          "n": {
+            "it": "Aceti balsamici e creme",
+            "en": "Balsamic vinegars and glazes",
+            "de": "Balsamessige und Cremes"
+          }
+        },
+        {
+          "k": "oli",
+          "cat": "olio",
+          "n": {
+            "it": "Oli e set condimenti",
+            "en": "Oils and condiment sets",
+            "de": "Öle und Würz-Sets"
+          }
+        },
+        {
+          "k": "tartufo",
+          "cat": "conserve",
+          "n": {
+            "it": "Prodotti al tartufo",
+            "en": "Truffle products",
+            "de": "Trüffelprodukte"
+          }
+        },
+        {
+          "k": "dispensa",
+          "cat": "conserve",
+          "n": {
+            "it": "Vegetali, pesti e prodotti ittici",
+            "en": "Vegetables, pestos and seafood",
+            "de": "Gemüse, Pestos und Fischkonserven"
+          }
+        },
+        {
+          "k": "pasta",
+          "cat": "pasta",
+          "n": {
+            "it": "Riso e gnocchi",
+            "en": "Rice and gnocchi",
+            "de": "Reis und Gnocchi"
+          }
+        },
+        {
+          "k": "dolci",
+          "cat": "dolci",
+          "n": {
+            "it": "Dolci",
+            "en": "Sweets",
+            "de": "Süßes"
+          }
+        },
+        {
+          "k": "salumi",
+          "cat": "salumi",
+          "n": {
+            "it": "Formaggi e salumi",
+            "en": "Cheeses and cured meats",
+            "de": "Käse und Wurstwaren"
+          }
+        },
+        {
+          "k": "bio",
+          "cat": "conserve",
+          "n": {
+            "it": "Casa Rinaldi Organic",
+            "en": "Casa Rinaldi Organic",
+            "de": "Casa Rinaldi Organic"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Aceto Balsamico Tradizionale di Modena DOP Extra Vecchio",
+          "100 ml, in astuccio",
+          "aceti"
+        ],
+        [
+          "Mosto Sacro, Aceto Balsamico di Modena IGP",
+          "250 ml · 500 ml",
+          "aceti"
+        ],
+        [
+          "Condimento Bianco",
+          "250 ml",
+          "aceti"
+        ],
+        [
+          "Crema con Aceto Balsamico di Modena IGP",
+          "250 ml",
+          "aceti"
+        ],
+        [
+          "Perla Nera, perle di Aceto Balsamico di Modena IGP",
+          "50 g",
+          "aceti"
+        ],
+        [
+          "Olio extravergine d'oliva solo polpa",
+          "250 ml · 500 ml",
+          "oli"
+        ],
+        [
+          "Olio extravergine d'oliva",
+          "500 ml · 1 l",
+          "oli"
+        ],
+        [
+          "Olio d'oliva al tartufo bianco, con aroma naturale",
+          "100 ml",
+          "oli"
+        ],
+        [
+          "La Coppia, olio EVO e Aceto Balsamico di Modena",
+          "2 x 100 ml",
+          "oli"
+        ],
+        [
+          "I Classici, set olio EVO e Aceto Balsamico di Modena",
+          "2 x 250 ml, con espositore in acciaio",
+          "oli"
+        ],
+        [
+          "Carpaccio di tartufo nero, Puro Tartufo",
+          "60 g",
+          "tartufo"
+        ],
+        [
+          "Tartufo nero macinato, Puro Tartufo",
+          "80 g",
+          "tartufo"
+        ],
+        [
+          "Crema al tartufo bianco",
+          "80 g · 500 g",
+          "tartufo"
+        ],
+        [
+          "Carciofi alla romana",
+          "340 g · 2,9 kg",
+          "dispensa"
+        ],
+        [
+          "Caponata di melanzane",
+          "265 g · 965 g",
+          "dispensa"
+        ],
+        [
+          "Funghi porcini essiccati",
+          "15 g · 50 g · 500 g",
+          "dispensa"
+        ],
+        [
+          "Pesto di pistacchio salato",
+          "190 g · 500 g",
+          "dispensa"
+        ],
+        [
+          "Il pesto alla genovese con olio d'oliva",
+          "180 g · 500 g",
+          "dispensa"
+        ],
+        [
+          "Filetti di acciughe in olio extravergine di oliva",
+          "95 g",
+          "dispensa"
+        ],
+        [
+          "Bottarga di muggine macinata",
+          "40 g",
+          "dispensa"
+        ],
+        [
+          "Riso Carnaroli italiano",
+          "500 g · 1 kg",
+          "pasta"
+        ],
+        [
+          "Gnocchi di patate",
+          "500 g",
+          "pasta"
+        ],
+        [
+          "Crema spalmabile al pistacchio 45%",
+          "200 g",
+          "dolci"
+        ],
+        [
+          "Cantuccini alle mandorle",
+          "150 g",
+          "dolci"
+        ],
+        [
+          "Parmigiano Reggiano DOP",
+          "dalla forma intera ai tranci da 200 g",
+          "salumi"
+        ],
+        [
+          "Prosciutto di Parma DOP",
+          "8 kg",
+          "salumi"
+        ],
+        [
+          "Aceto Balsamico di Modena IGP biologico",
+          "250 ml · 500 ml · 5 l",
+          "bio"
+        ],
+        [
+          "Olio extravergine di oliva biologico 100% italiano",
+          "500 ml",
+          "bio"
+        ]
+      ],
+      "pd": {
+        "V-99-0": {
+          "c": [
+            "DOP"
+          ],
+          "d": {
+            "it": "Il balsamico di massimo pregio, invecchiato almeno 25 anni con i travasi annuali tra le botticelle dell'acetaia. Da usare a crudo, poche gocce.",
+            "en": "The finest balsamic, aged at least 25 years with yearly transfers between the small casks of the vinegar loft. Use raw, a few drops at a time.",
+            "de": "Der edelste Balsamico, mindestens 25 Jahre gereift, mit jährlichem Umfüllen zwischen den Fässchen der Essigsiederei. Roh verwenden, wenige Tropfen."
+          }
+        },
+        "V-99-1": {
+          "c": [
+            "IGP"
+          ],
+          "d": {
+            "it": "Uva cotta selezionata e aceto di vino di prima qualità: nero intenso, densità 1,3, profumo inconfondibile. Ideale con piatti ricercati come fegato, carni e formaggi stagionati.",
+            "en": "Selected cooked grape must and fine wine vinegar: deep black, density 1.3, unmistakable aroma. Ideal with refined dishes such as liver, meats and aged cheeses.",
+            "de": "Ausgewählter gekochter Traubenmost und erstklassiger Weinessig: tiefschwarz, Dichte 1,3, unverwechselbarer Duft. Ideal zu feinen Gerichten wie Leber, Fleisch und gereiftem Käse."
+          }
+        },
+        "V-99-2": {
+          "c": [],
+          "d": {
+            "it": "Da mosto d'uve bianche, densità 1,28: giallo oro brillante, note dolci e fruttate di frutti di bosco, gusto dolce e pungente. Non scurisce i piatti.",
+            "en": "From white grape must, density 1.28: bright golden yellow, sweet fruity notes of berries, a sweet and tangy taste. Does not darken dishes.",
+            "de": "Aus weißem Traubenmost, Dichte 1,28: leuchtend goldgelb, süß-fruchtige Beerennoten, süß und pikant. Färbt Gerichte nicht dunkel."
+          }
+        },
+        "V-99-3": {
+          "c": [],
+          "d": {
+            "it": "Crema nera e lucente, densità 1,22, con molto mosto d'uva cotto: agrodolce equilibrato, per guarnire e decorare i piatti.",
+            "en": "A glossy black glaze, density 1.22, rich in cooked grape must: balanced sweet and sour, for garnishing and decorating dishes.",
+            "de": "Glänzend schwarze Creme, Dichte 1,22, mit viel gekochtem Traubenmost: ausgewogen süßsauer, zum Garnieren und Dekorieren."
+          }
+        },
+        "V-99-4": {
+          "c": [],
+          "d": {
+            "it": "Aceto Balsamico di Modena IGP (almeno 80%) racchiuso in perle nere lucenti che rilasciano il sapore in bocca. Su crudi, formaggi, insalate e dessert.",
+            "en": "Balsamic Vinegar of Modena PGI (at least 80%) held in glossy black pearls that burst with flavour. On raw fish, cheeses, salads and desserts.",
+            "de": "Balsamessig aus Modena g.g.A. (mindestens 80 %) in glänzend schwarzen Perlen, die im Mund aufplatzen. Zu Rohem, Käse, Salaten und Desserts."
+          }
+        },
+        "V-99-5": {
+          "c": [],
+          "d": {
+            "it": "Olio denocciolato da Nocellara del Belice della Sicilia centrale: la polpa si separa dal nocciolo entro dodici ore dalla raccolta, estrazione a freddo con gramolazione in atmosfera controllata. Giallo oro intenso, molto denso.",
+            "en": "Pitted oil from Nocellara del Belice olives of central Sicily: flesh separated from the stone within twelve hours of harvest, cold extraction with malaxing in a controlled atmosphere. Deep golden, very dense.",
+            "de": "Entkerntes Öl aus Nocellara-del-Belice-Oliven aus Zentralsizilien: Fruchtfleisch binnen zwölf Stunden nach der Ernte vom Kern getrennt, Kaltextraktion mit Malaxieren unter Schutzatmosphäre. Tief goldgelb, sehr dicht."
+          }
+        },
+        "V-99-6": {
+          "c": [],
+          "d": {
+            "it": "Olive comunitarie spremute a freddo in frantoi meccanici. Verde chiaro con riflessi dorati, leggermente fruttato, amaro e piccante. Per crudi, insalate e paste fredde.",
+            "en": "EU olives cold-pressed in mechanical mills. Light green with golden glints, lightly fruity, bitter and peppery. For raw use, salads and cold pasta.",
+            "de": "EU-Oliven, kalt gepresst in mechanischen Mühlen. Hellgrün mit goldenen Reflexen, leicht fruchtig, bitter und scharf. Für Rohes, Salate und kalte Pasta."
+          }
+        },
+        "V-99-7": {
+          "c": [],
+          "d": {
+            "it": "Olio d'oliva con aroma naturale di tartufo bianco e scaglie di Tuber magnatum. Finalista come miglior innovazione di prodotto ai Premi Cibus 2022.",
+            "en": "Olive oil with natural white truffle flavouring and flakes of Tuber magnatum. Finalist for best product innovation at the 2022 Cibus Awards.",
+            "de": "Olivenöl mit natürlichem Aroma von weißem Trüffel und Flocken von Tuber magnatum. Finalist für die beste Produktinnovation bei den Cibus-Preisen 2022."
+          }
+        },
+        "V-99-8": {
+          "c": [],
+          "d": {
+            "it": "Due boccette, olio extravergine 100% italiano e aceto balsamico di Modena, che impilate diventano un'unica bottiglia. Un modo elegante di portare i condimenti in tavola.",
+            "en": "Two small bottles, 100% Italian extra virgin olive oil and balsamic vinegar of Modena, that stack into a single bottle. An elegant way to bring condiments to the table.",
+            "de": "Zwei Fläschchen, 100 % italienisches natives Olivenöl extra und Balsamessig aus Modena, die aufeinandergesetzt eine Flasche ergeben. Eine elegante Art, Würze auf den Tisch zu bringen."
+          }
+        },
+        "V-99-9": {
+          "c": [],
+          "d": {
+            "it": "Olio extravergine 100% italiano e aceto balsamico di Modena in un set con espositore in acciaio. Idea regalo.",
+            "en": "100% Italian extra virgin olive oil and balsamic vinegar of Modena in a set with a steel stand. A gift idea.",
+            "de": "100 % italienisches natives Olivenöl extra und Balsamessig aus Modena im Set mit Stahlständer. Eine Geschenkidee."
+          }
+        },
+        "V-99-10": {
+          "c": [],
+          "d": {
+            "it": "Della linea premium Puro Tartufo: tartufo nero estivo italiano raccolto in Piemonte, Toscana e Umbria, affettato e conservato in olio extravergine e sale.",
+            "en": "From the premium Puro Tartufo line: Italian black summer truffle from Piedmont, Tuscany and Umbria, sliced and preserved in extra virgin olive oil and salt.",
+            "de": "Aus der Premium-Linie Puro Tartufo: italienischer schwarzer Sommertrüffel aus Piemont, Toskana und Umbrien, gehobelt und in nativem Olivenöl extra und Salz eingelegt."
+          }
+        },
+        "V-99-11": {
+          "c": [],
+          "d": {
+            "it": "Tartufo nero estivo macinato (70%) con olio extravergine, sale e aroma naturale: cremoso, dal profumo intenso di sottobosco.",
+            "en": "Ground black summer truffle (70%) with extra virgin olive oil, salt and natural flavouring: creamy, with an intense woodland aroma.",
+            "de": "Gemahlener schwarzer Sommertrüffel (70 %) mit nativem Olivenöl extra, Salz und natürlichem Aroma: cremig, mit intensivem Waldduft."
+          }
+        },
+        "V-99-12": {
+          "c": [],
+          "d": {
+            "it": "Tartufo bianco e bianchetto con panna e Grana Padano DOP: una crema avvolgente per paste, risotti e crostini.",
+            "en": "White truffle and bianchetto truffle with cream and Grana Padano PDO: a rich cream for pasta, risotto and crostini.",
+            "de": "Weißer Trüffel und Bianchetto mit Sahne und Grana Padano g.U.: eine samtige Creme für Pasta, Risotto und Crostini."
+          }
+        },
+        "V-99-13": {
+          "c": [],
+          "d": {
+            "it": "Carciofi violetti con il gambo, lavorati entro un giorno dal taglio secondo la ricetta romana con erbe aromatiche.",
+            "en": "Purple artichokes with their stems, processed within a day of cutting following the Roman recipe with herbs.",
+            "de": "Violette Artischocken mit Stiel, binnen eines Tages nach der Ernte verarbeitet, nach römischem Rezept mit Kräutern."
+          }
+        },
+        "V-99-14": {
+          "c": [],
+          "d": {
+            "it": "La ricetta siciliana: melanzane con pomodoro, olive nere, capperi, sedano e cipolla, in agrodolce.",
+            "en": "The Sicilian recipe: aubergines with tomato, black olives, capers, celery and onion, sweet and sour.",
+            "de": "Das sizilianische Rezept: Auberginen mit Tomate, schwarzen Oliven, Kapern, Sellerie und Zwiebel, süßsauer."
+          }
+        },
+        "V-99-15": {
+          "c": [],
+          "d": {
+            "it": "Porcini lavorati in Italia e confezionati in vaschette trasparenti, per vedere pezzatura e qualità. Conservano il profumo di sottobosco.",
+            "en": "Porcini processed in Italy and packed in clear trays so size and quality are visible. They keep their woodland aroma.",
+            "de": "In Italien verarbeitete Steinpilze in durchsichtigen Schalen, damit Größe und Qualität sichtbar sind. Sie behalten ihren Waldduft."
+          }
+        },
+        "V-99-16": {
+          "c": [],
+          "d": {
+            "it": "Con il 70% di pistacchi selezionati, senza conservanti né coloranti: verde naturale, vellutato, per paste, crostini e secondi.",
+            "en": "With 70% selected pistachios, no preservatives or colourings: naturally green and velvety, for pasta, crostini and mains.",
+            "de": "Mit 70 % ausgewählten Pistazien, ohne Konservierungs- und Farbstoffe: natürlich grün und samtig, für Pasta, Crostini und Hauptgerichte."
+          }
+        },
+        "V-99-17": {
+          "c": [],
+          "d": {
+            "it": "Pesto con un'altissima percentuale di basilico, da fornitori italiani selezionati: verde brillante, sapore deciso.",
+            "en": "Pesto with a very high share of basil from selected Italian suppliers: bright green with a bold flavour.",
+            "de": "Pesto mit sehr hohem Basilikumanteil von ausgewählten italienischen Lieferanten: leuchtend grün, kräftiger Geschmack."
+          }
+        },
+        "V-99-18": {
+          "c": [],
+          "d": {
+            "it": "Alici lavorate a mano con il metodo artigianale: sotto sale, deliscate e marinate in olio extravergine, che dà un sapore più deciso.",
+            "en": "Anchovies handled by hand the artisanal way: salted, filleted and marinated in extra virgin olive oil for a bolder flavour.",
+            "de": "Sardellen in Handarbeit nach traditioneller Methode: gesalzen, entgrätet und in nativem Olivenöl extra eingelegt, für kräftigeren Geschmack."
+          }
+        },
+        "V-99-19": {
+          "c": [],
+          "d": {
+            "it": "Uova di muggine essiccate e macinate con sale marino di Sardegna: profumo di mare e gusto sapido equilibrato.",
+            "en": "Dried, ground grey mullet roe with Sardinian sea salt: a scent of the sea and a balanced savoury taste.",
+            "de": "Getrockneter, gemahlener Meeräschenrogen mit sardischem Meersalz: Meeresduft und ausgewogen würziger Geschmack."
+          }
+        },
+        "V-99-20": {
+          "c": [],
+          "d": {
+            "it": "Il re del riso da risotto: superfino, chicchi grandi e lunghi oltre 6,4 mm, grani sodi che assorbono bene il condimento.",
+            "en": "The king of risotto rice: superfino, large grains over 6.4 mm long, firm kernels that absorb flavours well.",
+            "de": "Der König des Risottoreises: Superfino, große Körner über 6,4 mm, fest und gut aufnahmefähig."
+          }
+        },
+        "V-99-21": {
+          "c": [],
+          "d": {
+            "it": "Gnocchi di patate dalla consistenza soda e dal gusto delicato, facili e veloci da preparare.",
+            "en": "Potato gnocchi with a firm texture and delicate taste, quick and easy to cook.",
+            "de": "Kartoffelgnocchi mit fester Konsistenz und zartem Geschmack, schnell und einfach zubereitet."
+          }
+        },
+        "V-99-22": {
+          "c": [],
+          "d": {
+            "it": "Con il 45% di pistacchi, senza glutine, conservanti e coloranti: naturalmente verde, da spalmare o per farcire.",
+            "en": "With 45% pistachios, gluten-free, no preservatives or colourings: naturally green, to spread or fill.",
+            "de": "Mit 45 % Pistazien, glutenfrei, ohne Konservierungs- und Farbstoffe: natürlich grün, zum Streichen oder Füllen."
+          }
+        },
+        "V-99-23": {
+          "c": [],
+          "d": {
+            "it": "I biscotti toscani tagliati dal filoncino ancora caldo, con il 25% di mandorle intere: friabili e croccanti.",
+            "en": "The Tuscan biscuits sliced from the still-warm log, with 25% whole almonds: crumbly and crunchy.",
+            "de": "Die toskanischen Kekse, vom noch warmen Teigstrang geschnitten, mit 25 % ganzen Mandeln: mürbe und knusprig."
+          }
+        },
+        "V-99-24": {
+          "c": [
+            "DOP"
+          ],
+          "d": {
+            "it": "Il formaggio stagionato prodotto solo in quattro province dell'Emilia-Romagna, con gli stessi ingredienti e metodi di mille anni fa.",
+            "en": "The aged cheese made only in four provinces of Emilia-Romagna, with the same ingredients and methods as a thousand years ago.",
+            "de": "Der gereifte Käse, nur in vier Provinzen der Emilia-Romagna hergestellt, mit denselben Zutaten und Methoden wie vor tausend Jahren."
+          }
+        },
+        "V-99-25": {
+          "c": [
+            "DOP"
+          ],
+          "d": {
+            "it": "Prodotto solo nella provincia di Parma, il cui clima è essenziale per la stagionatura: carne rosso intenso in equilibrio con il grasso, fette soffici e saporite.",
+            "en": "Made only in the province of Parma, whose climate is essential for curing: deep red meat balanced with fat, soft and tasty slices.",
+            "de": "Nur in der Provinz Parma hergestellt, deren Klima für die Reifung entscheidend ist: tiefrotes Fleisch im Gleichgewicht mit Fett, zarte, würzige Scheiben."
+          }
+        },
+        "V-99-26": {
+          "c": [
+            "IGP",
+            "Biologico"
+          ],
+          "d": {
+            "it": "Da mosto d'uva cotto e aceto di vino biologici, senza aromi aggiunti: nero bruno brillante, agrodolce, con un sentore legnoso. Densità 1,084.",
+            "en": "From organic cooked grape must and wine vinegar, with no added flavourings: glossy dark brown, sweet and sour, with a woody note. Density 1.084.",
+            "de": "Aus biologischem gekochtem Traubenmost und Weinessig, ohne Aromazusatz: glänzend schwarzbraun, süßsauer, mit Holznote. Dichte 1,084."
+          }
+        },
+        "V-99-27": {
+          "c": [
+            "Biologico"
+          ],
+          "d": {
+            "it": "Estratto a freddo da Coratina, Ogliarola, Biancolilla, Cerasuola, Nocellara del Belice e Carolea. Verde chiaro con riflessi dorati.",
+            "en": "Cold extracted from Coratina, Ogliarola, Biancolilla, Cerasuola, Nocellara del Belice and Carolea. Light green with golden glints.",
+            "de": "Kalt extrahiert aus Coratina, Ogliarola, Biancolilla, Cerasuola, Nocellara del Belice und Carolea. Hellgrün mit goldenen Reflexen."
+          }
+        }
+      },
+      "fonti": [
+        "https://casarinaldi.com/la-nostra-azienda-casa-rinaldi/",
+        "https://casarinaldi.com/prodotti/",
+        "https://casarinaldi.com/contatti/",
+        "https://www.instagram.com/casarinaldi/"
+      ],
+      "gal": [
+        "gal-V-99-1",
+        "gal-V-99-2",
+        "gal-V-99-3",
+        "gal-V-99-4",
+        "gal-V-99-5",
+        "gal-V-99-6"
+      ]
     }
   ],
   "IMG": {
@@ -38746,6 +39244,41 @@ window.VETRINE = {
     "prod-V-98-16": "https://www.the-jas.com/wp-content/uploads/2025/12/PrecisoGinBottigliaEshop.jpg",
     "prod-V-98-17": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxNegroniEshop.jpg",
     "prod-V-98-18": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxMitoEshop.jpg",
-    "prod-V-98-19": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxGintonicEshop.jpg"
+    "prod-V-98-19": "https://www.the-jas.com/wp-content/uploads/2025/12/BoxGintonicEshop.jpg",
+    "logo-V-99": "https://casarinaldi.com/app/themes/casarinaldi/images/CR_logotipo-B-bianco-ALTA.png",
+    "gal-V-99-1": "https://casarinaldi.com/app/uploads/2022/08/Botti-scaled.jpg",
+    "gal-V-99-2": "https://casarinaldi.com/app/uploads/2022/08/Esterno-2.jpg",
+    "gal-V-99-3": "https://casarinaldi.com/app/uploads/2022/07/Rectangle-61-1.png",
+    "gal-V-99-4": "https://casarinaldi.com/app/uploads/2022/09/DUETTOIT-1072x1352.jpg",
+    "gal-V-99-5": "https://casarinaldi.com/app/uploads/2022/08/foto-x-anno-2010.jpg",
+    "gal-V-99-6": "https://casarinaldi.com/app/uploads/2022/08/30082022.jpg",
+    "prod-V-99-0": "https://casarinaldi.com/app/uploads/2022/08/001060888-Aceto-Tradizionale-Extra-Vecchio-CR-100ml_scatola.png",
+    "prod-V-99-1": "https://casarinaldi.com/app/uploads/2022/07/001060044-Aceto-Mosto-Sacro-IGP-CR-250ml_Eti-213.png",
+    "prod-V-99-2": "https://casarinaldi.com/app/uploads/2022/07/001060517-seconda.png",
+    "prod-V-99-3": "https://casarinaldi.com/app/uploads/2022/08/001060426-Crema-IGP-CR-250ml_Eti-1615.png",
+    "prod-V-99-4": "https://casarinaldi.com/app/uploads/2022/07/Perla-nera.png",
+    "prod-V-99-5": "https://casarinaldi.com/app/uploads/2022/08/001030056-Olio-Solo-Polpa-CR-500ml.png",
+    "prod-V-99-6": "https://casarinaldi.com/app/uploads/2022/07/001030102-Olio-Extra-Vergine-di-Oliva-CR-500ml.png",
+    "prod-V-99-7": "https://casarinaldi.com/app/uploads/2022/08/001030243-Cond-Alim-con-OO-e-Tartufo-bianco-CR-100mlx6_Eti-1896_Ast-1897_1-A_1.png",
+    "prod-V-99-8": "https://casarinaldi.com/app/uploads/2022/08/001080618-Coppia-CR-200ml.png",
+    "prod-V-99-9": "https://casarinaldi.com/app/uploads/2022/08/001080633-Aceto-Olio-CR_I-Classici-Set_2x250ml.png",
+    "prod-V-99-10": "https://casarinaldi.com/app/uploads/2022/07/Carpaccio-di-tartufo-nero-puro-tartufo.png",
+    "prod-V-99-11": "https://casarinaldi.com/app/uploads/2022/07/Tartufo-nero-macinato-puro-tartufo.png",
+    "prod-V-99-12": "https://casarinaldi.com/app/uploads/2022/07/Crema-al-tartufo-bianco.png",
+    "prod-V-99-13": "https://casarinaldi.com/app/uploads/2022/07/005240053-carciofi-alla-romana.png",
+    "prod-V-99-14": "https://casarinaldi.com/app/uploads/2022/07/Caponata-di-melanzane.png",
+    "prod-V-99-15": "https://casarinaldi.com/app/uploads/2022/07/014590016-Funghi-Porcini-Commerciale-CR-50gr.png",
+    "prod-V-99-16": "https://casarinaldi.com/app/uploads/2025/12/Senza-titolo-1-3.png",
+    "prod-V-99-17": "https://casarinaldi.com/app/uploads/2022/07/003980230.png",
+    "prod-V-99-18": "https://casarinaldi.com/app/uploads/2022/07/Acciughe-in-EVO.png",
+    "prod-V-99-19": "https://casarinaldi.com/app/uploads/2022/07/Bottarga.png",
+    "prod-V-99-20": "https://casarinaldi.com/app/uploads/2022/07/018670378-Riso-Carnaroli-CR-500g.png",
+    "prod-V-99-21": "https://casarinaldi.com/app/uploads/2022/07/Gnocchi-di-patate-CR-500grx12.png",
+    "prod-V-99-22": "https://casarinaldi.com/app/uploads/2025/09/003980070-Crema-Spalmabile-Pistacchio-45-CR-200gx5.png",
+    "prod-V-99-23": "https://casarinaldi.com/app/uploads/2024/09/cantucci.png",
+    "prod-V-99-24": "https://casarinaldi.com/app/uploads/2022/07/Parmigiano.png",
+    "prod-V-99-25": "https://casarinaldi.com/app/uploads/2022/08/006360703-Prosciutto-parma.png",
+    "prod-V-99-26": "https://casarinaldi.com/app/uploads/2022/07/001060588-Organic-ABM-igp-Bio-500ml.png",
+    "prod-V-99-27": "https://casarinaldi.com/app/uploads/2022/08/001031494-EVO-Biologico-Organic-CR-500ml.png"
   }
 };
