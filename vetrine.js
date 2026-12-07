@@ -36316,6 +36316,68 @@ window.VETRINE = {
         "gal-V-95-2",
         "gal-V-95-3"
       ]
+    },
+    {
+      "id": "V-96",
+      "n": "Olio D'Oria",
+      "cat": "olio",
+      "reg": "Puglia",
+      "city": "Corato (BA)",
+      "lat": 41.15,
+      "lng": 16.41,
+      "y": 1950,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Le radici dell'Azienda Agricola Domenico D'Oria risalgono agli anni Cinquanta, quando il padre di Domenico iniziò a coltivare gli uliveti di famiglia nel territorio di Corato, nel cuore della Puglia. L'azienda nasce ufficialmente nel 1999 e custodisce l'eredità di una famiglia che nell'olivo ha sempre visto un patrimonio di cultura e di appartenenza, non soltanto una coltura. La protagonista è la Coratina, una delle varietà più rappresentative della Puglia, da cui nasce un extravergine di grande personalità, intenso e ricco di profumi. Nel 2020 Domenico e la sua famiglia hanno fatto un passo in più: un marchio registrato, un'etichetta propria e l'iscrizione alla Camera di Commercio di Bari per vendere in Italia e all'estero. Già con la campagna 2021/2022 l'olio ha ottenuto il Bicchiere d'Oro al Milan International Olive Oil Award di Olio Officina, e da allora le bottiglie D'Oria sono arrivate sulle tavole di ristoranti rinomati e di famiglie in Italia e in diversi Paesi europei. Domenico è assaggiatore ufficiale di olio extravergine, iscritto all'elenco nazionale del MASAF e agli elenchi della Regione Puglia: per lui la qualità non è mai frutto del caso, ma di competenza e di rispetto per ogni fase della produzione.",
+        "en": "The roots of Azienda Agricola Domenico D'Oria go back to the 1950s, when Domenico's father began cultivating the family olive groves around Corato, in the heart of Apulia. The farm was officially founded in 1999, carrying forward the legacy of a family that has always seen the olive tree as a heritage of culture and belonging, not just a crop. The star is Coratina, one of Apulia's most distinctive olive varieties, which gives an extra virgin oil of great personality, intense and rich in aromas. In 2020 Domenico and his family took a further step: a registered trademark, their own label and registration with the Bari Chamber of Commerce to sell in Italy and abroad. As early as the 2021/2022 harvest the oil won the Gold Tasting Cup at the Milan International Olive Oil Award organised by Olio Officina, and since then D'Oria bottles have reached the tables of renowned restaurants and families in Italy and several European countries. Domenico is an official extra virgin olive oil taster, registered on the national list of the Italian Ministry of Agriculture (MASAF) and with the Apulia Region: for him quality is never a matter of chance, but of expertise and respect for every stage of production.",
+        "de": "Die Wurzeln der Azienda Agricola Domenico D'Oria reichen in die 1950er-Jahre zurück, als Domenicos Vater begann, die Olivenhaine der Familie rund um Corato im Herzen Apuliens zu bewirtschaften. Offiziell gegründet wurde der Betrieb 1999; er bewahrt das Erbe einer Familie, die im Olivenbaum immer ein Stück Kultur und Zugehörigkeit gesehen hat, nicht nur eine Kultur auf dem Feld. Im Mittelpunkt steht die Coratina, eine der bedeutendsten Olivensorten Apuliens, aus der ein natives Olivenöl extra von großer Persönlichkeit entsteht, intensiv und reich an Aromen. 2020 gingen Domenico und seine Familie einen Schritt weiter: eine eingetragene Marke, ein eigenes Etikett und die Eintragung bei der Handelskammer Bari, um in Italien und im Ausland zu verkaufen. Schon mit der Ernte 2021/2022 gewann das Öl den Goldenen Becher beim Milan International Olive Oil Award von Olio Officina, und seitdem stehen D'Oria-Flaschen auf den Tischen bekannter Restaurants und von Familien in Italien und mehreren europäischen Ländern. Domenico ist offizieller Verkoster für natives Olivenöl extra, eingetragen in der nationalen Liste des italienischen Landwirtschaftsministeriums (MASAF) und bei der Region Apulien: Qualität ist für ihn nie Zufall, sondern Ergebnis von Fachwissen und Respekt vor jedem Schritt der Herstellung."
+      },
+      "sub": [
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine Coratina",
+            "en": "Coratina extra virgin olive oil",
+            "de": "Natives Olivenöl extra Coratina"
+          }
+        }
+      ],
+      "p": [
+        [
+          "D'Oria, Olio extravergine di oliva Monocultivar Coratina",
+          "bag in box · 5 litri",
+          "evo"
+        ]
+      ],
+      "pd": {
+        "V-96-0": {
+          "c": [],
+          "d": {
+            "it": "Extravergine di categoria superiore da sole olive Coratina, ottenuto direttamente dalle olive e unicamente con procedimenti meccanici, estratto a freddo. Raccolta 2026/2027. Il bag in box da 5 litri protegge l'olio da luce e aria e, rispetto a dieci bottiglie da 500 ml, fa risparmiare 3,8 kg di vetro. Eventuali depositi sono residui vegetali naturali che non ne pregiudicano la qualità. Conservare in un luogo fresco e asciutto, lontano da luce e fonti di calore.",
+            "en": "Superior category extra virgin oil from Coratina olives only, obtained directly from the olives and solely by mechanical means, cold extracted. 2026/2027 harvest. The 5-litre bag in box shields the oil from light and air and, compared with ten 500 ml bottles, saves 3.8 kg of glass. Any deposits are natural plant residues that do not affect quality. Store in a cool, dry place away from light and heat.",
+            "de": "Natives Olivenöl extra der Spitzenkategorie, nur aus Coratina-Oliven, direkt aus den Oliven und ausschließlich durch mechanische Verfahren gewonnen, kalt extrahiert. Ernte 2026/2027. Die 5-Liter-Bag-in-Box schützt das Öl vor Licht und Luft und spart im Vergleich zu zehn 500-ml-Flaschen 3,8 kg Glas. Eventuelle Ablagerungen sind natürliche Pflanzenreste, die die Qualität nicht beeinträchtigen. Kühl und trocken, fern von Licht und Wärme lagern."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.instagram.com/oliodoria/",
+        "Storia e foto inviate da Domenico D'Oria il 7/12/2026"
+      ],
+      "gal": [
+        "gal-V-96-1",
+        "gal-V-96-2",
+        "gal-V-96-3",
+        "gal-V-96-4",
+        "gal-V-96-5",
+        "prod-V-96-1"
+      ]
     }
   ],
   "IMG": {
@@ -37991,6 +38053,14 @@ window.VETRINE = {
     "prod-V-95-15": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/antico-casale-cerasuolo.png",
     "prod-V-95-16": "https://www.tenutasantommaso.eu/wp-content/uploads/2026/03/antico-casale-pecorino.png",
     "prod-V-95-17": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/antico-casale-trebbiano.png",
-    "prod-V-95-18": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/box-mix-AC.png"
+    "prod-V-95-18": "https://www.tenutasantommaso.eu/wp-content/uploads/2020/11/box-mix-AC.png",
+    "logo-V-96": "img/v96-logo.png",
+    "prod-V-96-0": "img/v96-0.jpg",
+    "prod-V-96-1": "img/v96-1.jpg",
+    "gal-V-96-1": "img/v96-g1.jpg",
+    "gal-V-96-2": "img/v96-g2.jpg",
+    "gal-V-96-3": "img/v96-g3.jpg",
+    "gal-V-96-4": "img/v96-g4.jpg",
+    "gal-V-96-5": "img/v96-g5.jpg"
   }
 };
