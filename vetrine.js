@@ -36378,6 +36378,276 @@ window.VETRINE = {
         "gal-V-96-5",
         "prod-V-96-1"
       ]
+    },
+    {
+      "id": "V-97",
+      "n": "Forestaforte",
+      "cat": "olio",
+      "reg": "Puglia",
+      "city": "Gagliano del Capo (LE)",
+      "lat": 39.84,
+      "lng": 18.37,
+      "y": 1583,
+      "certs": [
+        "DOP",
+        "Biologico",
+        "SQNPI produzione integrata"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Forestaforte è il frantoio della famiglia Melcarne a Gagliano del Capo, nel Capo di Leuca, all'estremo sud del Salento. Il legame dei Melcarne con gli oliveti secolari di questa terra è documentato da atti notarili scritti in latino nel 1583, 1584 e 1587, che citano i poderi Murge, Rine e Chiusa condotti da Giovanni Antonio Melcarne e da suo figlio Scipione; il podere Murge compare di nuovo nel catasto onciario del 1741 ed è ancora oggi nella storia della famiglia. Nel Novecento arriva il primo frantoio a presse, poi sostituito da un impianto continuo di ultima generazione. Giovanni Melcarne, dottore agronomo, ha unito la tradizione olearia del padre e quella della madre, Paola Ciardo, anche lei figlia di frantoiani, e ha creato il marchio Forestaforte. Dal 2013 il frantoio raccoglie di notte le olive destinate alla DOP Terra d'Otranto: con le temperature più basse l'olio conserva meglio i suoi profumi. Quando la Xylella ha colpito il Salento, Forestaforte ha sostenuto fin dal primo giorno il lavoro dei ricercatori sulle varietà resistenti, Leccino e Favolosa. Tra i riconoscimenti ottenuti ci sono il Premio Biol, una menzione speciale al Sol d'Oro e la selezione Leone d'Oro.",
+        "en": "Forestaforte is the Melcarne family's olive mill in Gagliano del Capo, on the Cape of Leuca at the southern tip of Salento. The family's ties to the region's centuries-old olive groves are documented in notarial deeds written in Latin in 1583, 1584 and 1587, which name the Murge, Rine and Chiusa estates farmed by Giovanni Antonio Melcarne and his son Scipione; the Murge estate appears again in the 1741 land register and is still part of the family's story today. In the twentieth century came the first traditional press mill, later replaced by a state-of-the-art continuous system. Giovanni Melcarne, an agronomist, brought together the milling traditions of his father and of his mother, Paola Ciardo, herself from a family of millers, and created the Forestaforte brand. Since 2013 the mill has harvested the olives for its Terra d'Otranto PDO oil at night: at lower temperatures the oil keeps more of its aromas. When Xylella struck Salento, Forestaforte supported from day one the scientists' work on resistant varieties, Leccino and Favolosa. Its awards include the Biol Prize, a special mention at Sol d'Oro and the Leone d'Oro selection.",
+        "de": "Forestaforte ist die Ölmühle der Familie Melcarne in Gagliano del Capo, am Kap Leuca an der Südspitze des Salento. Die Verbindung der Familie mit den jahrhundertealten Olivenhainen ist durch lateinische Notariatsurkunden aus den Jahren 1583, 1584 und 1587 belegt, die die Güter Murge, Rine und Chiusa von Giovanni Antonio Melcarne und seinem Sohn Scipione nennen; das Gut Murge taucht 1741 erneut im Kataster auf und gehört bis heute zur Familiengeschichte. Im 20. Jahrhundert entstand die erste traditionelle Pressmühle, später ersetzt durch eine moderne kontinuierliche Anlage. Giovanni Melcarne, Agronom, verband die Mühlentradition seines Vaters mit der seiner Mutter Paola Ciardo, ebenfalls aus einer Müllerfamilie, und gründete die Marke Forestaforte. Seit 2013 werden die Oliven für das g.U.-Öl Terra d'Otranto nachts geerntet: Bei kühleren Temperaturen behält das Öl mehr von seinen Aromen. Als die Xylella den Salento traf, unterstützte Forestaforte vom ersten Tag an die Forschung zu resistenten Sorten, Leccino und Favolosa. Zu den Auszeichnungen zählen der Premio Biol, eine besondere Erwähnung beim Sol d'Oro und die Auswahl Leone d'Oro."
+      },
+      "sub": [
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Oli extravergini",
+            "en": "Extra virgin olive oils",
+            "de": "Native Olivenöle extra"
+          }
+        },
+        {
+          "k": "condimenti",
+          "cat": "olio",
+          "n": {
+            "it": "Condimenti",
+            "en": "Dressings",
+            "de": "Würzöle"
+          }
+        },
+        {
+          "k": "pate",
+          "cat": "conserve",
+          "n": {
+            "it": "Patè di olive",
+            "en": "Olive pâtés",
+            "de": "Olivenpasten"
+          }
+        },
+        {
+          "k": "ceramiche",
+          "cat": "olio",
+          "n": {
+            "it": "Ceramiche e oliere",
+            "en": "Ceramic bottles and cruets",
+            "de": "Keramikflaschen und Ölflaschen"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Ossessione, Olio extravergine di oliva DOP Terra d'Otranto",
+          "bottiglia 0,50 l · 3 l · lattina 100 ml",
+          "evo"
+        ],
+        [
+          "Attrazione, Olio extravergine di oliva biologico",
+          "bottiglia 0,50 l · 3 l · lattina 100 ml",
+          "evo"
+        ],
+        [
+          "Passione, Olio extravergine di oliva da agricoltura integrata",
+          "bottiglia 0,50 l · 3 l · lattina 100 ml",
+          "evo"
+        ],
+        [
+          "Terrapetre, Olio extravergine di oliva",
+          "bottiglia 0,50 l · bag in box 3 l · lattina 100 ml",
+          "evo"
+        ],
+        [
+          "Il Fuoco Invisibile, Olio extravergine di oliva",
+          "bottiglia 0,50 l, anche con il libro",
+          "evo"
+        ],
+        [
+          "Condimento olive e limoni",
+          "lattina 100 ml · bottiglia 250 ml",
+          "condimenti"
+        ],
+        [
+          "Condimento olive e peperoncini",
+          "lattina 100 ml · bottiglia 250 ml",
+          "condimenti"
+        ],
+        [
+          "Condimento olive e aglio",
+          "lattina 100 ml · bottiglia 250 ml",
+          "condimenti"
+        ],
+        [
+          "Condimento olive e arance",
+          "lattina 100 ml · bottiglia 250 ml",
+          "condimenti"
+        ],
+        [
+          "Patè di olive nere Leccino",
+          "vasetto 130 g",
+          "pate"
+        ],
+        [
+          "Patè di olive verdi Favolosa",
+          "vasetto 130 g",
+          "pate"
+        ],
+        [
+          "Bottiglie in ceramica dipinte, con olio extravergine",
+          "bottiglia in ceramica 0,50 l",
+          "ceramiche"
+        ],
+        [
+          "Oliera in vetro con collarino in acciaio inciso",
+          "250 ml · 500 ml",
+          "ceramiche"
+        ]
+      ],
+      "pd": {
+        "V-97-0": {
+          "c": [
+            "DOP"
+          ],
+          "pr": "0,50 l 18,00 € · 3 l 54,00 € · 100 ml 5,50 €",
+          "d": {
+            "it": "Della linea Emozioni. Extravergine DOP Terra d'Otranto da olive raccolte di notte, così arrivano fresche in frantoio e conservano i profumi. Il disciplinare prevede anche una stima delle olive prima della raccolta, a garanzia dell'origine. Fruttato medio-alto, piccante medio e amaro leggero, con una netta nota di pomodoro ed erbe. Campionato dalla Camera di Commercio di Lecce prima del certificato. Su pasta, insalate, pesce, carni, verdure, uova e antipasti.",
+            "en": "From the Emozioni line. Terra d'Otranto PDO extra virgin oil from olives harvested at night, so they reach the mill cool and keep their aromas. The PDO rules also require an estimate of the olives before harvest, guaranteeing their origin. Medium-high fruitiness, medium pungency and light bitterness, with a clear note of tomato and herbs. Sampled by the Lecce Chamber of Commerce before certification. For pasta, salads, fish, meat, vegetables, eggs and starters.",
+            "de": "Aus der Linie Emozioni. Natives Olivenöl extra g.U. Terra d'Otranto aus nachts geernteten Oliven, die so kühl in die Mühle kommen und ihre Aromen behalten. Die g.U.-Regeln sehen zudem eine Schätzung der Oliven vor der Ernte vor, als Herkunftsgarantie. Mittel bis kräftig fruchtig, mittlere Schärfe, leichte Bitterkeit, mit deutlicher Note von Tomate und Kräutern. Vor der Zertifizierung von der Handelskammer Lecce beprobt. Zu Pasta, Salaten, Fisch, Fleisch, Gemüse, Eiern und Vorspeisen."
+          }
+        },
+        "V-97-1": {
+          "c": [
+            "Biologico"
+          ],
+          "pr": "0,50 l 17,00 € · 3 l 51,00 € · 100 ml 5,00 €",
+          "d": {
+            "it": "Della linea Emozioni. Blend biologico di Coratina e Favolosa (FS17), raccolte al giusto grado di maturazione e molite entro poche ore; filiera tracciata e certificata. Fruttato medio-alto, amaro e piccante spiccati, sentori di mandorla amara, carciofo e pomodoro. Su carni, bruschette con pomodoro e origano, verdure amare, zuppe, formaggi stagionati e pesce azzurro alla griglia.",
+            "en": "From the Emozioni line. Organic blend of Coratina and Favolosa (FS17), picked at the right ripeness and milled within hours; traced and certified supply chain. Medium-high fruitiness, marked bitterness and pungency, hints of bitter almond, artichoke and tomato. For meat, bruschetta with tomato and oregano, bitter greens, soups, aged cheeses and grilled oily fish.",
+            "de": "Aus der Linie Emozioni. Bio-Blend aus Coratina und Favolosa (FS17), im richtigen Reifegrad geerntet und binnen weniger Stunden gemahlen; rückverfolgbare, zertifizierte Lieferkette. Mittel bis kräftig fruchtig, ausgeprägt bitter und scharf, Noten von Bittermandel, Artischocke und Tomate. Zu Fleisch, Bruschetta mit Tomate und Oregano, bitterem Gemüse, Suppen, gereiftem Käse und gegrilltem Blaufisch."
+          }
+        },
+        "V-97-2": {
+          "c": [
+            "SQNPI produzione integrata"
+          ],
+          "pr": "0,50 l 17,50 € · 3 l 52,50 € · 100 ml 5,30 €",
+          "d": {
+            "it": "Della linea Emozioni. 100% Favolosa (FS17), raccolta di notte nei primi giorni di ottobre e molita in poche ore. Fruttato medio-leggero, amaro e piccante leggeri, note di pomodoro e di erba appena tagliata. Filiera certificata dal Sistema di Qualità Nazionale Produzione Integrata (SQNPI). Su pesce, insalata verde, zucchine, formaggi freschi, maionese e salse delicate, anche nei dolci.",
+            "en": "From the Emozioni line. 100% Favolosa (FS17), harvested at night in early October and milled within hours. Medium-light fruitiness, light bitterness and pungency, notes of tomato and freshly cut grass. Supply chain certified under the Italian National Integrated Production Quality System (SQNPI). For fish, green salad, courgettes, fresh cheeses, mayonnaise and delicate sauces, and in desserts.",
+            "de": "Aus der Linie Emozioni. 100 % Favolosa (FS17), Anfang Oktober nachts geerntet und binnen weniger Stunden gemahlen. Mild bis mittel fruchtig, leicht bitter und scharf, Noten von Tomate und frisch gemähtem Gras. Lieferkette zertifiziert nach dem italienischen System für integrierte Produktion (SQNPI). Zu Fisch, grünem Salat, Zucchini, Frischkäse, Mayonnaise und feinen Saucen, auch für Desserts."
+          }
+        },
+        "V-97-3": {
+          "c": [],
+          "pr": "0,50 l 13,50 € · bag in box 3 l 40,50 € · 100 ml 4,40 €",
+          "d": {
+            "it": "L'olio di tutti i giorni: un olivaggio di più varietà a diversi gradi di maturazione, raccolte tra ottobre e novembre e molite entro poche ore. Note fresche e vegetali. Filtrato dopo la molitura e assaggiato in azienda prima di andare in commercio. Va bene su tutto.",
+            "en": "The everyday oil: a blend of several varieties at different stages of ripeness, harvested between October and November and milled within hours. Fresh, green notes. Filtered after milling and tasted in-house before release. Good on everything.",
+            "de": "Das Öl für jeden Tag: eine Mischung mehrerer Sorten in unterschiedlichen Reifegraden, zwischen Oktober und November geerntet und binnen weniger Stunden gemahlen. Frische, grüne Noten. Nach dem Mahlen gefiltert und vor dem Verkauf im Betrieb verkostet. Passt zu allem."
+          }
+        },
+        "V-97-4": {
+          "c": [],
+          "pr": "bottiglia e libro 36,00 €",
+          "d": {
+            "it": "Un cuvée di Leccino e Favolosa, le varietà che hanno resistito alla Xylella, con la Coratina. Nasce dall'amicizia tra Giovanni Melcarne e lo scrittore Daniele Rielli, autore del libro Il fuoco invisibile sulla Xylella nel Salento, finalista al Premio Strega 2024. Disponibile in coppia con il libro.",
+            "en": "A cuvée of Leccino and Favolosa, the varieties that withstood Xylella, with Coratina. It comes from the friendship between Giovanni Melcarne and writer Daniele Rielli, author of Il fuoco invisibile, a book on Xylella in Salento shortlisted for the 2024 Strega Prize. Available paired with the book.",
+            "de": "Eine Cuvée aus Leccino und Favolosa, den Sorten, die der Xylella standgehalten haben, mit Coratina. Sie entstand aus der Freundschaft zwischen Giovanni Melcarne und dem Schriftsteller Daniele Rielli, Autor von Il fuoco invisibile über die Xylella im Salento, Finalist beim Premio Strega 2024. Erhältlich zusammen mit dem Buch."
+          }
+        },
+        "V-97-5": {
+          "c": [],
+          "pr": "100 ml 5,50 € · 250 ml 12,00 €",
+          "d": {
+            "it": "Olive e limoni interi di prima scelta lavorati insieme in frantoio. Per insalate, carni bianche e pesce; nei dolci dà profumo di limone e può sostituire il burro.",
+            "en": "Olives and whole first-choice lemons milled together. For salads, white meat and fish; in baking it adds lemon aroma and can replace butter.",
+            "de": "Oliven und ganze Zitronen erster Wahl, gemeinsam gemahlen. Für Salate, helles Fleisch und Fisch; beim Backen gibt es Zitronenaroma und kann Butter ersetzen."
+          }
+        },
+        "V-97-6": {
+          "c": [],
+          "pr": "100 ml 5,50 € · 250 ml 12,00 €",
+          "d": {
+            "it": "Olive molite con peperoncini freschi interi. Su pesce, pasta, pizza e bruschetta.",
+            "en": "Olives milled with whole fresh chillies. For fish, pasta, pizza and bruschetta.",
+            "de": "Oliven, mit ganzen frischen Chilischoten gemahlen. Zu Fisch, Pasta, Pizza und Bruschetta."
+          }
+        },
+        "V-97-7": {
+          "c": [],
+          "pr": "100 ml 5,50 € · 250 ml 12,00 €",
+          "d": {
+            "it": "Olive e spicchi d'aglio di prima scelta spremuti insieme. Per bruschette, sughi e verdure stufate; perfetto per aglio, olio e peperoncino.",
+            "en": "Olives and first-choice garlic cloves pressed together. For bruschetta, sauces and braised vegetables; perfect for spaghetti aglio, olio e peperoncino.",
+            "de": "Oliven und Knoblauchzehen erster Wahl, gemeinsam gepresst. Für Bruschetta, Saucen und geschmortes Gemüse; ideal für Spaghetti aglio, olio e peperoncino."
+          }
+        },
+        "V-97-8": {
+          "c": [],
+          "pr": "100 ml 5,50 € · 250 ml 12,00 €",
+          "d": {
+            "it": "Olive e arance intere spremute insieme. Per insalate, carni rosse e pesce, ottimo per marinare tonno fresco e gamberi; nei dolci dà profumo d'arancia.",
+            "en": "Olives and whole oranges pressed together. For salads, red meat and fish, excellent for marinating fresh tuna and prawns; adds orange aroma to desserts.",
+            "de": "Oliven und ganze Orangen, gemeinsam gepresst. Für Salate, rotes Fleisch und Fisch, hervorragend zum Marinieren von frischem Thunfisch und Garnelen; gibt Desserts Orangenaroma."
+          }
+        },
+        "V-97-9": {
+          "c": [],
+          "pr": "5,00 €",
+          "d": {
+            "it": "Olive nere Leccino (94%), olio extravergine di oliva italiano, sale e acido citrico. Da spalmare sul pane o per condire la pasta.",
+            "en": "Black Leccino olives (94%), Italian extra virgin olive oil, salt and citric acid. Spread on bread or toss with pasta.",
+            "de": "Schwarze Leccino-Oliven (94 %), italienisches natives Olivenöl extra, Salz und Zitronensäure. Aufs Brot oder zur Pasta."
+          }
+        },
+        "V-97-10": {
+          "c": [],
+          "pr": "5,00 €",
+          "d": {
+            "it": "Olive verdi Favolosa FS17 (94%), olio extravergine di oliva italiano, sale e acido citrico. Da spalmare sul pane o per condire la pasta.",
+            "en": "Green Favolosa FS17 olives (94%), Italian extra virgin olive oil, salt and citric acid. Spread on bread or toss with pasta.",
+            "de": "Grüne Favolosa-FS17-Oliven (94 %), italienisches natives Olivenöl extra, Salz und Zitronensäure. Aufs Brot oder zur Pasta."
+          }
+        },
+        "V-97-11": {
+          "c": [],
+          "pr": "45,00 €",
+          "d": {
+            "it": "Bottiglie in ceramica decorate con i simboli della campagna salentina: ulivo, cappero, cicoria, cipolla e lampascione. Contengono un extravergine 100% italiano dal fruttato medio, con amaro e piccante e sentori di erba fresca, mela acerba, mandorla e rosmarino.",
+            "en": "Ceramic bottles decorated with symbols of the Salento countryside: olive tree, caper, chicory, onion and wild hyacinth bulb. They hold a 100% Italian extra virgin oil with medium fruitiness, bitterness and pungency and hints of fresh grass, green apple, almond and rosemary.",
+            "de": "Keramikflaschen mit Motiven der salentinischen Landschaft: Olivenbaum, Kaper, Zichorie, Zwiebel und Lampascione. Sie enthalten ein 100 % italienisches natives Olivenöl extra, mittel fruchtig, bitter und scharf, mit Noten von frischem Gras, grünem Apfel, Mandel und Rosmarin."
+          }
+        },
+        "V-97-12": {
+          "c": [],
+          "pr": "250 ml 12,80 € · 500 ml 13,90 €",
+          "d": {
+            "it": "Oliera in vetro con il marchio Forestaforte e un collarino in acciaio inox inciso al laser con il nome dell'olio: Passione, Ossessione, Attrazione, Terrapetre o Forestaforte. Con astuccio regalo.",
+            "en": "Glass cruet with the Forestaforte mark and a laser-engraved stainless steel collar naming the oil: Passione, Ossessione, Attrazione, Terrapetre or Forestaforte. Comes with a gift box.",
+            "de": "Ölflasche aus Glas mit dem Forestaforte-Logo und einem lasergravierten Edelstahlring mit dem Namen des Öls: Passione, Ossessione, Attrazione, Terrapetre oder Forestaforte. Mit Geschenketui."
+          }
+        }
+      },
+      "fonti": [
+        "https://forestaforte.com/",
+        "https://forestaforte.com/storia-frantoio-olive-melcarne/",
+        "https://forestaforte.com/premi-frantoio-antico-melcarne/",
+        "https://www.instagram.com/forestaforte/"
+      ],
+      "gal": [
+        "gal-V-97-1",
+        "gal-V-97-2",
+        "gal-V-97-3",
+        "gal-V-97-4",
+        "gal-V-97-5"
+      ]
     }
   ],
   "IMG": {
@@ -38061,6 +38331,25 @@ window.VETRINE = {
     "gal-V-96-2": "img/v96-g2.jpg",
     "gal-V-96-3": "img/v96-g3.jpg",
     "gal-V-96-4": "img/v96-g4.jpg",
-    "gal-V-96-5": "img/v96-g5.jpg"
+    "gal-V-96-5": "img/v96-g5.jpg",
+    "logo-V-97": "https://forestaforte.com/wp-content/uploads/2019/07/cropped-forestaforte_logo03-4.png",
+    "gal-V-97-1": "https://forestaforte.com/wp-content/uploads/2019/07/raccoltanotturna1.jpg",
+    "gal-V-97-2": "https://forestaforte.com/wp-content/uploads/2019/07/ff_img05.jpg",
+    "gal-V-97-3": "https://forestaforte.com/wp-content/uploads/2019/09/slide_diurna9701.jpg",
+    "gal-V-97-4": "https://forestaforte.com/wp-content/uploads/2019/09/slide_ffdop.jpg",
+    "gal-V-97-5": "https://forestaforte.com/wp-content/uploads/2019/09/slide_arom01.jpg",
+    "prod-V-97-0": "https://forestaforte.com/wp-content/uploads/2026/11/OSSESSIONE-0.50-L.jpeg",
+    "prod-V-97-1": "https://forestaforte.com/wp-content/uploads/2019/04/ATTRAZIONE-0.50L.jpeg",
+    "prod-V-97-2": "https://forestaforte.com/wp-content/uploads/2026/11/PASSIONE0.50L.jpeg",
+    "prod-V-97-3": "https://forestaforte.com/wp-content/uploads/2022/11/ffet_terrapetre-1.jpg",
+    "prod-V-97-4": "https://forestaforte.com/wp-content/uploads/2025/05/ffet_fuocoinvisibile03.jpg",
+    "prod-V-97-5": "https://forestaforte.com/wp-content/uploads/2020/07/ff_latta100arom_limone02.jpg",
+    "prod-V-97-6": "https://forestaforte.com/wp-content/uploads/2020/07/ff_latta100arom_peperoncini02.jpg",
+    "prod-V-97-7": "https://forestaforte.com/wp-content/uploads/2020/07/ff_latta100arom_aglio02.jpg",
+    "prod-V-97-8": "https://forestaforte.com/wp-content/uploads/2020/07/ff_latta100arom_arance02.jpg",
+    "prod-V-97-9": "https://forestaforte.com/wp-content/uploads/2026/02/ff_pate02-1.jpg",
+    "prod-V-97-10": "https://forestaforte.com/wp-content/uploads/2024/12/ff_pate01.jpg",
+    "prod-V-97-11": "https://forestaforte.com/wp-content/uploads/2021/03/ffet_ceramiche_ulivo02.jpg",
+    "prod-V-97-12": "https://forestaforte.com/wp-content/uploads/2026/11/500mloliera.jpeg"
   }
 };
