@@ -21,9 +21,14 @@ window.VETRINE = {
       "lat": 44.894,
       "lng": 9.054,
       "y": null,
-      "certs": ["IGT"],
+      "certs": [
+        "IGT"
+      ],
       "exp": [],
-      "lg": ["it", "en"],
+      "lg": [
+        "it",
+        "en"
+      ],
       "moq": null,
       "d": {
         "it": "A ottocento metri dal centro di Salice Terme, dove la pianura lombarda comincia a salire verso l'Appennino, Casa Garello è un borgo agricolo del Settecento diventato azienda agricola, cantina e agriturismo. In vigna e in cantina lavorano in due: Pasquale Manganaro, perito agrario e titolare, e il figlio Federico, enologo. La famiglia segue di persona anche la cucina e vende il proprio vino direttamente, dal produttore al cliente, senza passaggi in mezzo. Sono i rossi a raccontare meglio queste colline dell'Oltrepò Pavese: il Pinot Nero Bosco delle Gazze, la Barbera e il Sabbione, affinato in rovere, tutti Provincia di Pavia IGT. Chi vuole farsi un'idea completa della cantina trova il box degustazione: sei bottiglie, tra rossi e bianchi.",
@@ -31,18 +36,85 @@ window.VETRINE = {
         "de": "Landwirtschaftsbetrieb, Weingut und Agriturismo in den Hügeln von Salice Terme im Oltrepò Pavese. Die Familie betreut Weinberg, Keller und Küche selbst und verkauft ihren Wein direkt vom Erzeuger an den Kunden. Im Sortiment: Rotweine Provincia di Pavia IGT, darunter Pinot Nero, Barbera und ein im Eichenfass gereifter Rotwein."
       },
       "p": [
-        ["Bosco delle Gazze, Pinot Nero Provincia di Pavia IGT", "cartone da 6 bottiglie"],
-        ["Barbera Provincia di Pavia IGT", "cartone da 6 bottiglie"],
-        ["Sabbione, Rosso affinato in rovere Provincia di Pavia IGT", "cartone da 6 bottiglie"],
-        ["Box degustazione", "cartone da 6 bottiglie miste"]
+        [
+          "Bosco delle Gazze, Pinot Nero Provincia di Pavia IGT",
+          "cartone da 6 bottiglie"
+        ],
+        [
+          "Barbera Provincia di Pavia IGT",
+          "cartone da 6 bottiglie"
+        ],
+        [
+          "Sabbione, Rosso affinato in rovere Provincia di Pavia IGT",
+          "cartone da 6 bottiglie"
+        ],
+        [
+          "Box degustazione",
+          "cartone da 6 bottiglie miste"
+        ]
       ],
       "pd": {
-        "V-01-0": {"c": ["IGT"], "d": {"it": "Pinot Nero, Provincia di Pavia IGT.", "en": "Pinot Nero, Provincia di Pavia IGT.", "de": "Pinot Nero, Provincia di Pavia IGT."}, "a": {"it": "", "en": "", "de": ""}},
-        "V-01-1": {"c": ["IGT"], "d": {"it": "Barbera, Provincia di Pavia IGT.", "en": "Barbera, Provincia di Pavia IGT.", "de": "Barbera, Provincia di Pavia IGT."}, "a": {"it": "", "en": "", "de": ""}},
-        "V-01-2": {"c": ["IGT"], "d": {"it": "Vino rosso affinato in rovere, Provincia di Pavia IGT.", "en": "Oak-aged red wine, Provincia di Pavia IGT.", "de": "Im Eichenfass gereifter Rotwein, Provincia di Pavia IGT."}, "a": {"it": "", "en": "", "de": ""}},
-        "V-01-3": {"d": {"it": "Selezione di 6 bottiglie della cantina, tra rossi e bianchi.", "en": "A selection of 6 bottles from the winery, reds and whites.", "de": "Auswahl von 6 Flaschen des Weinguts, Rot- und Weißweine."}, "a": {"it": "", "en": "", "de": ""}}
+        "V-01-0": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Pinot Nero, Provincia di Pavia IGT.",
+            "en": "Pinot Nero, Provincia di Pavia IGT.",
+            "de": "Pinot Nero, Provincia di Pavia IGT."
+          },
+          "a": {
+            "it": "",
+            "en": "",
+            "de": ""
+          }
+        },
+        "V-01-1": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Barbera, Provincia di Pavia IGT.",
+            "en": "Barbera, Provincia di Pavia IGT.",
+            "de": "Barbera, Provincia di Pavia IGT."
+          },
+          "a": {
+            "it": "",
+            "en": "",
+            "de": ""
+          }
+        },
+        "V-01-2": {
+          "c": [
+            "IGT"
+          ],
+          "d": {
+            "it": "Vino rosso affinato in rovere, Provincia di Pavia IGT.",
+            "en": "Oak-aged red wine, Provincia di Pavia IGT.",
+            "de": "Im Eichenfass gereifter Rotwein, Provincia di Pavia IGT."
+          },
+          "a": {
+            "it": "",
+            "en": "",
+            "de": ""
+          }
+        },
+        "V-01-3": {
+          "d": {
+            "it": "Selezione di 6 bottiglie della cantina, tra rossi e bianchi.",
+            "en": "A selection of 6 bottles from the winery, reds and whites.",
+            "de": "Auswahl von 6 Flaschen des Weinguts, Rot- und Weißweine."
+          },
+          "a": {
+            "it": "",
+            "en": "",
+            "de": ""
+          }
+        }
       },
-      "fonti": ["https://www.agricolacasagarello.it/bere-in-oltrepo-pavese/"]
+      "fonti": [
+        "https://www.agricolacasagarello.it/bere-in-oltrepo-pavese/"
+      ]
     },
     {
       "id": "V-02",
@@ -33374,6 +33446,11 @@ window.VETRINE = {
           "barolo"
         ],
         [
+          "Barolo Rocche Moriondino DOCG",
+          "bottiglia",
+          "barolo"
+        ],
+        [
           "Barolo DOCG",
           "bottiglia",
           "barolo"
@@ -33415,6 +33492,21 @@ window.VETRINE = {
             "DOCG"
           ],
           "d": {
+            "it": "Un Barolo dalle vigne della MGA Moriondino, in posizione speculare alle Rocche di Castiglione, al confine con la Bussia di Monforte d'Alba. A distinguerlo sono i suoli, piuttosto evoluti, nati da Marne di Sant'Agata sabbiose, che danno al vino colore e struttura. Il Moriondino è una delle espressioni più complete, godibili e longeve di questo tipo di suoli e di esposizione.",
+            "en": "A Barolo from the vineyards of the Moriondino MGA, mirroring the Rocche di Castiglione across the valley, on the border with the Bussia of Monforte d'Alba. What sets it apart is the soil: fairly evolved, formed from sandy Sant'Agata marls, which give the wine colour and structure. Moriondino is one of the most complete, enjoyable and long-lived expressions of this kind of soil and exposure.",
+            "de": "Ein Barolo aus den Weinbergen der MGA Moriondino, spiegelbildlich zu den Rocche di Castiglione gelegen, an der Grenze zur Bussia von Monforte d'Alba. Was ihn auszeichnet, sind die recht entwickelten Böden aus sandigen Sant'Agata-Mergeln, die dem Wein Farbe und Struktur verleihen. Der Moriondino ist einer der vollständigsten, zugänglichsten und langlebigsten Ausdrücke dieser Böden und dieser Exposition."
+          },
+          "a": {
+            "it": "Con arrosti e carni rosse, selvaggina, brasato, piatti al tartufo e formaggi stagionati.",
+            "en": "With roasts and red meat, game, braised beef, truffle dishes and aged cheeses.",
+            "de": "Zu Braten und rotem Fleisch, Wild, Schmorbraten, Trüffelgerichten und gereiftem Käse."
+          }
+        },
+        "V-82-2": {
+          "c": [
+            "DOCG"
+          ],
+          "d": {
             "it": "Il Barolo che esprime al meglio la tradizione delle Langhe e conquista con l'armonia dei profumi, la raffinatezza e l'eleganza più che con la potenza. Nebbiolo in purezza, vinificazione tradizionale in acciaio e 38 mesi di affinamento, di cui 18 in grandi botti di rovere di Slavonia. Rubino con riflessi granati; al naso prugna, rosa appassita, eucalipto e note erbacee; in bocca tannini dolci e persistenti e note fruttate. Piacevole da giovane, dà il meglio dopo qualche anno in bottiglia.",
             "en": "The Barolo that best expresses the tradition of the Langhe, winning over with harmony of aroma, refinement and elegance rather than power. Pure Nebbiolo, traditional fermentation in steel and 38 months of ageing, 18 of them in large Slavonian oak casks. Ruby with garnet glints; plum, dried rose, eucalyptus and herbal notes on the nose; sweet, persistent tannins and fruity notes on the palate. Pleasant when young, at its best after a few years in bottle.",
             "de": "Der Barolo, der die Tradition der Langhe am besten zeigt und mehr durch harmonische Düfte, Feinheit und Eleganz als durch Kraft überzeugt. Reiner Nebbiolo, traditionelle Vinifizierung im Stahltank und 38 Monate Ausbau, davon 18 in großen Fässern aus slawonischer Eiche. Rubinrot mit granatroten Reflexen; in der Nase Pflaume, welke Rose, Eukalyptus und Kräuternoten; am Gaumen süße, anhaltende Tannine und Fruchtnoten. Jung schon angenehm, am besten nach einigen Jahren Flaschenreife."
@@ -33425,7 +33517,7 @@ window.VETRINE = {
             "de": "Zu Braten und rotem Fleisch, Wild, Schmorbraten, Trüffelgerichten und gereiftem Käse."
           }
         },
-        "V-82-2": {
+        "V-82-3": {
           "c": [
             "DOC"
           ],
@@ -33440,7 +33532,7 @@ window.VETRINE = {
             "de": "Zum ganzen Essen, besonders zu Gegrilltem, Braten und Käse."
           }
         },
-        "V-82-3": {
+        "V-82-4": {
           "c": [
             "DOC"
           ],
@@ -33455,7 +33547,7 @@ window.VETRINE = {
             "de": "Zum ganzen Essen, von traditionellen Gerichten bis zu würzigeren, exotischen Küchen."
           }
         },
-        "V-82-4": {
+        "V-82-5": {
           "c": [],
           "d": {
             "it": "Il rosso della casa per il piacere di ogni giorno: giovane, fresco e di immediata piacevolezza, da uve aziendali, vinificato in acciaio e affinato qualche mese in bottiglia. Rubino di media intensità; al naso ciliegia, un tocco di pepe bianco e note di viola; in bocca succoso, asciutto, con tannini setosi e una gradazione moderata che lo rende ancora più beverino.",
@@ -39020,10 +39112,7 @@ window.VETRINE = {
     "prod-V-81-32": "https://www.lagallinara.it/templates/yootheme/cache/9c/olio_di_oliva-9c13ed14.jpeg",
     "logo-V-82": "https://labriacca.it/wp-content/uploads/2021/11/logo-la-briacca-rotondo-500.png",
     "prod-V-82-0": "https://labriacca.it/wp-content/uploads/2021/11/Barolo-Rocche-Castiglione.jpg",
-    "prod-V-82-1": "https://labriacca.it/wp-content/uploads/2021/11/Barolo.jpg",
-    "prod-V-82-2": "https://labriacca.it/wp-content/uploads/2021/11/Langhe-Nebbiolo.jpg",
-    "prod-V-82-3": "https://labriacca.it/wp-content/uploads/2021/11/Barbera-Alba.jpg",
-    "prod-V-82-4": "https://labriacca.it/wp-content/uploads/2021/11/Briacca-1.jpg",
+    "prod-V-82-1": "img/v82-1.jpg",
     "logo-V-83": "img/v83-logo.jpg",
     "prod-V-83-0": "img/v83-prod-1.jpg",
     "prod-V-83-1": "img/v83-prod-2.jpg",
@@ -39279,6 +39368,10 @@ window.VETRINE = {
     "prod-V-99-24": "https://casarinaldi.com/app/uploads/2022/07/Parmigiano.png",
     "prod-V-99-25": "https://casarinaldi.com/app/uploads/2022/08/006360703-Prosciutto-parma.png",
     "prod-V-99-26": "https://casarinaldi.com/app/uploads/2022/07/001060588-Organic-ABM-igp-Bio-500ml.png",
-    "prod-V-99-27": "https://casarinaldi.com/app/uploads/2022/08/001031494-EVO-Biologico-Organic-CR-500ml.png"
+    "prod-V-99-27": "https://casarinaldi.com/app/uploads/2022/08/001031494-EVO-Biologico-Organic-CR-500ml.png",
+    "prod-V-82-5": "https://labriacca.it/wp-content/uploads/2021/11/Briacca-1.jpg",
+    "prod-V-82-4": "https://labriacca.it/wp-content/uploads/2021/11/Barbera-Alba.jpg",
+    "prod-V-82-3": "https://labriacca.it/wp-content/uploads/2021/11/Langhe-Nebbiolo.jpg",
+    "prod-V-82-2": "https://labriacca.it/wp-content/uploads/2021/11/Barolo.jpg"
   }
 };
