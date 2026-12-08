@@ -37609,6 +37609,78 @@ window.VETRINE = {
         "gal-V-99-5",
         "gal-V-99-6"
       ]
+    },
+    {
+      "id": "V-100",
+      "n": "Terre di Chiana",
+      "cat": "olio",
+      "reg": "Toscana",
+      "city": "Monte San Savino (AR)",
+      "lat": 43.331,
+      "lng": 11.728,
+      "y": 1855,
+      "certs": [
+        "Biologico",
+        "Toscano IGP",
+        "Oro IOOC 2025"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Terre di Chiana è un'azienda agricola di Monte San Savino, nella Valdichiana aretina, che dal 1855 unisce due eccellenze della campagna toscana: l'olivo e la Chianina. Gli oliveti secolari dell'azienda sono composti dalle principali cultivar toscane, Frantoio, Leccino, Leccio del Corno, Moraiolo, Correggiolo e Pendolino, e negli ultimi anni sono stati oggetto di un ambizioso piano di recupero, affiancato da nuovi impianti realizzati nel rispetto dell'ambiente e della biodiversità. Le olive, coltivate in biologico in Valdichiana, vengono raccolte al giusto grado di maturazione e frante a freddo entro poche ore presso il Frantoio del Pasqua; l'olio viene filtrato subito e conservato in serbatoi refrigerati in atmosfera inerte. Il risultato è un extravergine Biologico Toscano IGP che ha vinto la medaglia d'oro all'International Olive Oil Contest 2025 e che anche con l'ultima annata ha ottenuto la certificazione Toscano IGP con un punteggio IQO di 91/100. Accanto agli olivi, l'azienda alleva la Chianina, la razza bovina simbolo della valle, e custodisce il paesaggio delle case leopoldine e dei gelsi piantati ai tempi del Granduca Pietro Leopoldo, memoria di una tradizione contadina che Terre di Chiana continua a curare.",
+        "en": "Terre di Chiana is a farm in Monte San Savino, in the Valdichiana area near Arezzo, which since 1855 has brought together two treasures of the Tuscan countryside: the olive tree and the Chianina breed. Its centuries-old olive groves are made up of the main Tuscan cultivars, Frantoio, Leccino, Leccio del Corno, Moraiolo, Correggiolo and Pendolino, and in recent years they have undergone an ambitious recovery plan, alongside new plantings designed to respect the environment and biodiversity. The olives, organically grown in Valdichiana, are picked at the right stage of ripeness and cold pressed within a few hours at Frantoio del Pasqua; the oil is filtered straight away and stored in refrigerated tanks under inert atmosphere. The result is an organic Toscano IGP extra virgin olive oil that won a gold medal at the International Olive Oil Contest 2025 and, with the latest harvest too, obtained Toscano IGP certification with an IQO score of 91/100. Alongside the olive trees, the farm raises Chianina cattle, the breed that symbolises the valley, and looks after a landscape of Leopoldine farmhouses and mulberry trees planted in the days of Grand Duke Pietro Leopoldo, the memory of a farming tradition that Terre di Chiana continues to care for.",
+        "de": "Terre di Chiana ist ein landwirtschaftlicher Betrieb in Monte San Savino im Valdichiana bei Arezzo, der seit 1855 zwei Schätze der toskanischen Landschaft vereint: den Olivenbaum und das Chianina-Rind. Die jahrhundertealten Olivenhaine bestehen aus den wichtigsten toskanischen Sorten, Frantoio, Leccino, Leccio del Corno, Moraiolo, Correggiolo und Pendolino, und wurden in den letzten Jahren in einem ehrgeizigen Plan wiederhergestellt, ergänzt durch neue Pflanzungen im Einklang mit Umwelt und Artenvielfalt. Die biologisch angebauten Oliven aus dem Valdichiana werden im richtigen Reifegrad geerntet und innerhalb weniger Stunden im Frantoio del Pasqua kalt gepresst; das Öl wird sofort gefiltert und in gekühlten Tanks unter Schutzatmosphäre gelagert. Das Ergebnis ist ein biologisches natives Olivenöl extra Toscano IGP, das beim International Olive Oil Contest 2025 eine Goldmedaille gewann und auch mit der jüngsten Ernte die Zertifizierung Toscano IGP mit einer IQO-Bewertung von 91/100 erhielt. Neben den Olivenbäumen züchtet der Betrieb Chianina-Rinder, die Symbolrasse des Tals, und pflegt eine Landschaft aus leopoldinischen Bauernhäusern und Maulbeerbäumen aus der Zeit des Großherzogs Pietro Leopoldo, Erinnerung an eine bäuerliche Tradition, die Terre di Chiana weiter bewahrt."
+      },
+      "sub": [
+        {
+          "k": "evo",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine Toscano IGP",
+            "en": "Toscano IGP extra virgin olive oil",
+            "de": "Natives Olivenöl extra Toscano IGP"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Terre di Chiana, Olio extravergine di oliva Biologico Toscano IGP",
+          "bottiglia · 500 ml",
+          "evo"
+        ]
+      ],
+      "pd": {
+        "V-100-0": {
+          "c": [
+            "Biologico",
+            "Toscano IGP",
+            "Oro IOOC 2025"
+          ],
+          "d": {
+            "it": "Extravergine biologico Toscano IGP da un blend delle cultivar toscane, raccolto al giusto grado di maturazione e franto a freddo entro poche ore. Verde intenso con riflessi dorati, bassa acidità e ricco di polifenoli. Al naso profumi verdi di erba appena tagliata, mandorla fresca e foglia d'olivo; in bocca vivace ma equilibrato, si apre morbido e lascia spazio a un amaro fine e a un piccante che pulisce il palato. Medaglia d'oro all'International Olive Oil Contest 2025; punteggio IQO 91/100 sull'ultima annata.",
+            "en": "Organic Toscano IGP extra virgin olive oil from a blend of Tuscan cultivars, picked at the right ripeness and cold pressed within a few hours. Deep green with golden glints, low acidity and rich in polyphenols. Green aromas of freshly cut grass, fresh almond and olive leaf on the nose; lively yet balanced on the palate, opening soft and giving way to a fine bitterness and a pungency that cleanses the palate. Gold medal at the International Olive Oil Contest 2025; IQO score of 91/100 for the latest harvest.",
+            "de": "Biologisches natives Olivenöl extra Toscano IGP aus einer Cuvée toskanischer Sorten, im richtigen Reifegrad geerntet und innerhalb weniger Stunden kalt gepresst. Intensives Grün mit goldenen Reflexen, niedrige Säure und reich an Polyphenolen. In der Nase grüne Düfte von frisch gemähtem Gras, frischer Mandel und Olivenblatt; am Gaumen lebhaft und ausgewogen, weich im Auftakt, dann feine Bitterkeit und eine Schärfe, die den Gaumen reinigt. Goldmedaille beim International Olive Oil Contest 2025; IQO-Bewertung 91/100 für die jüngste Ernte."
+          },
+          "a": {
+            "it": "Esalta la bruschetta, si sposa con le zuppe rustiche e dà forza alle verdure grigliate.",
+            "en": "Brings out the best in bruschetta, pairs with rustic soups and gives character to grilled vegetables.",
+            "de": "Ideal zu Bruschetta, passt zu rustikalen Suppen und gibt gegrilltem Gemüse Charakter."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.instagram.com/terredichiana/",
+        "https://www.olioevo.eu/it/shops/79-terre-di-chiana-srl"
+      ],
+      "gal": [
+        "gal-V-100-1",
+        "gal-V-100-2",
+        "gal-V-100-3"
+      ]
     }
   ],
   "IMG": {
@@ -39372,6 +39444,11 @@ window.VETRINE = {
     "prod-V-82-5": "https://labriacca.it/wp-content/uploads/2021/11/Briacca-1.jpg",
     "prod-V-82-4": "https://labriacca.it/wp-content/uploads/2021/11/Barbera-Alba.jpg",
     "prod-V-82-3": "https://labriacca.it/wp-content/uploads/2021/11/Langhe-Nebbiolo.jpg",
-    "prod-V-82-2": "https://labriacca.it/wp-content/uploads/2021/11/Barolo.jpg"
+    "prod-V-82-2": "https://labriacca.it/wp-content/uploads/2021/11/Barolo.jpg",
+    "logo-V-100": "img/v100-logo.png",
+    "prod-V-100-0": "img/v100-0.jpg",
+    "gal-V-100-1": "img/v100-g1.jpg",
+    "gal-V-100-2": "img/v100-g2.jpg",
+    "gal-V-100-3": "img/v100-g3.jpg"
   }
 };
