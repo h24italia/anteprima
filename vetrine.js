@@ -37622,6 +37622,7 @@ window.VETRINE = {
       "certs": [
         "Biologico",
         "Toscano IGP",
+        "IQO 91/100",
         "Oro IOOC 2025"
       ],
       "exp": [],
@@ -37651,6 +37652,21 @@ window.VETRINE = {
           "Terre di Chiana, Olio extravergine di oliva Biologico Toscano IGP",
           "bottiglia · 500 ml",
           "evo"
+        ],
+        [
+          "Terre di Chiana, Olio extravergine di oliva Biologico Toscano IGP",
+          "bottiglia · 250 ml",
+          "evo"
+        ],
+        [
+          "Terre di Chiana, Olio extravergine di oliva Biologico Toscano IGP",
+          "latta · 2 litri",
+          "evo"
+        ],
+        [
+          "Terre di Chiana, Olio extravergine di oliva Biologico Toscano IGP",
+          "latta · 5 litri",
+          "evo"
         ]
       ],
       "pd": {
@@ -37658,6 +37674,61 @@ window.VETRINE = {
           "c": [
             "Biologico",
             "Toscano IGP",
+            "IQO 91/100",
+            "Oro IOOC 2025"
+          ],
+          "d": {
+            "it": "Extravergine biologico Toscano IGP da un blend delle cultivar toscane, raccolto al giusto grado di maturazione e franto a freddo entro poche ore. Verde intenso con riflessi dorati, bassa acidità e ricco di polifenoli. Al naso profumi verdi di erba appena tagliata, mandorla fresca e foglia d'olivo; in bocca vivace ma equilibrato, si apre morbido e lascia spazio a un amaro fine e a un piccante che pulisce il palato. Medaglia d'oro all'International Olive Oil Contest 2025; punteggio IQO 91/100 sull'ultima annata.",
+            "en": "Organic Toscano IGP extra virgin olive oil from a blend of Tuscan cultivars, picked at the right ripeness and cold pressed within a few hours. Deep green with golden glints, low acidity and rich in polyphenols. Green aromas of freshly cut grass, fresh almond and olive leaf on the nose; lively yet balanced on the palate, opening soft and giving way to a fine bitterness and a pungency that cleanses the palate. Gold medal at the International Olive Oil Contest 2025; IQO score of 91/100 for the latest harvest.",
+            "de": "Biologisches natives Olivenöl extra Toscano IGP aus einer Cuvée toskanischer Sorten, im richtigen Reifegrad geerntet und innerhalb weniger Stunden kalt gepresst. Intensives Grün mit goldenen Reflexen, niedrige Säure und reich an Polyphenolen. In der Nase grüne Düfte von frisch gemähtem Gras, frischer Mandel und Olivenblatt; am Gaumen lebhaft und ausgewogen, weich im Auftakt, dann feine Bitterkeit und eine Schärfe, die den Gaumen reinigt. Goldmedaille beim International Olive Oil Contest 2025; IQO-Bewertung 91/100 für die jüngste Ernte."
+          },
+          "a": {
+            "it": "Esalta la bruschetta, si sposa con le zuppe rustiche e dà forza alle verdure grigliate.",
+            "en": "Brings out the best in bruschetta, pairs with rustic soups and gives character to grilled vegetables.",
+            "de": "Ideal zu Bruschetta, passt zu rustikalen Suppen und gibt gegrilltem Gemüse Charakter."
+          }
+        },
+        "V-100-1": {
+          "c": [
+            "Biologico",
+            "Toscano IGP",
+            "IQO 91/100",
+            "Oro IOOC 2025"
+          ],
+          "d": {
+            "it": "Extravergine biologico Toscano IGP da un blend delle cultivar toscane, raccolto al giusto grado di maturazione e franto a freddo entro poche ore. Verde intenso con riflessi dorati, bassa acidità e ricco di polifenoli. Al naso profumi verdi di erba appena tagliata, mandorla fresca e foglia d'olivo; in bocca vivace ma equilibrato, si apre morbido e lascia spazio a un amaro fine e a un piccante che pulisce il palato. Medaglia d'oro all'International Olive Oil Contest 2025; punteggio IQO 91/100 sull'ultima annata.",
+            "en": "Organic Toscano IGP extra virgin olive oil from a blend of Tuscan cultivars, picked at the right ripeness and cold pressed within a few hours. Deep green with golden glints, low acidity and rich in polyphenols. Green aromas of freshly cut grass, fresh almond and olive leaf on the nose; lively yet balanced on the palate, opening soft and giving way to a fine bitterness and a pungency that cleanses the palate. Gold medal at the International Olive Oil Contest 2025; IQO score of 91/100 for the latest harvest.",
+            "de": "Biologisches natives Olivenöl extra Toscano IGP aus einer Cuvée toskanischer Sorten, im richtigen Reifegrad geerntet und innerhalb weniger Stunden kalt gepresst. Intensives Grün mit goldenen Reflexen, niedrige Säure und reich an Polyphenolen. In der Nase grüne Düfte von frisch gemähtem Gras, frischer Mandel und Olivenblatt; am Gaumen lebhaft und ausgewogen, weich im Auftakt, dann feine Bitterkeit und eine Schärfe, die den Gaumen reinigt. Goldmedaille beim International Olive Oil Contest 2025; IQO-Bewertung 91/100 für die jüngste Ernte."
+          },
+          "a": {
+            "it": "Esalta la bruschetta, si sposa con le zuppe rustiche e dà forza alle verdure grigliate.",
+            "en": "Brings out the best in bruschetta, pairs with rustic soups and gives character to grilled vegetables.",
+            "de": "Ideal zu Bruschetta, passt zu rustikalen Suppen und gibt gegrilltem Gemüse Charakter."
+          }
+        },
+        "V-100-2": {
+          "c": [
+            "Biologico",
+            "Toscano IGP",
+            "IQO 91/100",
+            "Oro IOOC 2025"
+          ],
+          "d": {
+            "it": "Extravergine biologico Toscano IGP da un blend delle cultivar toscane, raccolto al giusto grado di maturazione e franto a freddo entro poche ore. Verde intenso con riflessi dorati, bassa acidità e ricco di polifenoli. Al naso profumi verdi di erba appena tagliata, mandorla fresca e foglia d'olivo; in bocca vivace ma equilibrato, si apre morbido e lascia spazio a un amaro fine e a un piccante che pulisce il palato. Medaglia d'oro all'International Olive Oil Contest 2025; punteggio IQO 91/100 sull'ultima annata.",
+            "en": "Organic Toscano IGP extra virgin olive oil from a blend of Tuscan cultivars, picked at the right ripeness and cold pressed within a few hours. Deep green with golden glints, low acidity and rich in polyphenols. Green aromas of freshly cut grass, fresh almond and olive leaf on the nose; lively yet balanced on the palate, opening soft and giving way to a fine bitterness and a pungency that cleanses the palate. Gold medal at the International Olive Oil Contest 2025; IQO score of 91/100 for the latest harvest.",
+            "de": "Biologisches natives Olivenöl extra Toscano IGP aus einer Cuvée toskanischer Sorten, im richtigen Reifegrad geerntet und innerhalb weniger Stunden kalt gepresst. Intensives Grün mit goldenen Reflexen, niedrige Säure und reich an Polyphenolen. In der Nase grüne Düfte von frisch gemähtem Gras, frischer Mandel und Olivenblatt; am Gaumen lebhaft und ausgewogen, weich im Auftakt, dann feine Bitterkeit und eine Schärfe, die den Gaumen reinigt. Goldmedaille beim International Olive Oil Contest 2025; IQO-Bewertung 91/100 für die jüngste Ernte."
+          },
+          "a": {
+            "it": "Esalta la bruschetta, si sposa con le zuppe rustiche e dà forza alle verdure grigliate.",
+            "en": "Brings out the best in bruschetta, pairs with rustic soups and gives character to grilled vegetables.",
+            "de": "Ideal zu Bruschetta, passt zu rustikalen Suppen und gibt gegrilltem Gemüse Charakter."
+          }
+        },
+        "V-100-3": {
+          "c": [
+            "Biologico",
+            "Toscano IGP",
+            "IQO 91/100",
             "Oro IOOC 2025"
           ],
           "d": {
