@@ -37752,6 +37752,167 @@ window.VETRINE = {
         "gal-V-100-2",
         "gal-V-100-3"
       ]
+    },
+    {
+      "id": "V-101",
+      "n": "Il Monaco Felice",
+      "cat": "liquori",
+      "cat2": "conserve",
+      "reg": "Campania",
+      "city": "Agropoli (SA)",
+      "lat": 40.349,
+      "lng": 14.993,
+      "y": 2015,
+      "certs": [
+        "Agricoltura naturale",
+        "Filiera chiusa",
+        "Zero conservanti"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Il Monaco Felice è una piccola azienda agricola a conduzione familiare di Agropoli, nel Parco Nazionale del Cilento, Vallo di Diano e Alburni. Dal 2015 coltiva frutta e ortaggi seguendo i cicli naturali, senza chiedere al suolo più di quello che può dare e senza fitofarmaci né concimi chimici: la frutta si raccoglie dagli alberi dell'azienda e le erbe spontanee crescono nei suoi terreni. Accanto all'orto e agli uliveti è nato un micro opificio agricolo a filiera chiusa, dove tutto ciò che si coltiva o si raccoglie diventa prodotto finito. I liquori artigianali, che portano la firma «Spiriti Artigianali Incontaminati», nascono da una lenta macerazione di frutta, erbe e fiori di produzione propria e di stagione, con zero pesticidi e zero conservanti: dal fico d'India alla mora selvatica, fino alle erbe aromatiche come salvia, melissa e maggiorana. Con gli agrumi dell'azienda si preparano marmellate di arance e di mandarini fatte solo di frutta, acqua e poco zucchero. Senza trucchi e senza inganni, come dice il motto di casa.",
+        "en": "Il Monaco Felice is a small family-run farm in Agropoli, in the Cilento, Vallo di Diano and Alburni National Park. Since 2015 it has grown fruit and vegetables following natural cycles, without asking the soil for more than it can give and without pesticides or chemical fertilisers: the fruit is picked from the farm's own trees and wild herbs grow on its land. Alongside the vegetable garden and the olive groves, a small closed-supply-chain farm workshop was born, where everything grown or gathered becomes a finished product. The artisanal liqueurs, signed «Spiriti Artigianali Incontaminati», come from slow maceration of the farm's own seasonal fruit, herbs and flowers, with zero pesticides and zero preservatives: from prickly pear to wild blackberry, through to aromatic herbs such as sage, lemon balm and marjoram. The farm's citrus fruit goes into orange and mandarin marmalades made only of fruit, water and a little sugar. No tricks and no shortcuts, as the house motto says.",
+        "de": "Il Monaco Felice ist ein kleiner Familienbetrieb in Agropoli im Nationalpark Cilento, Vallo di Diano und Alburni. Seit 2015 baut er Obst und Gemüse im Rhythmus der Natur an, ohne dem Boden mehr abzuverlangen, als er geben kann, und ohne Pestizide oder chemische Dünger: Das Obst wird von den eigenen Bäumen geerntet, und auf den eigenen Flächen wachsen Wildkräuter. Neben Gemüsegarten und Olivenhainen entstand eine kleine landwirtschaftliche Manufaktur mit geschlossener Lieferkette, in der alles, was angebaut oder gesammelt wird, zum fertigen Produkt wird. Die handwerklichen Liköre mit der Signatur «Spiriti Artigianali Incontaminati» entstehen durch langsame Mazeration von eigenem, saisonalem Obst, Kräutern und Blüten, ohne Pestizide und ohne Konservierungsstoffe: von der Kaktusfeige über die wilde Brombeere bis zu Kräutern wie Salbei, Zitronenmelisse und Majoran. Aus den eigenen Zitrusfrüchten entstehen Orangen- und Mandarinenmarmeladen nur aus Frucht, Wasser und wenig Zucker. Ohne Tricks und ohne Täuschung, wie das Motto des Hauses sagt."
+      },
+      "sub": [
+        {
+          "k": "liquori",
+          "cat": "liquori",
+          "n": {
+            "it": "Liquori artigianali",
+            "en": "Artisanal liqueurs",
+            "de": "Handwerkliche Liköre"
+          }
+        },
+        {
+          "k": "marmellate",
+          "cat": "conserve",
+          "n": {
+            "it": "Marmellate",
+            "en": "Marmalades",
+            "de": "Marmeladen"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Il Monaco Felice, Liquore Fico d'India",
+          "bottiglia",
+          "liquori"
+        ],
+        [
+          "Il Monaco Felice, Liquore Mora selvatica",
+          "bottiglia",
+          "liquori"
+        ],
+        [
+          "Il Monaco Felice, Liquore Salvia",
+          "bottiglia",
+          "liquori"
+        ],
+        [
+          "Il Monaco Felice, Liquore Melissa",
+          "bottiglia",
+          "liquori"
+        ],
+        [
+          "Il Monaco Felice, Liquore Maggiorana",
+          "bottiglia",
+          "liquori"
+        ],
+        [
+          "Il Monaco Felice, Marmellata di arance",
+          "vasetto · 156 ml",
+          "marmellate"
+        ],
+        [
+          "Il Monaco Felice, Marmellata di mandarini",
+          "vasetto · 156 ml",
+          "marmellate"
+        ]
+      ],
+      "pd": {
+        "V-101-0": {
+          "c": [
+            "Artigianale"
+          ],
+          "d": {
+            "it": "Liquore artigianale prodotto e confezionato interamente ad Agropoli, nel Parco Nazionale del Cilento, per lenta macerazione di fichi d'India di produzione propria. Zero pesticidi, zero conservanti.",
+            "en": "Artisanal liqueur made and bottled entirely in Agropoli, in the Cilento National Park, by slow maceration of the farm's own prickly pears. Zero pesticides, zero preservatives.",
+            "de": "Handwerklicher Likör, vollständig in Agropoli im Nationalpark Cilento hergestellt und abgefüllt, durch langsame Mazeration von Kaktusfeigen aus eigenem Anbau. Ohne Pestizide, ohne Konservierungsstoffe."
+          }
+        },
+        "V-101-1": {
+          "c": [
+            "Artigianale"
+          ],
+          "d": {
+            "it": "Liquore artigianale prodotto e confezionato interamente ad Agropoli, nel Parco Nazionale del Cilento, per lenta macerazione di more selvatiche di produzione propria. Zero pesticidi, zero conservanti.",
+            "en": "Artisanal liqueur made and bottled entirely in Agropoli, in the Cilento National Park, by slow maceration of the farm's own wild blackberries. Zero pesticides, zero preservatives.",
+            "de": "Handwerklicher Likör, vollständig in Agropoli im Nationalpark Cilento hergestellt und abgefüllt, durch langsame Mazeration von wilden Brombeeren aus eigenem Anbau. Ohne Pestizide, ohne Konservierungsstoffe."
+          }
+        },
+        "V-101-2": {
+          "c": [
+            "Artigianale"
+          ],
+          "d": {
+            "it": "Liquore artigianale prodotto e confezionato interamente ad Agropoli, nel Parco Nazionale del Cilento, per lenta macerazione di salvia di produzione propria. Zero pesticidi, zero conservanti.",
+            "en": "Artisanal liqueur made and bottled entirely in Agropoli, in the Cilento National Park, by slow maceration of the farm's own sage. Zero pesticides, zero preservatives.",
+            "de": "Handwerklicher Likör, vollständig in Agropoli im Nationalpark Cilento hergestellt und abgefüllt, durch langsame Mazeration von Salbei aus eigenem Anbau. Ohne Pestizide, ohne Konservierungsstoffe."
+          }
+        },
+        "V-101-3": {
+          "c": [
+            "Artigianale"
+          ],
+          "d": {
+            "it": "Liquore artigianale prodotto e confezionato interamente ad Agropoli, nel Parco Nazionale del Cilento, per lenta macerazione di melissa di produzione propria. Zero pesticidi, zero conservanti.",
+            "en": "Artisanal liqueur made and bottled entirely in Agropoli, in the Cilento National Park, by slow maceration of the farm's own lemon balm. Zero pesticides, zero preservatives.",
+            "de": "Handwerklicher Likör, vollständig in Agropoli im Nationalpark Cilento hergestellt und abgefüllt, durch langsame Mazeration von Zitronenmelisse aus eigenem Anbau. Ohne Pestizide, ohne Konservierungsstoffe."
+          }
+        },
+        "V-101-4": {
+          "c": [
+            "Artigianale"
+          ],
+          "d": {
+            "it": "Liquore artigianale prodotto e confezionato interamente ad Agropoli, nel Parco Nazionale del Cilento, per lenta macerazione di maggiorana di produzione propria. Zero pesticidi, zero conservanti.",
+            "en": "Artisanal liqueur made and bottled entirely in Agropoli, in the Cilento National Park, by slow maceration of the farm's own marjoram. Zero pesticides, zero preservatives.",
+            "de": "Handwerklicher Likör, vollständig in Agropoli im Nationalpark Cilento hergestellt und abgefüllt, durch langsame Mazeration von Majoran aus eigenem Anbau. Ohne Pestizide, ohne Konservierungsstoffe."
+          }
+        },
+        "V-101-5": {
+          "c": [
+            "Agricoltura naturale"
+          ],
+          "d": {
+            "it": "Marmellata di arance con frutta raccolta dagli alberi dell'azienda ad Agropoli, nel Parco Nazionale del Cilento. Ingredienti: arancia, acqua, bassa percentuale di zucchero.",
+            "en": "Orange marmalade made with fruit picked from the farm's own trees in Agropoli, in the Cilento National Park. Ingredients: orange, water, low sugar content.",
+            "de": "Orangenmarmelade aus Früchten von den eigenen Bäumen in Agropoli im Nationalpark Cilento. Zutaten: Orange, Wasser, geringer Zuckeranteil."
+          }
+        },
+        "V-101-6": {
+          "c": [
+            "Agricoltura naturale"
+          ],
+          "d": {
+            "it": "Marmellata di mandarini con frutta raccolta dagli alberi dell'azienda ad Agropoli, nel Parco Nazionale del Cilento. Ingredienti: mandarino, acqua, bassa percentuale di zucchero.",
+            "en": "Mandarin marmalade made with fruit picked from the farm's own trees in Agropoli, in the Cilento National Park. Ingredients: mandarin, water, low sugar content.",
+            "de": "Mandarinenmarmelade aus Früchten von den eigenen Bäumen in Agropoli im Nationalpark Cilento. Zutaten: Mandarine, Wasser, geringer Zuckeranteil."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.instagram.com/ilmonaco_felice2015/",
+        "https://aziendailmonacofel.wixsite.com/ilmiosito"
+      ],
+      "gal": []
     }
   ],
   "IMG": {
@@ -39521,6 +39682,14 @@ window.VETRINE = {
     "prod-V-100-1": "img/v100-0b.jpg",
     "gal-V-100-1": "img/v100-g1.jpg",
     "gal-V-100-2": "img/v100-g2.jpg",
-    "gal-V-100-3": "img/v100-g3.jpg"
+    "gal-V-100-3": "img/v100-g3.jpg",
+    "logo-V-101": "img/v101-logo.png",
+    "prod-V-101-0": "img/v101-0.jpg",
+    "prod-V-101-1": "img/v101-1.jpg",
+    "prod-V-101-2": "img/v101-2.jpg",
+    "prod-V-101-3": "img/v101-3.jpg",
+    "prod-V-101-4": "img/v101-4.jpg",
+    "prod-V-101-5": "img/v101-5.jpg",
+    "prod-V-101-6": "img/v101-6.jpg"
   }
 };
