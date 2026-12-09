@@ -39690,6 +39690,10 @@ window.VETRINE = {
     "prod-V-101-3": "img/v101-3.jpg",
     "prod-V-101-4": "img/v101-4.jpg",
     "prod-V-101-5": "img/v101-5.jpg",
-    "prod-V-101-6": "img/v101-6.jpg"
+    "prod-V-101-6": "img/v101-6.jpg",
+    "prod-V-100-0-r": "img/v100-500-r.jpg",
+    "prod-V-100-0-e": "img/v100-500-e.jpg",
+    "prod-V-100-1-r": "img/v100-250-r.jpg",
+    "prod-V-100-1-e": "img/v100-250-e.jpg"
   }
 };
