@@ -37913,6 +37913,392 @@ window.VETRINE = {
         "https://aziendailmonacofel.wixsite.com/ilmiosito"
       ],
       "gal": []
+    },
+    {
+      "id": "V-102",
+      "n": "Oleà",
+      "cat": "olio",
+      "cat2": "conserve",
+      "reg": "Sicilia",
+      "city": "Pedagaggi, Carlentini (SR)",
+      "lat": 37.199,
+      "lng": 14.937,
+      "y": null,
+      "certs": [
+        "Estratto a freddo",
+        "Olive raccolte a mano"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#F6EFDF",
+      "d": {
+        "it": "Oleà è una piccola realtà familiare di Pedagaggi, frazione di Carlentini in provincia di Siracusa, sugli Iblei a due passi dall'Etna. Le olive arrivano dagli uliveti di famiglia: si raccolgono a mano sulle reti stese sotto gli alberi, si portano al frantoio in cassette nel giro di poche ore e diventano un olio extravergine siciliano estratto a freddo, prodotto e confezionato in contrada Vignale Fico, a Pedagaggi. «Non seguiamo le mode, coltiviamo tradizioni» è il motto di casa: dalla raccolta alla molitura fino al confezionamento, ogni passaggio è seguito di persona, e alla raccolta partecipano anche i più piccoli della famiglia. L'olio si vende in latta da 2, 3 e 5 litri e in bottiglia, con spedizioni in Italia e in Europa. Accanto all'olio, Oleà prepara le conserve della tradizione siciliana: olive in busta e in salamoia, il capuliato di pomodori secchi, patè e creme, sottoli in vasetto, e coltiva un orto di pomodori, melanzane e peperoni seguendo i tempi delle stagioni.",
+        "en": "Oleà is a small family business in Pedagaggi, a hamlet of Carlentini in the province of Syracuse, in the Hyblaean hills not far from Etna. The olives come from the family groves: they are picked by hand onto nets spread under the trees, taken to the mill in crates within a few hours and turned into a cold-extracted Sicilian extra virgin olive oil, produced and packed in contrada Vignale Fico, in Pedagaggi. «We don't follow trends, we grow traditions» is the house motto: from harvest to milling and packing, every step is followed in person, and even the youngest members of the family help with the harvest. The oil is sold in 2, 3 and 5 litre tins and in bottles, with shipping across Italy and Europe. Alongside the oil, Oleà makes traditional Sicilian preserves: olives in pouches and in brine, capuliato of sun-dried tomatoes, pâtés and spreads and vegetables in oil, and grows a vegetable garden of tomatoes, aubergines and peppers following the rhythm of the seasons.",
+        "de": "Oleà ist ein kleiner Familienbetrieb in Pedagaggi, einem Ortsteil von Carlentini in der Provinz Syrakus, in den Hybläischen Bergen unweit des Ätna. Die Oliven stammen aus den familieneigenen Hainen: Sie werden von Hand auf unter den Bäumen ausgelegte Netze geerntet, innerhalb weniger Stunden in Kisten zur Ölmühle gebracht und zu einem kalt extrahierten sizilianischen nativen Olivenöl extra verarbeitet, das in der Contrada Vignale Fico in Pedagaggi hergestellt und abgefüllt wird. «Wir folgen keinen Moden, wir pflegen Traditionen» lautet das Motto des Hauses: Von der Ernte über das Mahlen bis zur Abfüllung wird jeder Schritt persönlich begleitet, und bei der Ernte helfen auch die Jüngsten der Familie mit. Das Öl gibt es in Kanistern zu 2, 3 und 5 Litern und in Flaschen, mit Versand in Italien und Europa. Neben dem Öl stellt Oleà traditionelle sizilianische Konserven her: Oliven im Beutel und in Salzlake, Capuliato aus getrockneten Tomaten, Pasteten und Cremes sowie eingelegtes Gemüse, und baut im Rhythmus der Jahreszeiten Tomaten, Auberginen und Paprika an."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        },
+        {
+          "k": "olive",
+          "cat": "conserve",
+          "n": {
+            "it": "Olive e capuliato",
+            "en": "Olives and capuliato",
+            "de": "Oliven und Capuliato"
+          }
+        },
+        {
+          "k": "pate",
+          "cat": "conserve",
+          "n": {
+            "it": "Patè e creme",
+            "en": "Pâtés and spreads",
+            "de": "Pasteten und Cremes"
+          }
+        },
+        {
+          "k": "sottoli",
+          "cat": "conserve",
+          "n": {
+            "it": "Sottoli",
+            "en": "Vegetables in oil",
+            "de": "Eingelegtes in Öl"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Oleà, Olio extravergine di oliva siciliano",
+          "latta · 5 l",
+          "olio"
+        ],
+        [
+          "Oleà, Olio extravergine di oliva siciliano",
+          "latta · 3 l",
+          "olio"
+        ],
+        [
+          "Oleà, Olio extravergine di oliva siciliano",
+          "latta · 2 l",
+          "olio"
+        ],
+        [
+          "Oleà, Olio extravergine di oliva siciliano",
+          "bottiglia · 0,75 l e 1 l",
+          "olio"
+        ],
+        [
+          "Oleà, Olive verdi",
+          "busta sottovuoto · 500 g e 2 kg",
+          "olive"
+        ],
+        [
+          "Oleà, Olive alla giardiniera",
+          "busta sottovuoto · 500 g e 2 kg",
+          "olive"
+        ],
+        [
+          "Oleà, Olive nere",
+          "busta sottovuoto · 500 g e 2 kg",
+          "olive"
+        ],
+        [
+          "Oleà, Olive verdi in salamoia",
+          "busta · 500 g",
+          "olive"
+        ],
+        [
+          "Oleà, Olive nere in salamoia",
+          "busta · 500 g",
+          "olive"
+        ],
+        [
+          "Oleà, Olive verdi denocciolate",
+          "busta sottovuoto · 250 g",
+          "olive"
+        ],
+        [
+          "Oleà, Capuliato di pomodori secchi",
+          "busta sottovuoto · 250 g",
+          "olive"
+        ],
+        [
+          "Oleà, Patè di olive nere",
+          "vasetto · 275 g",
+          "pate"
+        ],
+        [
+          "Oleà, Patè di olive verdi",
+          "vasetto · 275 g",
+          "pate"
+        ],
+        [
+          "Oleà, Patè piccante",
+          "vasetto · 275 g",
+          "pate"
+        ],
+        [
+          "Oleà, Crema di peperoncini",
+          "vasetto · 275 g",
+          "pate"
+        ],
+        [
+          "Oleà, Crema di carciofi",
+          "vasetto · 275 g",
+          "pate"
+        ],
+        [
+          "Oleà, Crema di funghi",
+          "vasetto · 275 g",
+          "pate"
+        ],
+        [
+          "Oleà, Olive nere sott'olio",
+          "vasetto · 275 g",
+          "sottoli"
+        ],
+        [
+          "Oleà, Olive verdi sott'olio",
+          "vasetto · 275 g",
+          "sottoli"
+        ],
+        [
+          "Oleà, Melanzane sott'olio",
+          "vasetto · 275 g",
+          "sottoli"
+        ],
+        [
+          "Oleà, Peperoncini sott'olio",
+          "vasetto · 275 g",
+          "sottoli"
+        ],
+        [
+          "Oleà, Pomodori secchi sott'olio",
+          "vasetto · 275 g",
+          "sottoli"
+        ],
+        [
+          "Oleà, Carciofini sott'olio",
+          "vasetto · 275 g",
+          "sottoli"
+        ]
+      ],
+      "pd": {
+        "V-102-0": {
+          "d": {
+            "it": "Olio extravergine di oliva siciliano, estratto a freddo da olive raccolte a mano negli uliveti di famiglia a Pedagaggi (SR) e lavorate entro poche ore. Ottenuto direttamente dalle olive e unicamente mediante procedimenti meccanici. Raccolta 2026.",
+            "en": "Sicilian extra virgin olive oil, cold extracted from olives picked by hand in the family groves in Pedagaggi (SR) and milled within a few hours. Obtained directly from olives solely by mechanical means. 2026 harvest.",
+            "de": "Sizilianisches natives Olivenöl extra, kalt extrahiert aus handgepflückten Oliven der familieneigenen Haine in Pedagaggi (SR), innerhalb weniger Stunden verarbeitet. Direkt aus Oliven ausschließlich mit mechanischen Verfahren gewonnen. Ernte 2026."
+          },
+          "a": {
+            "it": "Ideale a crudo sul pane caldo, sulle bruschette e sulle verdure. Conservare in luogo fresco e asciutto, al riparo dalla luce e da fonti di calore.",
+            "en": "Ideal raw on warm bread, bruschetta and vegetables. Store in a cool, dry place away from light and heat.",
+            "de": "Ideal roh auf warmem Brot, Bruschetta und Gemüse. Kühl, trocken und vor Licht und Wärme geschützt lagern."
+          },
+          "c": [
+            "Estratto a freddo"
+          ]
+        },
+        "V-102-1": {
+          "d": {
+            "it": "Olio extravergine di oliva siciliano, estratto a freddo da olive raccolte a mano negli uliveti di famiglia a Pedagaggi (SR) e lavorate entro poche ore. Ottenuto direttamente dalle olive e unicamente mediante procedimenti meccanici. Raccolta 2026.",
+            "en": "Sicilian extra virgin olive oil, cold extracted from olives picked by hand in the family groves in Pedagaggi (SR) and milled within a few hours. Obtained directly from olives solely by mechanical means. 2026 harvest.",
+            "de": "Sizilianisches natives Olivenöl extra, kalt extrahiert aus handgepflückten Oliven der familieneigenen Haine in Pedagaggi (SR), innerhalb weniger Stunden verarbeitet. Direkt aus Oliven ausschließlich mit mechanischen Verfahren gewonnen. Ernte 2026."
+          },
+          "a": {
+            "it": "Ideale a crudo sul pane caldo, sulle bruschette e sulle verdure. Conservare in luogo fresco e asciutto, al riparo dalla luce e da fonti di calore.",
+            "en": "Ideal raw on warm bread, bruschetta and vegetables. Store in a cool, dry place away from light and heat.",
+            "de": "Ideal roh auf warmem Brot, Bruschetta und Gemüse. Kühl, trocken und vor Licht und Wärme geschützt lagern."
+          },
+          "c": [
+            "Estratto a freddo"
+          ]
+        },
+        "V-102-2": {
+          "d": {
+            "it": "Olio extravergine di oliva siciliano, estratto a freddo da olive raccolte a mano negli uliveti di famiglia a Pedagaggi (SR) e lavorate entro poche ore. Ottenuto direttamente dalle olive e unicamente mediante procedimenti meccanici. Raccolta 2026.",
+            "en": "Sicilian extra virgin olive oil, cold extracted from olives picked by hand in the family groves in Pedagaggi (SR) and milled within a few hours. Obtained directly from olives solely by mechanical means. 2026 harvest.",
+            "de": "Sizilianisches natives Olivenöl extra, kalt extrahiert aus handgepflückten Oliven der familieneigenen Haine in Pedagaggi (SR), innerhalb weniger Stunden verarbeitet. Direkt aus Oliven ausschließlich mit mechanischen Verfahren gewonnen. Ernte 2026."
+          },
+          "a": {
+            "it": "Ideale a crudo sul pane caldo, sulle bruschette e sulle verdure. Conservare in luogo fresco e asciutto, al riparo dalla luce e da fonti di calore.",
+            "en": "Ideal raw on warm bread, bruschetta and vegetables. Store in a cool, dry place away from light and heat.",
+            "de": "Ideal roh auf warmem Brot, Bruschetta und Gemüse. Kühl, trocken und vor Licht und Wärme geschützt lagern."
+          },
+          "c": [
+            "Estratto a freddo"
+          ]
+        },
+        "V-102-3": {
+          "d": {
+            "it": "Olio extravergine di oliva siciliano, estratto a freddo da olive raccolte a mano negli uliveti di famiglia a Pedagaggi (SR) e lavorate entro poche ore. Ottenuto direttamente dalle olive e unicamente mediante procedimenti meccanici. Raccolta 2026.",
+            "en": "Sicilian extra virgin olive oil, cold extracted from olives picked by hand in the family groves in Pedagaggi (SR) and milled within a few hours. Obtained directly from olives solely by mechanical means. 2026 harvest.",
+            "de": "Sizilianisches natives Olivenöl extra, kalt extrahiert aus handgepflückten Oliven der familieneigenen Haine in Pedagaggi (SR), innerhalb weniger Stunden verarbeitet. Direkt aus Oliven ausschließlich mit mechanischen Verfahren gewonnen. Ernte 2026."
+          },
+          "a": {
+            "it": "Ideale a crudo sul pane caldo, sulle bruschette e sulle verdure. Conservare in luogo fresco e asciutto, al riparo dalla luce e da fonti di calore.",
+            "en": "Ideal raw on warm bread, bruschetta and vegetables. Store in a cool, dry place away from light and heat.",
+            "de": "Ideal roh auf warmem Brot, Bruschetta und Gemüse. Kühl, trocken und vor Licht und Wärme geschützt lagern."
+          },
+          "c": [
+            "Estratto a freddo"
+          ]
+        },
+        "V-102-4": {
+          "d": {
+            "it": "Olive verdi. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Green olives. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Grüne Oliven. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-5": {
+          "d": {
+            "it": "Olive alla giardiniera. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Giardiniera-style olives with vegetables. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Oliven nach Giardiniera-Art mit Gemüse. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-6": {
+          "d": {
+            "it": "Olive nere. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Black olives. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Schwarze Oliven. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-7": {
+          "d": {
+            "it": "Olive verdi in salamoia. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Green olives in brine. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Grüne Oliven in Salzlake. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-8": {
+          "d": {
+            "it": "Olive nere in salamoia. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Black olives in brine. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Schwarze Oliven in Salzlake. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-9": {
+          "d": {
+            "it": "Olive verdi denocciolate. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Pitted green olives. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Entsteinte grüne Oliven. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-10": {
+          "d": {
+            "it": "Capuliato di pomodori secchi. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Capuliato, chopped sun-dried tomatoes. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Capuliato, gehackte getrocknete Tomaten. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-11": {
+          "d": {
+            "it": "Patè di olive nere. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Black olive pâté. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Schwarze Olivenpastete. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-12": {
+          "d": {
+            "it": "Patè di olive verdi. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Green olive pâté. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Grüne Olivenpastete. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-13": {
+          "d": {
+            "it": "Patè piccante. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Spicy pâté. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Scharfe Pastete. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-14": {
+          "d": {
+            "it": "Crema di peperoncini. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Chilli pepper spread. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Peperoncino-Creme. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-15": {
+          "d": {
+            "it": "Crema di carciofi. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Artichoke spread. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Artischockencreme. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-16": {
+          "d": {
+            "it": "Crema di funghi. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Mushroom spread. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Pilzcreme. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-17": {
+          "d": {
+            "it": "Olive nere sott'olio. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Black olives in oil. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Schwarze Oliven in Öl. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-18": {
+          "d": {
+            "it": "Olive verdi sott'olio. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Green olives in oil. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Grüne Oliven in Öl. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-19": {
+          "d": {
+            "it": "Melanzane sott'olio. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Aubergines in oil. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Auberginen in Öl. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-20": {
+          "d": {
+            "it": "Peperoncini sott'olio. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Chilli peppers in oil. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Peperoncini in Öl. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-21": {
+          "d": {
+            "it": "Pomodori secchi sott'olio. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Sun-dried tomatoes in oil. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Getrocknete Tomaten in Öl. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        },
+        "V-102-22": {
+          "d": {
+            "it": "Carciofini sott'olio. Conserva della tradizione siciliana preparata da Oleà a Pedagaggi (SR).",
+            "en": "Baby artichokes in oil. A traditional Sicilian preserve made by Oleà in Pedagaggi (SR).",
+            "de": "Artischockenherzen in Öl. Traditionelle sizilianische Konserve von Oleà aus Pedagaggi (SR)."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.instagram.com/olea_25_/",
+        "Materiale inviato da Danilo Modica"
+      ],
+      "gal": [
+        "gal-V-102-1",
+        "gal-V-102-2",
+        "gal-V-102-3",
+        "gal-V-102-4"
+      ]
     }
   ],
   "IMG": {
@@ -39694,6 +40080,34 @@ window.VETRINE = {
     "prod-V-100-0-r": "img/v100-500-r.jpg",
     "prod-V-100-0-e": "img/v100-500-e.jpg",
     "prod-V-100-1-r": "img/v100-250-r.jpg",
-    "prod-V-100-1-e": "img/v100-250-e.jpg"
+    "prod-V-100-1-e": "img/v100-250-e.jpg",
+    "prod-V-102-0": "img/v102-0.jpg",
+    "prod-V-102-1": "img/v102-1.jpg",
+    "prod-V-102-2": "img/v102-1.jpg",
+    "prod-V-102-3": "img/v102-2.jpg",
+    "prod-V-102-4": "img/v102-3.jpg",
+    "prod-V-102-5": "img/v102-5.jpg",
+    "prod-V-102-6": "img/v102-3.jpg",
+    "prod-V-102-7": "img/v102-3.jpg",
+    "prod-V-102-8": "img/v102-3.jpg",
+    "prod-V-102-9": "img/v102-3.jpg",
+    "prod-V-102-10": "img/v102-6.jpg",
+    "prod-V-102-11": "img/v102-4.jpg",
+    "prod-V-102-12": "img/v102-4.jpg",
+    "prod-V-102-13": "img/v102-4.jpg",
+    "prod-V-102-14": "img/v102-4.jpg",
+    "prod-V-102-15": "img/v102-4.jpg",
+    "prod-V-102-16": "img/v102-4.jpg",
+    "prod-V-102-17": "img/v102-4.jpg",
+    "prod-V-102-18": "img/v102-4.jpg",
+    "prod-V-102-19": "img/v102-4.jpg",
+    "prod-V-102-20": "img/v102-4.jpg",
+    "prod-V-102-21": "img/v102-6.jpg",
+    "prod-V-102-22": "img/v102-4.jpg",
+    "logo-V-102": "img/v102-logo.png",
+    "gal-V-102-1": "img/v102-g1.jpg",
+    "gal-V-102-2": "img/v102-g2.jpg",
+    "gal-V-102-3": "img/v102-g3.jpg",
+    "gal-V-102-4": "img/v102-g4.jpg"
   }
 };
