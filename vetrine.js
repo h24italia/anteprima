@@ -38299,6 +38299,365 @@ window.VETRINE = {
         "gal-V-102-3",
         "gal-V-102-4"
       ]
+    },
+    {
+      "id": "V-103",
+      "n": "Fattoria Roggero",
+      "cat": "dolci",
+      "cat2": "pasta",
+      "reg": "Piemonte",
+      "city": "Rivoli (TO)",
+      "lat": 45.072,
+      "lng": 7.512,
+      "y": 1995,
+      "certs": [
+        "Presidio Slow Food",
+        "Maestri del Gusto Torino",
+        "Miele non pastorizzato"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#1E9D92",
+      "d": {
+        "it": "Fattoria Roggero è un'azienda agricola di famiglia sulla collina morenica di Rivoli, alle porte di Torino, tramandata da diverse generazioni. Nel 1995 Giuseppe Roggero inizia a tenere qualche alveare per passione e negli anni fa dell'apicoltura l'attività principale della fattoria. Gli apiari si trovano in Val di Susa e in Val Sangone e da giugno a settembre praticano il nomadismo: gli alveari vengono spostati di notte in montagna, fino a 1.800 metri di quota, per seguire le fioriture. Nel laboratorio aziendale, costruito nel 2003, il miele viene smielato in modo tradizionale e manuale e confezionato direttamente in fattoria, senza pastorizzazione. Dal 2015 la fattoria è anche opificio di trasformazione alcolica e produce in proprio la tintura di propoli. Dal 2019 fa parte dei Maestri del Gusto di Torino e provincia e il suo miele di fiori di alta montagna alpina è Presidio Slow Food. Accanto alle api la famiglia coltiva foraggi e cereali senza pesticidi e ha recuperato il Pignoletto rosso, un'antica varietà di mais macinata a pietra per la polenta. Dal 2008 Fattoria Roggero è anche fattoria didattica per scuole e famiglie.",
+        "en": "Fattoria Roggero is a family farm on the morainic hill of Rivoli, just outside Turin, handed down through several generations. In 1995 Giuseppe Roggero started keeping a few hives as a hobby, and over the years beekeeping became the farm's main activity. The apiaries are in the Susa and Sangone valleys, and from June to September they practise migratory beekeeping: the hives are moved up the mountains at night, as high as 1,800 metres, to follow the blossoms. In the farm's own laboratory, built in 2003, the honey is extracted by traditional manual methods and packed on the farm, without pasteurisation. Since 2015 the farm has also been a licensed alcohol processing workshop, making its own propolis tincture. Since 2019 it has been one of the Maestri del Gusto of Turin and its province, and its high alpine mountain flower honey is a Slow Food Presidium. Alongside the bees, the family grows forage and cereals without pesticides and has revived Pignoletto rosso, an old variety of maize stone-ground for polenta. Since 2008 Fattoria Roggero has also been an educational farm for schools and families.",
+        "de": "Fattoria Roggero ist ein Familienbetrieb auf dem Moränenhügel von Rivoli vor den Toren Turins, der seit mehreren Generationen weitergegeben wird. 1995 begann Giuseppe Roggero aus Leidenschaft einige Bienenvölker zu halten, und mit den Jahren wurde die Imkerei zur Haupttätigkeit des Hofes. Die Bienenstände liegen im Susatal und im Sangonetal; von Juni bis September wandern die Völker: Sie werden nachts in die Berge gebracht, bis auf 1.800 Meter Höhe, um den Blüten zu folgen. Im hofeigenen Labor, 2003 gebaut, wird der Honig traditionell von Hand geschleudert und direkt auf dem Hof abgefüllt, ohne Pasteurisierung. Seit 2015 ist der Hof zudem lizenzierter Alkoholverarbeitungsbetrieb und stellt seine Propolistinktur selbst her. Seit 2019 gehört er zu den Maestri del Gusto von Turin und Provinz, und sein Hochgebirgsblütenhonig ist ein Slow-Food-Presidio. Neben den Bienen baut die Familie ohne Pestizide Futterpflanzen und Getreide an und hat den Pignoletto rosso wiederbelebt, eine alte Maissorte, die auf dem Stein zu Polentamehl vermahlen wird. Seit 2008 ist Fattoria Roggero auch ein Lernbauernhof für Schulen und Familien."
+      },
+      "sub": [
+        {
+          "k": "miele",
+          "cat": "dolci",
+          "n": {
+            "it": "Miele",
+            "en": "Honey",
+            "de": "Honig"
+          }
+        },
+        {
+          "k": "alveare",
+          "cat": "dolci",
+          "n": {
+            "it": "Prodotti dell'alveare",
+            "en": "Hive products",
+            "de": "Bienenprodukte"
+          }
+        },
+        {
+          "k": "mais",
+          "cat": "pasta",
+          "n": {
+            "it": "Mais Pignoletto rosso",
+            "en": "Pignoletto rosso maize",
+            "de": "Pignoletto-rosso-Mais"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Fattoria Roggero, Miele di Tarassaco",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Acacia",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Tiglio",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Rododendro",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Castagno",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Fiori di alta montagna alpina",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Fiori della Val Pellice",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele Millefiori della Val Sangone",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Tigliocastagno",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Miele di Timo serpillo",
+          "vasetto · 250 g e 500 g",
+          "miele"
+        ],
+        [
+          "Fattoria Roggero, Tintura di propoli",
+          "flacone · 20 ml, gocce o spray",
+          "alveare"
+        ],
+        [
+          "Fattoria Roggero, Polline fresco",
+          "vasetto · 110 g, 200 g e 400 g",
+          "alveare"
+        ],
+        [
+          "Fattoria Roggero, Candela in pura cera d'api",
+          "candela in vasetto",
+          "alveare"
+        ],
+        [
+          "Fattoria Roggero, Farina di mais Pignoletto rosso per polenta",
+          "sacchetto di carta · 300 g, 500 g e 1 kg",
+          "mais"
+        ],
+        [
+          "Fattoria Roggero, Gallette di mais Pignoletto rosso",
+          "sacchetto",
+          "mais"
+        ],
+        [
+          "Fattoria Roggero, Gallettine salate di mais Pignoletto rosso",
+          "sacchetto · 100 g",
+          "mais"
+        ]
+      ],
+      "pd": {
+        "V-103-0": {
+          "d": {
+            "it": "Raccolto a maggio. Giallo intenso, denso perché cristallizza molto velocemente; profumo pungente e gusto aromatico e piacevole. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested in May. Deep yellow and thick, as it crystallises very quickly; pungent aroma and an aromatic, pleasant taste. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte im Mai. Kräftig gelb und dick, da er sehr schnell kristallisiert; stechender Duft, aromatischer und angenehmer Geschmack. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Ottimo a colazione, come dolcificante o sciolto in acqua.",
+            "en": "Good at breakfast, as a sweetener or dissolved in water.",
+            "de": "Gut zum Frühstück, als Süßungsmittel oder in Wasser aufgelöst."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-1": {
+          "d": {
+            "it": "Raccolto tra fine maggio e inizio giugno. Da trasparente a giallo paglierino, liquido, dal gusto dolce e molto delicato. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested from late May to early June. Clear to straw yellow, liquid, with a sweet and very delicate taste. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte Ende Mai bis Anfang Juni. Klar bis strohgelb, flüssig, mit süßem und sehr zartem Geschmack. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Ottimo per dolcificare, nello yogurt e in cucina.",
+            "en": "Excellent for sweetening, in yoghurt and in cooking.",
+            "de": "Ideal zum Süßen, im Joghurt und in der Küche."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-2": {
+          "d": {
+            "it": "Raccolto nelle ultime settimane di giugno. Ambra chiaro, liquido nei primi mesi e poi cristallizzato, dal gusto dolce e mentolato. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested in the last weeks of June. Light amber, liquid for the first months and then crystallised, with a sweet, minty taste. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte in den letzten Juniwochen. Hellbernsteinfarben, in den ersten Monaten flüssig, dann kristallisiert, mit süßem, minzigem Geschmack. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Consigliato come dolcificante nelle tisane.",
+            "en": "Recommended as a sweetener in herbal teas.",
+            "de": "Empfohlen zum Süßen von Kräutertees."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-3": {
+          "d": {
+            "it": "Raccolto tra metà e fine luglio in alta montagna. Tenue e liquido nei primi mesi, bianco neve quando cristallizza; gusto delicato e armonioso. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested in mid to late July high in the mountains. Pale and liquid at first, snow white when it crystallises; delicate, harmonious taste. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte Mitte bis Ende Juli im Hochgebirge. Zunächst hell und flüssig, schneeweiß beim Kristallisieren; zarter, harmonischer Geschmack. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Ideale nelle tisane e su tartine.",
+            "en": "Ideal in herbal teas and on canapés.",
+            "de": "Ideal in Kräutertees und auf Häppchen."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-4": {
+          "d": {
+            "it": "Raccolto tra fine giugno e inizio luglio. Ambrato rossastro, tende a restare liquido; profumo deciso e pungente, gusto intenso e amarognolo. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested from late June to early July. Reddish amber, tends to stay liquid; strong, pungent aroma and an intense, slightly bitter taste. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte Ende Juni bis Anfang Juli. Rötlich bernsteinfarben, bleibt meist flüssig; kräftiger, stechender Duft, intensiver, leicht bitterer Geschmack. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Ottimo con formaggi molto stagionati.",
+            "en": "Excellent with well-aged cheeses.",
+            "de": "Hervorragend zu lange gereiftem Käse."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-5": {
+          "d": {
+            "it": "Presidio Slow Food. Raccolto a metà luglio con il nomadismo in alta montagna. Da giallo paglierino ad ambrato scuro secondo la zona, con il profumo tenue dei fiori montani. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Slow Food Presidium. Harvested in mid July by moving the hives high up the mountains. Straw yellow to dark amber depending on the area, with the soft scent of mountain flowers. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Slow-Food-Presidio. Mitte Juli durch Wanderimkerei im Hochgebirge geerntet. Je nach Lage strohgelb bis dunkel bernsteinfarben, mit dem zarten Duft der Bergblumen. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Ideale a colazione e come dolcificante.",
+            "en": "Ideal at breakfast and as a sweetener.",
+            "de": "Ideal zum Frühstück und als Süßungsmittel."
+          },
+          "c": [
+            "Presidio Slow Food"
+          ]
+        },
+        "V-103-6": {
+          "d": {
+            "it": "Raccolto a inizio luglio. Ambrato scuro, gusto intenso e deciso, leggermente amarognolo sul finale. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested in early July. Dark amber, with an intense, bold taste and a slightly bitter finish. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte Anfang Juli. Dunkel bernsteinfarben, intensiver, kräftiger Geschmack mit leicht bitterem Abgang. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Da gustare con i formaggi o per dolcificare le bevande.",
+            "en": "To enjoy with cheese or to sweeten drinks.",
+            "de": "Zu Käse oder zum Süßen von Getränken."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-7": {
+          "d": {
+            "it": "Millefiori raccolto dagli apiari della Val Sangone, vallata vicina alla fattoria. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Wildflower honey from the apiaries in the Sangone valley, next to the farm. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Blütenhonig aus den Bienenständen im Sangonetal, nahe dem Hof. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Per tutti i giorni, a colazione e in cucina.",
+            "en": "For every day, at breakfast and in cooking.",
+            "de": "Für jeden Tag, zum Frühstück und in der Küche."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-8": {
+          "d": {
+            "it": "Raccolto tra fine giugno e inizio luglio. Ambra scuro, liquido, dolce con un finale intenso dato dal nettare di castagno. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested from late June to early July. Dark amber and liquid, sweet with an intense finish from the chestnut nectar. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte Ende Juni bis Anfang Juli. Dunkel bernsteinfarben, flüssig, süß mit intensivem Abgang durch den Kastaniennektar. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-9": {
+          "d": {
+            "it": "Raccolto a inizio agosto in montagna. Rosso scuro, più denso dopo i primi mesi, gusto aromatico e intenso dal profumo pungente del timo serpillo. Miele italiano della Fattoria Roggero di Rivoli (TO), smielato a mano e confezionato in azienda, non pastorizzato.",
+            "en": "Harvested in early August in the mountains. Dark red, thicker after the first months, with an aromatic, intense taste and the pungent scent of wild thyme. Italian honey from Fattoria Roggero in Rivoli (TO), extracted by hand and packed on the farm, not pasteurised.",
+            "de": "Ernte Anfang August in den Bergen. Dunkelrot, nach den ersten Monaten dicker, aromatisch-intensiver Geschmack mit dem stechenden Duft des Feldthymians. Italienischer Honig der Fattoria Roggero aus Rivoli (TO), von Hand geschleudert und auf dem Hof abgefüllt, nicht pasteurisiert."
+          },
+          "a": {
+            "it": "Raffinato con formaggi stagionati e salumi.",
+            "en": "Refined with aged cheeses and cured meats.",
+            "de": "Raffiniert zu gereiftem Käse und Wurstwaren."
+          },
+          "c": [
+            "Non pastorizzato"
+          ]
+        },
+        "V-103-10": {
+          "d": {
+            "it": "Tintura di propoli prodotta interamente in azienda: le scaglie di propoli raccolte negli alveari vengono messe in infusione nell'alcol per 40 giorni. Fattoria Roggero è opificio di trasformazione alcolica autorizzato dal 2015.",
+            "en": "Propolis tincture made entirely on the farm: the propolis flakes collected from the hives are steeped in alcohol for 40 days. Fattoria Roggero has been a licensed alcohol processing workshop since 2015.",
+            "de": "Propolistinktur, vollständig auf dem Hof hergestellt: Die in den Bienenstöcken gesammelten Propolisflocken werden 40 Tage in Alkohol angesetzt. Fattoria Roggero ist seit 2015 ein lizenzierter Alkoholverarbeitungsbetrieb."
+          },
+          "c": [
+            "Produzione propria"
+          ]
+        },
+        "V-103-11": {
+          "d": {
+            "it": "Polline raccolto ogni giorno all'ingresso dell'alveare e conservato per congelamento invece che essiccato, per mantenere intatte tutte le sue caratteristiche.",
+            "en": "Pollen collected every day at the hive entrance and preserved by freezing rather than drying, to keep all its qualities intact.",
+            "de": "Pollen, täglich am Flugloch gesammelt und tiefgekühlt statt getrocknet, damit alle Eigenschaften erhalten bleiben."
+          },
+          "a": {
+            "it": "Conservare in freezer.",
+            "en": "Keep in the freezer.",
+            "de": "Im Gefrierschrank aufbewahren."
+          },
+          "c": [
+            "Fresco, non essiccato"
+          ]
+        },
+        "V-103-12": {
+          "d": {
+            "it": "Candela 100% naturale in pura cera d'api della fattoria, senza paraffina né altre cere, dal colore giallo intenso e dal dolce profumo di miele, con stoppino in legno.",
+            "en": "100% natural candle in pure beeswax from the farm, with no paraffin or other waxes, deep yellow with a sweet honey scent and a wooden wick.",
+            "de": "100 % natürliche Kerze aus reinem Bienenwachs vom Hof, ohne Paraffin und andere Wachse, kräftig gelb mit süßem Honigduft und Holzdocht."
+          },
+          "c": [
+            "100% cera d'api"
+          ]
+        },
+        "V-103-13": {
+          "d": {
+            "it": "Farina per polenta macinata a pietra, con il gusto delle farine di una volta. Mais Pignoletto rosso, antica varietà piemontese, coltivato senza pesticidi dalla Fattoria Roggero a Rivoli (TO).",
+            "en": "Stone-ground polenta flour with the taste of old-fashioned flours. Pignoletto rosso maize, an old Piedmontese variety, grown without pesticides by Fattoria Roggero in Rivoli (TO).",
+            "de": "Auf dem Stein gemahlenes Polentamehl mit dem Geschmack von früher. Mais der alten piemontesischen Sorte Pignoletto rosso, ohne Pestizide von Fattoria Roggero in Rivoli (TO) angebaut."
+          },
+          "c": [
+            "Macinata a pietra",
+            "Senza pesticidi"
+          ]
+        },
+        "V-103-14": {
+          "d": {
+            "it": "Gallette soffiate preparate con il 100% di mais Pignoletto rosso. Mais Pignoletto rosso, antica varietà piemontese, coltivato senza pesticidi dalla Fattoria Roggero a Rivoli (TO).",
+            "en": "Puffed crackers made with 100% Pignoletto rosso maize. Pignoletto rosso maize, an old Piedmontese variety, grown without pesticides by Fattoria Roggero in Rivoli (TO).",
+            "de": "Gepuffte Waffeln aus 100 % Pignoletto-rosso-Mais. Mais der alten piemontesischen Sorte Pignoletto rosso, ohne Pestizide von Fattoria Roggero in Rivoli (TO) angebaut."
+          },
+          "c": [
+            "100% mais Pignoletto rosso"
+          ]
+        },
+        "V-103-15": {
+          "d": {
+            "it": "Gallettine soffiate di mais Pignoletto rosso con un pizzico di sale. Mais Pignoletto rosso, antica varietà piemontese, coltivato senza pesticidi dalla Fattoria Roggero a Rivoli (TO).",
+            "en": "Small puffed Pignoletto rosso maize crackers with a pinch of salt. Pignoletto rosso maize, an old Piedmontese variety, grown without pesticides by Fattoria Roggero in Rivoli (TO).",
+            "de": "Kleine gepuffte Waffeln aus Pignoletto-rosso-Mais mit einer Prise Salz. Mais der alten piemontesischen Sorte Pignoletto rosso, ohne Pestizide von Fattoria Roggero in Rivoli (TO) angebaut."
+          }
+        }
+      },
+      "fonti": [
+        "https://fattoriaroggero.it/",
+        "https://www.instagram.com/fattoriaroggero/"
+      ],
+      "gal": [
+        "gal-V-103-1",
+        "gal-V-103-2",
+        "gal-V-103-3",
+        "gal-V-103-4",
+        "gal-V-103-5"
+      ]
     }
   ],
   "IMG": {
@@ -40108,6 +40467,28 @@ window.VETRINE = {
     "gal-V-102-1": "img/v102-g1.jpg",
     "gal-V-102-2": "img/v102-g2.jpg",
     "gal-V-102-3": "img/v102-g3.jpg",
-    "gal-V-102-4": "img/v102-g4.jpg"
+    "gal-V-102-4": "img/v102-g4.jpg",
+    "prod-V-103-0": "img/v103-0.jpg",
+    "prod-V-103-1": "img/v103-0.jpg",
+    "prod-V-103-2": "img/v103-1.jpg",
+    "prod-V-103-3": "img/v103-2.jpg",
+    "prod-V-103-4": "img/v103-1.jpg",
+    "prod-V-103-5": "img/v103-2.jpg",
+    "prod-V-103-6": "img/v103-0.jpg",
+    "prod-V-103-7": "img/v103-0.jpg",
+    "prod-V-103-8": "img/v103-1.jpg",
+    "prod-V-103-9": "img/v103-2.jpg",
+    "prod-V-103-10": "img/v103-pr.jpg",
+    "prod-V-103-11": "img/v103-po.jpg",
+    "prod-V-103-12": "img/v103-ca.jpg",
+    "prod-V-103-13": "img/v103-fa.jpg",
+    "prod-V-103-14": "img/v103-fa.jpg",
+    "prod-V-103-15": "img/v103-fa.jpg",
+    "logo-V-103": "img/v103-logo.png",
+    "gal-V-103-1": "img/v103-g1.jpg",
+    "gal-V-103-2": "img/v103-g2.jpg",
+    "gal-V-103-3": "img/v103-g3.jpg",
+    "gal-V-103-4": "img/v103-g4.jpg",
+    "gal-V-103-5": "img/v103-g5.jpg"
   }
 };
