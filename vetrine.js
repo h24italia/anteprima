@@ -38658,6 +38658,255 @@ window.VETRINE = {
         "gal-V-103-4",
         "gal-V-103-5"
       ]
+    },
+    {
+      "id": "V-104",
+      "n": "Cantine Guerriero",
+      "cat": "vino",
+      "cat2": null,
+      "reg": "Campania",
+      "city": "Taurasi (AV)",
+      "lat": 41.01,
+      "lng": 14.958,
+      "y": 1995,
+      "certs": [
+        "Taurasi DOCG",
+        "The Wine Hunter Award"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "L'Azienda Vitivinicola Guerriero nasce nel 1995 a Taurasi, in provincia di Avellino, nel cuore dell'Irpinia: quello che era iniziato quasi per gioco, rincorrendo un sogno, è diventato negli anni una cantina solida e riconoscibile. Taurasi è il borgo che dà il nome al grande rosso della Campania, e qui la cantina lavora uve selezionate nei vigneti più vocati del territorio, su terreni argilloso-calcarei. Tra i rossi ci sono il Taurasi DOCG, affinato 7 anni in grandi botti di rovere, la Riserva Vigna delle Streghe, l'Annozero e gli Aglianico Gaudium e Anubis; tra i bianchi il Fiano, il Greco e la Coda di Volpe, che maturano anche in legno. Il Taurasi è disponibile anche nei grandi formati da 1,5 e 3 litri, in cassetta di legno. I vini Guerriero hanno ricevuto più volte il The Wine Hunter Award, tra cui il Taurasi DOCG 2008, il Gaudium 2012 e il Greco di Tufo 2019. Tenacia e passione sono la filosofia di casa: vini che siano lo specchio fedele dell'Irpinia.",
+        "en": "Azienda Vitivinicola Guerriero was founded in 1995 in Taurasi, in the province of Avellino, in the heart of Irpinia: what began almost as a game, chasing a dream, has grown over the years into a solid, recognisable winery. Taurasi is the village that gives its name to the great red wine of Campania, and here the winery works grapes selected from the best vineyards of the area, on clay and limestone soils. The reds include Taurasi DOCG, aged 7 years in large oak casks, the Vigna delle Streghe Riserva, Annozero and the Aglianico wines Gaudium and Anubis; the whites include Fiano, Greco and Coda di Volpe, which also mature in wood. Taurasi is also available in large 1.5 and 3 litre formats, in wooden cases. Guerriero wines have received the Wine Hunter Award several times, including for Taurasi DOCG 2008, Gaudium 2012 and Greco di Tufo 2019. Tenacity and passion are the house philosophy: wines that faithfully reflect Irpinia.",
+        "de": "Die Azienda Vitivinicola Guerriero wurde 1995 in Taurasi in der Provinz Avellino gegründet, im Herzen Irpiniens: Was fast als Spiel begann, als Verfolgung eines Traums, ist über die Jahre zu einem soliden, unverwechselbaren Weingut geworden. Taurasi ist das Dorf, das dem großen Rotwein Kampaniens seinen Namen gibt, und hier verarbeitet das Weingut Trauben aus den besten Lagen der Gegend, auf Ton- und Kalkböden. Zu den Rotweinen gehören der Taurasi DOCG, 7 Jahre in großen Eichenfässern gereift, die Riserva Vigna delle Streghe, Annozero sowie die Aglianico Gaudium und Anubis; zu den Weißweinen Fiano, Greco und Coda di Volpe, die ebenfalls im Holz reifen. Der Taurasi ist auch in Großformaten zu 1,5 und 3 Litern in Holzkisten erhältlich. Die Weine von Guerriero erhielten mehrfach den Wine Hunter Award, unter anderem für den Taurasi DOCG 2008, den Gaudium 2012 und den Greco di Tufo 2019. Beharrlichkeit und Leidenschaft sind die Philosophie des Hauses: Weine, die Irpinien getreu widerspiegeln."
+      },
+      "sub": [
+        {
+          "k": "rossi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini rossi",
+            "en": "Red wines",
+            "de": "Rotweine"
+          }
+        },
+        {
+          "k": "bianchi",
+          "cat": "vino",
+          "n": {
+            "it": "Vini bianchi",
+            "en": "White wines",
+            "de": "Weißweine"
+          }
+        },
+        {
+          "k": "formati",
+          "cat": "vino",
+          "n": {
+            "it": "Grandi formati",
+            "en": "Large formats",
+            "de": "Großformate"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Guerriero, Taurasi DOCG",
+          "bottiglia · 0,75 l",
+          "rossi"
+        ],
+        [
+          "Guerriero, Taurasi DOCG Riserva Vigna delle Streghe",
+          "bottiglia · 0,75 l",
+          "rossi"
+        ],
+        [
+          "Guerriero, Annozero",
+          "bottiglia · 0,75 l in custodia di legno",
+          "rossi"
+        ],
+        [
+          "Guerriero, Gaudium Aglianico",
+          "bottiglia · 0,75 l",
+          "rossi"
+        ],
+        [
+          "Guerriero, Anubis Aglianico",
+          "bottiglia · 0,75 l",
+          "rossi"
+        ],
+        [
+          "Guerriero, Sfida Fiano",
+          "bottiglia · 0,75 l",
+          "bianchi"
+        ],
+        [
+          "Guerriero, Polvere di Tufo Greco",
+          "bottiglia · 0,75 l",
+          "bianchi"
+        ],
+        [
+          "Guerriero, Coda di Volpe",
+          "bottiglia · 0,75 l",
+          "bianchi"
+        ],
+        [
+          "Guerriero, Falanx Falanghina",
+          "bottiglia · 0,75 l",
+          "bianchi"
+        ],
+        [
+          "Guerriero, Taurasi DOCG Magnum",
+          "bottiglia · 1,5 l",
+          "formati"
+        ],
+        [
+          "Guerriero, Taurasi DOCG Doppio Magnum",
+          "bottiglia · 3 l",
+          "formati"
+        ],
+        [
+          "Guerriero, Taurasi DOCG Riserva Vigna delle Streghe Magnum",
+          "bottiglia · 1,5 l in cassetta di legno",
+          "formati"
+        ]
+      ],
+      "pd": {
+        "V-104-0": {
+          "d": {
+            "it": "Aglianico in purezza, affinato 7 anni in grandi botti di rovere da 10 hl. 15% vol. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "Pure Aglianico, aged 7 years in large 10 hl oak casks. 15% abv. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "Reinsortiger Aglianico, 7 Jahre in großen 10-hl-Eichenfässern gereift. 15 % vol. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "a": {
+            "it": "Ideale con carni rosse, selvaggina e formaggi stagionati.",
+            "en": "Ideal with red meat, game and aged cheeses.",
+            "de": "Ideal zu rotem Fleisch, Wild und gereiftem Käse."
+          },
+          "c": [
+            "Taurasi DOCG"
+          ]
+        },
+        "V-104-1": {
+          "d": {
+            "it": "Aglianico 100% dalla vigna delle Streghe, affinato 9 anni in botti di rovere. Rubino intenso tendente al granato, secco, con profumo di prugna e di quercia. 15% vol. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "100% Aglianico from the Vigna delle Streghe, aged 9 years in oak casks. Deep ruby turning garnet, dry, with notes of plum and oak. 15% abv. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "100 % Aglianico aus der Vigna delle Streghe, 9 Jahre in Eichenfässern gereift. Tiefes Rubinrot mit Granatreflexen, trocken, mit Noten von Pflaume und Eiche. 15 % vol. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "Taurasi DOCG",
+            "Riserva"
+          ]
+        },
+        "V-104-2": {
+          "d": {
+            "it": "Edizione speciale: blend di tre annate (60% 2016, 20% 2018, 20% 2019), 5 anni in botti di rovere da 10 hl e altri 5 in bottiglia. Rubino profondo con riflessi granati, note di confettura, spezie dolci, cuoio e cacao, tannini levigati e finale lunghissimo. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "Special edition: a blend of three vintages (60% 2016, 20% 2018, 20% 2019), 5 years in 10 hl oak casks and another 5 in bottle. Deep ruby with garnet tints, notes of jam, sweet spice, leather and cocoa, polished tannins and a very long finish. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "Sonderedition: Cuvée aus drei Jahrgängen (60 % 2016, 20 % 2018, 20 % 2019), 5 Jahre in 10-hl-Eichenfässern und weitere 5 Jahre auf der Flasche. Tiefes Rubinrot mit Granatreflexen, Noten von Konfitüre, süßen Gewürzen, Leder und Kakao, geschliffene Tannine und sehr langer Abgang. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "10 anni di affinamento"
+          ]
+        },
+        "V-104-3": {
+          "d": {
+            "it": "Aglianico 100% con 18 mesi di passaggio in legno, che ne armonizza la struttura senza coprirne la freschezza fruttata. 14% vol. The Wine Hunter Award con l'annata 2012. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "100% Aglianico with 18 months in wood, which rounds out its structure without masking its fruity freshness. 14% abv. Wine Hunter Award for the 2012 vintage. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "100 % Aglianico mit 18 Monaten im Holz, das die Struktur abrundet, ohne die fruchtige Frische zu überdecken. 14 % vol. Wine Hunter Award für den Jahrgang 2012. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "The Wine Hunter Award"
+          ]
+        },
+        "V-104-4": {
+          "d": {
+            "it": "Aglianico 100% dal carattere giovane e brioso, fragrante e fruttato, da terreni argilloso-calcarei, affinato 8 mesi. 13% vol. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "100% Aglianico with a young, lively character, fragrant and fruity, from clay and limestone soils, aged 8 months. 13% abv. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "100 % Aglianico mit jungem, lebhaftem Charakter, duftig und fruchtig, von Ton- und Kalkböden, 8 Monate gereift. 13 % vol. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "a": {
+            "it": "Versatile, ottimo con salumi, primi e carni.",
+            "en": "Versatile, great with cured meats, pasta and meat dishes.",
+            "de": "Vielseitig, sehr gut zu Wurstwaren, Pasta und Fleisch."
+          }
+        },
+        "V-104-5": {
+          "d": {
+            "it": "Fiano 100% che fermenta e matura in botti di rovere da 6 hl per circa un anno, poi affina in bottiglia: un bianco elegante e strutturato. 14% vol. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "100% Fiano fermented and matured in 6 hl oak casks for about a year, then aged in bottle: an elegant, structured white. 14% abv. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "100 % Fiano, etwa ein Jahr in 6-hl-Eichenfässern vergoren und ausgebaut, dann auf der Flasche gereift: ein eleganter, strukturierter Weißwein. 14 % vol. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          }
+        },
+        "V-104-6": {
+          "d": {
+            "it": "Greco di Tufo 100%, maturato in botti di rovere da 6 hl per circa un anno e poi in bottiglia, per un bianco complesso e minerale. 14% vol. The Wine Hunter Award con l'annata 2019. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "100% Greco di Tufo, matured in 6 hl oak casks for about a year and then in bottle, for a complex, mineral white. 14% abv. Wine Hunter Award for the 2019 vintage. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "100 % Greco di Tufo, etwa ein Jahr in 6-hl-Eichenfässern und dann auf der Flasche gereift, für einen komplexen, mineralischen Weißwein. 14 % vol. Wine Hunter Award für den Jahrgang 2019. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "The Wine Hunter Award"
+          ]
+        },
+        "V-104-7": {
+          "d": {
+            "it": "Coda di Volpe in purezza da terreni argilloso-calcarei, con un lungo affinamento in legno che gli dà struttura e una finitura di pregio. 14% vol. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "Pure Coda di Volpe from clay and limestone soils, with long ageing in wood for structure and a refined finish. 14% abv. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "Reinsortiger Coda di Volpe von Ton- und Kalkböden, mit langem Holzausbau für Struktur und einen edlen Abgang. 14 % vol. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          }
+        },
+        "V-104-8": {
+          "d": {
+            "it": "Falanghina 100%, affinata 6 mesi prima dell'imbottigliamento: fresca, profumata e minerale. 13% vol. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "100% Falanghina, aged 6 months before bottling: fresh, fragrant and mineral. 13% abv. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "100 % Falanghina, 6 Monate vor der Abfüllung gereift: frisch, duftig und mineralisch. 13 % vol. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          }
+        },
+        "V-104-9": {
+          "d": {
+            "it": "Il Taurasi DOCG della cantina in formato magnum, affinato 7 anni in grandi botti di rovere. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "The winery's Taurasi DOCG in magnum format, aged 7 years in large oak casks. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "Der Taurasi DOCG des Weinguts im Magnumformat, 7 Jahre in großen Eichenfässern gereift. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "Taurasi DOCG"
+          ]
+        },
+        "V-104-10": {
+          "d": {
+            "it": "Il Taurasi DOCG in doppio magnum, affinato 7 anni in grandi botti di rovere da 10 hl: un formato da collezione e da grandi occasioni. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "Taurasi DOCG in double magnum, aged 7 years in large 10 hl oak casks: a format for collectors and special occasions. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "Taurasi DOCG in der Doppelmagnum, 7 Jahre in großen 10-hl-Eichenfässern gereift: ein Format für Sammler und besondere Anlässe. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "Taurasi DOCG"
+          ]
+        },
+        "V-104-11": {
+          "d": {
+            "it": "La Riserva Vigna delle Streghe in formato magnum: Aglianico 100% affinato 9 anni in botti di rovere, presentato in cassetta di legno. Prodotto a Taurasi (AV), in Irpinia, dall'Azienda Vitivinicola Guerriero.",
+            "en": "The Vigna delle Streghe Riserva in magnum: 100% Aglianico aged 9 years in oak casks, presented in a wooden case. Made in Taurasi (AV), Irpinia, by Azienda Vitivinicola Guerriero.",
+            "de": "Die Riserva Vigna delle Streghe als Magnum: 100 % Aglianico, 9 Jahre in Eichenfässern gereift, in der Holzkiste. Hergestellt in Taurasi (AV), Irpinien, von der Azienda Vitivinicola Guerriero."
+          },
+          "c": [
+            "Taurasi DOCG",
+            "Riserva"
+          ]
+        }
+      },
+      "fonti": [
+        "https://www.guerrierovini.it/",
+        "https://www.guerrierovini.it/shop/"
+      ],
+      "gal": [
+        "gal-V-104-1",
+        "gal-V-104-2",
+        "gal-V-104-3",
+        "gal-V-104-4"
+      ]
     }
   ],
   "IMG": {
@@ -40489,6 +40738,23 @@ window.VETRINE = {
     "gal-V-103-2": "img/v103-g2.jpg",
     "gal-V-103-3": "img/v103-g3.jpg",
     "gal-V-103-4": "img/v103-g4.jpg",
-    "gal-V-103-5": "img/v103-g5.jpg"
+    "gal-V-103-5": "img/v103-g5.jpg",
+    "prod-V-104-0": "img/v104-taurasi.jpg",
+    "prod-V-104-1": "img/v104-streghe.jpg",
+    "prod-V-104-2": "img/v104-annozero.jpg",
+    "prod-V-104-3": "img/v104-gaudium.jpg",
+    "prod-V-104-4": "img/v104-anubis.jpg",
+    "prod-V-104-5": "img/v104-sfida.jpg",
+    "prod-V-104-6": "img/v104-polvere.jpg",
+    "prod-V-104-7": "img/v104-coda.jpg",
+    "prod-V-104-8": "img/v104-falanx.jpg",
+    "prod-V-104-9": "img/v104-taurasi.jpg",
+    "prod-V-104-10": "img/v104-3l.jpg",
+    "prod-V-104-11": "img/v104-15.jpg",
+    "logo-V-104": "img/v104-logo.png",
+    "gal-V-104-1": "img/v104-g1.jpg",
+    "gal-V-104-2": "img/v104-g2.jpg",
+    "gal-V-104-3": "img/v104-g3.jpg",
+    "gal-V-104-4": "img/v104-g4.jpg"
   }
 };
