@@ -38907,6 +38907,358 @@ window.VETRINE = {
         "gal-V-104-3",
         "gal-V-104-4"
       ]
+    },
+    {
+      "id": "V-105",
+      "n": "Tenuta Moriano",
+      "cat": "vino",
+      "cat2": "olio",
+      "reg": "Toscana",
+      "city": "Montespertoli (FI)",
+      "lat": 43.633,
+      "lng": 11.089,
+      "y": 1990,
+      "certs": [
+        "Chianti Montespertoli DOCG",
+        "Toscana IGT"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Tenuta Moriano è un'azienda agricola a conduzione familiare nel cuore del Chianti, a Montespertoli, tra Firenze, Siena e San Gimignano. È di proprietà della famiglia Panconesi, originaria del Chianti e legata alle proprie radici contadine, che ha rilevato la tenuta nel 1990 trasformandola in un'azienda organizzata per la viticoltura moderna. I terreni si estendono per 130 ettari, 20 dei quali a vigneto, a 250-280 metri di quota su sabbie e tufi marini pliocenici. Da qui nascono il Chianti Montespertoli DOCG, prodotto in quantità limitate, e una famiglia di rossi Toscana IGT, dal cru Tufesco di Cabernet Sauvignon al Pensiero, all'Infinito e al Magnifico. In cantina le uve fermentano in tini d'acciaio a temperatura controllata, mentre i vini migliori invecchiano nella barricaia, in botti e barriques di rovere. Completano la gamma un rosato, uno spumante, la grappa di Chianti, il liquore di vino Incanto e l'olio extravergine Lira, da olive Frantoio, Leccino e Moraiolo raccolte a mano e frante con macine in pietra. La tenuta è anche agriturismo, con cantina ed enoteca aperte per visite e degustazioni.",
+        "en": "Tenuta Moriano is a family-run farm in the heart of Chianti, in Montespertoli, between Florence, Siena and San Gimignano. It belongs to the Panconesi family, natives of Chianti with deep farming roots, who took over the estate in 1990 and turned it into a business organised for modern winegrowing. The land covers 130 hectares, 20 of them under vine, at 250-280 metres on Pliocene marine sands and tuff. From here come Chianti Montespertoli DOCG, made in limited quantities, and a family of Toscana IGT reds, from the Tufesco Cabernet Sauvignon cru to Pensiero, Infinito and Magnifico. In the cellar the grapes ferment in temperature-controlled steel vats, while the best wines age in the barrel room, in oak casks and barriques. The range is completed by a rosé, a sparkling wine, Chianti grappa, the Incanto wine liqueur and Lira extra virgin olive oil, from Frantoio, Leccino and Moraiolo olives picked by hand and crushed with stone mills. The estate is also an agriturismo, with cellar and wine shop open for visits and tastings.",
+        "de": "Tenuta Moriano ist ein Familienbetrieb im Herzen des Chianti, in Montespertoli zwischen Florenz, Siena und San Gimignano. Er gehört der Familie Panconesi, die aus dem Chianti stammt und tief in der Landwirtschaft verwurzelt ist; sie übernahm das Gut 1990 und machte daraus einen Betrieb für modernen Weinbau. Die Flächen umfassen 130 Hektar, davon 20 Hektar Reben, auf 250-280 Metern Höhe auf pliozänen Meeressanden und Tuff. Hier entstehen der Chianti Montespertoli DOCG, in begrenzter Menge erzeugt, und eine Reihe von Rotweinen Toscana IGT, vom Cru Tufesco aus Cabernet Sauvignon bis zu Pensiero, Infinito und Magnifico. Im Keller gären die Trauben in temperaturgesteuerten Edelstahltanks, die besten Weine reifen im Barriquekeller in Eichenfässern und Barriques. Abgerundet wird das Sortiment durch einen Rosé, einen Schaumwein, Grappa di Chianti, den Weinlikör Incanto und das native Olivenöl extra Lira aus handgepflückten Oliven der Sorten Frantoio, Leccino und Moraiolo, mit Steinmühlen gemahlen. Das Gut ist auch ein Agriturismo, mit Keller und Vinothek für Besuche und Verkostungen."
+      },
+      "sub": [
+        {
+          "k": "igt",
+          "cat": "vino",
+          "n": {
+            "it": "Rossi Toscana IGT",
+            "en": "Toscana IGT reds",
+            "de": "Rotweine Toscana IGT"
+          }
+        },
+        {
+          "k": "chianti",
+          "cat": "vino",
+          "n": {
+            "it": "Chianti DOCG",
+            "en": "Chianti DOCG",
+            "de": "Chianti DOCG"
+          }
+        },
+        {
+          "k": "rosato",
+          "cat": "vino",
+          "n": {
+            "it": "Rosato e spumante",
+            "en": "Rosé and sparkling",
+            "de": "Rosé und Schaumwein"
+          }
+        },
+        {
+          "k": "distillati",
+          "cat": "liquori",
+          "n": {
+            "it": "Grappa e liquore",
+            "en": "Grappa and liqueur",
+            "de": "Grappa und Likör"
+          }
+        },
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Tenuta Moriano, Tufesco Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Pensiero Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Infinito Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Magnifico Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Sogno Merlot Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, San Lorenzo Sangiovese Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Passione Syrah Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Moriano Rosso Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Toscano Rosso Toscana IGT",
+          "bottiglia · 0,75 l",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Toscano Rosso nel fiasco",
+          "fiasco impagliato",
+          "igt"
+        ],
+        [
+          "Tenuta Moriano, Chianti Montespertoli Riserva DOCG",
+          "bottiglia · 0,75 l",
+          "chianti"
+        ],
+        [
+          "Tenuta Moriano, Chianti Montespertoli DOCG",
+          "bottiglia · 0,75 l",
+          "chianti"
+        ],
+        [
+          "Tenuta Moriano, Chianti Il Boscaccio DOCG",
+          "bottiglia · 0,75 l",
+          "chianti"
+        ],
+        [
+          "Tenuta Moriano, Cortesia Rosato Toscana IGT",
+          "bottiglia · 0,75 l",
+          "rosato"
+        ],
+        [
+          "Tenuta Moriano, Bibì Spumante Extra Dry",
+          "bottiglia · 0,75 l",
+          "rosato"
+        ],
+        [
+          "Tenuta Moriano, Grappa di Chianti",
+          "bottiglia",
+          "distillati"
+        ],
+        [
+          "Tenuta Moriano, Incanto Liquore di vino",
+          "bottiglia",
+          "distillati"
+        ],
+        [
+          "Tenuta Moriano, Olio extravergine di oliva Lira",
+          "bottiglia",
+          "olio"
+        ]
+      ],
+      "pd": {
+        "V-105-0": {
+          "d": {
+            "it": "Il cru della tenuta: Cabernet Sauvignon da vigneti a rese molto basse su sabbie e tufi marini, 20 giorni di macerazione, 12 mesi in barriques di rovere francese e di Slovenia e 12 mesi in bottiglia. Corposo, rotondo ed elegante. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "The estate's cru: Cabernet Sauvignon from very low-yield vineyards on marine sands and tuff, 20 days of maceration, 12 months in French and Slavonian oak barriques and 12 months in bottle. Full-bodied, round and elegant. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Der Cru des Guts: Cabernet Sauvignon aus ertragsarmen Lagen auf Meeressanden und Tuff, 20 Tage Maischestandzeit, 12 Monate in Barriques aus französischer und slowenischer Eiche und 12 Monate auf der Flasche. Vollmundig, rund und elegant. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT",
+            "Cru"
+          ]
+        },
+        "V-105-1": {
+          "d": {
+            "it": "Uvaggio di Sangiovese, Cabernet Sauvignon e Merlot, maturato 12 mesi in botti di rovere francese. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "A blend of Sangiovese, Cabernet Sauvignon and Merlot, matured 12 months in French oak casks. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Cuvée aus Sangiovese, Cabernet Sauvignon und Merlot, 12 Monate in französischen Eichenfässern gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-2": {
+          "d": {
+            "it": "Blend di Sangiovese, Syrah, Merlot e Cabernet Sauvignon, 18 mesi in barriques di rovere francese. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "A blend of Sangiovese, Syrah, Merlot and Cabernet Sauvignon, 18 months in French oak barriques. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Cuvée aus Sangiovese, Syrah, Merlot und Cabernet Sauvignon, 18 Monate in Barriques aus französischer Eiche. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-3": {
+          "d": {
+            "it": "Sangiovese, Merlot e Cabernet Sauvignon, maturato circa 8 mesi in tonneaux di rovere francese. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Sangiovese, Merlot and Cabernet Sauvignon, matured about 8 months in French oak tonneaux. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Sangiovese, Merlot und Cabernet Sauvignon, etwa 8 Monate in Tonneaux aus französischer Eiche gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-4": {
+          "d": {
+            "it": "Merlot in purezza da uve selezionate e raccolte a mano, maturato in botti di rovere francese. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Pure Merlot from selected hand-picked grapes, matured in French oak casks. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Reinsortiger Merlot aus ausgewählten, handgelesenen Trauben, in französischen Eichenfässern gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-5": {
+          "d": {
+            "it": "Sangiovese in purezza, maturato 12 mesi in botti di rovere francese. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Pure Sangiovese, matured 12 months in French oak casks. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Reinsortiger Sangiovese, 12 Monate in französischen Eichenfässern gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-6": {
+          "d": {
+            "it": "Syrah in purezza, maturato in tini d'acciaio per esaltarne il frutto. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Pure Syrah, matured in steel vats to bring out its fruit. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Reinsortiger Syrah, im Edelstahltank ausgebaut, um die Frucht zu betonen. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-7": {
+          "d": {
+            "it": "Sangiovese 70% e Merlot 30%, maturato in botte. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "70% Sangiovese and 30% Merlot, matured in casks. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "70 % Sangiovese und 30 % Merlot, im Fass gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-8": {
+          "d": {
+            "it": "Rosso di uve tradizionali del territorio dai vigneti più giovani, maturato in acciaio: fresco e quotidiano. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "A red from the area's traditional grapes from the youngest vineyards, matured in steel: fresh and easy-drinking. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Rotwein aus traditionellen Rebsorten der Gegend von den jüngsten Lagen, im Stahl ausgebaut: frisch und unkompliziert. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-9": {
+          "d": {
+            "it": "Sangiovese nel classico fiasco toscano impagliato, maturato in tini d'acciaio. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Sangiovese in the classic straw-covered Tuscan fiasco, matured in steel vats. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Sangiovese in der klassischen strohumflochtenen toskanischen Fiasco-Flasche, im Stahltank ausgebaut. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-10": {
+          "d": {
+            "it": "Sangiovese 90%, Merlot 5% e Cabernet 5%, maturato 12 mesi in botti e tonneaux di rovere francese. Prodotto in quantità limitate. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "90% Sangiovese, 5% Merlot and 5% Cabernet, matured 12 months in French oak casks and tonneaux. Made in limited quantities. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "90 % Sangiovese, 5 % Merlot und 5 % Cabernet, 12 Monate in französischen Eichenfässern und Tonneaux gereift. In begrenzter Menge erzeugt. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Chianti DOCG",
+            "Riserva"
+          ]
+        },
+        "V-105-11": {
+          "d": {
+            "it": "Sangiovese 90% e Merlot 10%, maturato in botti di rovere francese. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "90% Sangiovese and 10% Merlot, matured in French oak casks. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "90 % Sangiovese und 10 % Merlot, in französischen Eichenfässern gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Chianti DOCG"
+          ]
+        },
+        "V-105-12": {
+          "d": {
+            "it": "Chianti prodotto in gran parte con uve Sangiovese e maturato in acciaio, espressione semplice della tradizione del territorio. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "A Chianti made mostly from Sangiovese and matured in steel, a straightforward expression of local tradition. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Ein überwiegend aus Sangiovese erzeugter, im Stahl ausgebauter Chianti, schlichter Ausdruck der regionalen Tradition. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Chianti DOCG"
+          ]
+        },
+        "V-105-13": {
+          "d": {
+            "it": "Rosato di Sangiovese, affinato sulle fecce fini a fine fermentazione. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Sangiovese rosé, rested on its fine lees after fermentation. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Rosé aus Sangiovese, nach der Gärung auf der Feinhefe gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Toscana IGT"
+          ]
+        },
+        "V-105-14": {
+          "d": {
+            "it": "Spumante extra dry da Glera e Pinot grigio, con note floreali e agrumate. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Extra dry sparkling wine from Glera and Pinot grigio, with floral and citrus notes. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Extra-dry-Schaumwein aus Glera und Pinot grigio mit floralen und Zitrusnoten. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          }
+        },
+        "V-105-15": {
+          "d": {
+            "it": "Grappa fruttata ed equilibrata, distillata dalle vinacce di Sangiovese della tenuta e maturata in acciaio inox. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "A fruity, balanced grappa distilled from the estate's Sangiovese pomace and matured in stainless steel. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Fruchtiger, ausgewogener Grappa, aus dem Sangiovese-Trester des Guts destilliert und im Edelstahl gereift. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          }
+        },
+        "V-105-16": {
+          "d": {
+            "it": "Vino liquoroso da Merlot 100%: dopo l'affinamento in botte si aggiungono alcol, brandy, zucchero e spezie, per profumi intensi di amarena e note speziate. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "A fortified wine from 100% Merlot: after ageing in cask, alcohol, brandy, sugar and spices are added, giving intense black cherry and spicy aromas. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Likörwein aus 100 % Merlot: Nach dem Fassausbau werden Alkohol, Brandy, Zucker und Gewürze zugesetzt, für intensive Aromen von Sauerkirsche und Gewürzen. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          }
+        },
+        "V-105-17": {
+          "d": {
+            "it": "Olio toscano da olive Frantoio, Leccino e Moraiolo coltivate a Montespertoli a 250 metri, raccolte a mano a inizio novembre e frante con macine in pietra. Fragrante, equilibrato e dai profumi intensi. Prodotto da Tenuta Moriano a Montespertoli (FI), nel Chianti.",
+            "en": "Tuscan oil from Frantoio, Leccino and Moraiolo olives grown in Montespertoli at 250 metres, hand-picked in early November and crushed with stone mills. Fragrant, balanced and intensely aromatic. Made by Tenuta Moriano in Montespertoli (FI), in Chianti.",
+            "de": "Toskanisches Öl aus den Sorten Frantoio, Leccino und Moraiolo aus Montespertoli auf 250 Metern, Anfang November von Hand gepflückt und mit Steinmühlen gemahlen. Duftig, ausgewogen und intensiv im Aroma. Hergestellt von Tenuta Moriano in Montespertoli (FI), im Chianti."
+          },
+          "c": [
+            "Raccolta a mano",
+            "Macine in pietra"
+          ]
+        }
+      },
+      "fonti": [
+        "https://www.tenutamoriano.com/",
+        "https://www.instagram.com/tenutamoriano/"
+      ],
+      "gal": [
+        "gal-V-105-1",
+        "gal-V-105-2",
+        "gal-V-105-3",
+        "gal-V-105-4"
+      ]
     }
   ],
   "IMG": {
@@ -40755,6 +41107,29 @@ window.VETRINE = {
     "gal-V-104-1": "img/v104-g1.jpg",
     "gal-V-104-2": "img/v104-g2.jpg",
     "gal-V-104-3": "img/v104-g3.jpg",
-    "gal-V-104-4": "img/v104-g4.jpg"
+    "gal-V-104-4": "img/v104-g4.jpg",
+    "prod-V-105-0": "img/v105-tufesco.jpg",
+    "prod-V-105-1": "img/v105-pensiero.jpg",
+    "prod-V-105-2": "img/v105-infinito.jpg",
+    "prod-V-105-3": "img/v105-magnifico.jpg",
+    "prod-V-105-4": "img/v105-sogno.jpg",
+    "prod-V-105-5": "img/v105-sanlorenzo.jpg",
+    "prod-V-105-6": "img/v105-passione.jpg",
+    "prod-V-105-7": "img/v105-moriano.jpg",
+    "prod-V-105-8": "img/v105-toscano.jpg",
+    "prod-V-105-9": "img/v105-fiasco.jpg",
+    "prod-V-105-10": "img/v105-riserva.jpg",
+    "prod-V-105-11": "img/v105-chianti.jpg",
+    "prod-V-105-12": "img/v105-boscaccio.jpg",
+    "prod-V-105-13": "img/v105-cortesia.jpg",
+    "prod-V-105-14": "img/v105-bibi.jpg",
+    "prod-V-105-15": "img/v105-grappa.jpg",
+    "prod-V-105-16": "img/v105-incanto.jpg",
+    "prod-V-105-17": "img/v105-olio.jpg",
+    "logo-V-105": "img/v105-logo.png",
+    "gal-V-105-1": "img/v105-g1.jpg",
+    "gal-V-105-2": "img/v105-g2.jpg",
+    "gal-V-105-3": "img/v105-g3.jpg",
+    "gal-V-105-4": "img/v105-g4.jpg"
   }
 };
