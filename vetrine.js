@@ -39407,6 +39407,319 @@ window.VETRINE = {
         "gal-V-107-2",
         "gal-V-107-3"
       ]
+    },
+    {
+      "id": "V-108",
+      "n": "Azienda Agricola La Pira",
+      "cat": "olio",
+      "cat2": "pasta",
+      "reg": "Sicilia",
+      "city": "Canicattini Bagni (SR)",
+      "lat": 37.033,
+      "lng": 15.064,
+      "y": 2010,
+      "certs": [
+        "Presidio Slow Food Olivi Secolari"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "L'Azienda Agricola La Pira si trova in contrada Bagni a Canicattini Bagni, nella provincia di Siracusa, a circa 300 metri di quota affacciata sul golfo di Siracusa. L'azienda è nata nel 2010, ma la produzione di olio della famiglia risale al 1908, quando il bisnonno di Corrado La Pira la avviò nelle campagne aretusee. Oggi il titolare è Giuseppe La Pira, con il figlio Corrado, quarta generazione. Sui 30 ettari di terra l'olivo occupa almeno il 70% del lavoro: quasi 10 ettari di oliveti con circa 200 piante secolari di Zaituna, la varietà autoctona, su terreno carsico. Le olive si raccolgono a ottobre, a mano o con pettini, e si frangono entro 7 ore. Il resto della produzione sono eccellenze del territorio siracusano: carrube, mandorle, legumi come fave, cicerchie, lenticchie e ceci, e grani antichi come il Senatore Cappelli. L'olio extravergine porta il nome della madre di Corrado, Tina. L'azienda aderisce al Presidio Slow Food degli Olivi Secolari, ha ricevuto due attestati di qualità all'Orciolo d'Oro 2020 ed è presente nella guida Gambero Rosso Oli d'Italia 2021.",
+        "en": "Azienda Agricola La Pira is in contrada Bagni at Canicattini Bagni, in the province of Syracuse, about 300 metres above sea level overlooking the Gulf of Syracuse. The farm was founded in 2010, but the family's oil production dates back to 1908, when Corrado La Pira's great-grandfather started it in the Syracusan countryside. Today it is run by Giuseppe La Pira with his son Corrado, the fourth generation. On its 30 hectares, olive growing accounts for at least 70% of the work: almost 10 hectares of groves with about 200 centuries-old trees of Zaituna, the native variety, on karst soil. The olives are picked in October, by hand or with combs, and milled within 7 hours. The rest of the production is made up of local specialities: carobs, almonds, legumes such as broad beans, grass peas, lentils and chickpeas, and ancient grains such as Senatore Cappelli. The extra virgin olive oil bears the name of Corrado's mother, Tina. The farm is part of the Slow Food Presidium for Centuries-Old Olive Trees, received two quality certificates at the Orciolo d'Oro 2020 and is listed in the Gambero Rosso Oli d'Italia 2021 guide.",
+        "de": "Die Azienda Agricola La Pira liegt in der Contrada Bagni in Canicattini Bagni, in der Provinz Syrakus, auf rund 300 Metern Höhe mit Blick auf den Golf von Syrakus. Der Betrieb wurde 2010 gegründet, doch die Olivenölproduktion der Familie reicht bis 1908 zurück, als Corrado La Piras Urgroßvater sie in der Landschaft um Syrakus begann. Heute führt Giuseppe La Pira den Betrieb mit seinem Sohn Corrado, der vierten Generation. Auf 30 Hektar macht der Olivenanbau mindestens 70 % der Arbeit aus: fast 10 Hektar Olivenhaine mit rund 200 jahrhundertealten Bäumen der heimischen Sorte Zaituna auf Karstboden. Die Oliven werden im Oktober von Hand oder mit Kämmen geerntet und innerhalb von 7 Stunden gemahlen. Der Rest der Produktion sind Spezialitäten der Gegend: Johannisbrot, Mandeln, Hülsenfrüchte wie Ackerbohnen, Platterbsen, Linsen und Kichererbsen sowie alte Getreidesorten wie Senatore Cappelli. Das native Olivenöl extra trägt den Namen von Corrados Mutter Tina. Der Betrieb gehört zum Slow-Food-Presidio der jahrhundertealten Olivenbäume, erhielt zwei Qualitätszertifikate beim Orciolo d'Oro 2020 und ist im Gambero-Rosso-Führer Oli d'Italia 2021 gelistet."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        },
+        {
+          "k": "legumi",
+          "cat": "pasta",
+          "n": {
+            "it": "Legumi",
+            "en": "Legumes",
+            "de": "Hülsenfrüchte"
+          }
+        },
+        {
+          "k": "farine",
+          "cat": "pasta",
+          "n": {
+            "it": "Farine e grani antichi",
+            "en": "Flours and ancient grains",
+            "de": "Mehle und alte Getreide"
+          }
+        },
+        {
+          "k": "frutta",
+          "cat": "dolci",
+          "n": {
+            "it": "Frutta a guscio",
+            "en": "Nuts",
+            "de": "Nüsse"
+          }
+        },
+        {
+          "k": "carrubo",
+          "cat": "dolci",
+          "n": {
+            "it": "Carrubo",
+            "en": "Carob",
+            "de": "Johannisbrot"
+          }
+        }
+      ],
+      "p": [
+        [
+          "La Pira, L'olio della Maestra Tina EVO",
+          "lattina · 1 l",
+          "olio"
+        ],
+        [
+          "La Pira, L'olio della Maestra Tina EVO",
+          "bag in box · 3 l",
+          "olio"
+        ],
+        [
+          "La Pira, L'olio della Maestra Tina EVO",
+          "bag in box · 5 l",
+          "olio"
+        ],
+        [
+          "La Pira, Ceci varietà Pascià",
+          "busta · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "La Pira, Lenticchie varietà Itaca",
+          "busta · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "La Pira, Cicerchie di Licodia Eubea",
+          "busta · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "La Pira, Fave varietà Super Simonia",
+          "busta · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "La Pira, Fave decorticate",
+          "busta · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "La Pira, Cicerchia decorticata",
+          "busta · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "La Pira, Semola di grano duro Senatore Cappelli",
+          "sacco · 3 kg / 5 kg",
+          "farine"
+        ],
+        [
+          "La Pira, Farina integrale di grano duro Senatore Cappelli",
+          "sacco · 3 kg / 5 kg",
+          "farine"
+        ],
+        [
+          "La Pira, Farina integrale di cicerchia",
+          "busta · 500 g / 1 kg",
+          "farine"
+        ],
+        [
+          "La Pira, Farina integrale di ceci",
+          "busta · 500 g / 1 kg",
+          "farine"
+        ],
+        [
+          "La Pira, Mandorle sgusciate varietà Supernova",
+          "sottovuoto · 350 g / 750 g",
+          "frutta"
+        ],
+        [
+          "La Pira, Carrube intere",
+          "busta · 1 kg",
+          "carrubo"
+        ],
+        [
+          "La Pira, Farina di polpa di carruba",
+          "busta · 500 g",
+          "carrubo"
+        ],
+        [
+          "La Pira, Sciroppo di carrube Kharrub Vino",
+          "bottiglia · 100 ml",
+          "carrubo"
+        ]
+      ],
+      "pd": {
+        "V-108-0": {
+          "d": {
+            "it": "Extravergine di categoria superiore, 100% italiano dalla Sicilia, ottenuto a freddo con soli procedimenti meccanici e non filtrato. Dedicato a Tina, madre di Corrado La Pira, premiato all'Orciolo d'Oro 2020. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Superior category extra virgin olive oil, 100% Italian from Sicily, cold extracted by mechanical means only and unfiltered. Dedicated to Tina, Corrado La Pira's mother, awarded at the Orciolo d'Oro 2020. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Natives Olivenöl extra der höchsten Kategorie, 100 % italienisch aus Sizilien, kalt und rein mechanisch gewonnen, unfiltriert. Tina gewidmet, der Mutter von Corrado La Pira, ausgezeichnet beim Orciolo d'Oro 2020. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          },
+          "c": [
+            "Estratto a freddo",
+            "Non filtrato",
+            "Orciolo d'Oro 2020"
+          ]
+        },
+        "V-108-1": {
+          "d": {
+            "it": "Extravergine di categoria superiore, 100% italiano dalla Sicilia, ottenuto a freddo con soli procedimenti meccanici e non filtrato. Dedicato a Tina, madre di Corrado La Pira, premiato all'Orciolo d'Oro 2020. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Superior category extra virgin olive oil, 100% Italian from Sicily, cold extracted by mechanical means only and unfiltered. Dedicated to Tina, Corrado La Pira's mother, awarded at the Orciolo d'Oro 2020. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Natives Olivenöl extra der höchsten Kategorie, 100 % italienisch aus Sizilien, kalt und rein mechanisch gewonnen, unfiltriert. Tina gewidmet, der Mutter von Corrado La Pira, ausgezeichnet beim Orciolo d'Oro 2020. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          },
+          "c": [
+            "Estratto a freddo",
+            "Non filtrato",
+            "Orciolo d'Oro 2020"
+          ]
+        },
+        "V-108-2": {
+          "d": {
+            "it": "Extravergine di categoria superiore, 100% italiano dalla Sicilia, ottenuto a freddo con soli procedimenti meccanici e non filtrato. Dedicato a Tina, madre di Corrado La Pira, premiato all'Orciolo d'Oro 2020. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Superior category extra virgin olive oil, 100% Italian from Sicily, cold extracted by mechanical means only and unfiltered. Dedicated to Tina, Corrado La Pira's mother, awarded at the Orciolo d'Oro 2020. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Natives Olivenöl extra der höchsten Kategorie, 100 % italienisch aus Sizilien, kalt und rein mechanisch gewonnen, unfiltriert. Tina gewidmet, der Mutter von Corrado La Pira, ausgezeichnet beim Orciolo d'Oro 2020. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          },
+          "c": [
+            "Estratto a freddo",
+            "Non filtrato",
+            "Orciolo d'Oro 2020"
+          ]
+        },
+        "V-108-3": {
+          "d": {
+            "it": "Ceci coltivati in azienda, legume base della dieta mediterranea. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Chickpeas grown on the farm, a staple legume of the Mediterranean diet. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Im Betrieb angebaute Kichererbsen, Grundpfeiler der Mittelmeerküche. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-4": {
+          "d": {
+            "it": "Lenticchie coltivate in azienda nelle campagne di Canicattini Bagni. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Lentils grown on the farm in the Canicattini Bagni countryside. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Im Betrieb angebaute Linsen aus der Landschaft von Canicattini Bagni. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-5": {
+          "d": {
+            "it": "Legume antico tipico del territorio siciliano, ottimo per zuppe e minestre tradizionali. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "An ancient legume typical of Sicily, ideal for traditional soups. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Alte, für Sizilien typische Hülsenfrucht, ideal für traditionelle Suppen. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-6": {
+          "d": {
+            "it": "Fave dolci e delicate, ricche di ferro, per zuppe di legumi. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Sweet, delicate broad beans, rich in iron, for legume soups. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Süße, zarte Ackerbohnen, eisenreich, für Hülsenfruchtsuppen. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-7": {
+          "d": {
+            "it": "Fave senza buccia, pronte per macco e purè. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Hulled broad beans, ready for macco and purées. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Geschälte Ackerbohnen, bereit für Macco und Pürees. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-8": {
+          "d": {
+            "it": "Cicerchie decorticate, di cottura più rapida. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Hulled grass peas, quicker to cook. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Geschälte Platterbsen, schneller gar. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-9": {
+          "d": {
+            "it": "Semola dal grano antico Senatore Cappelli coltivato in azienda, per pane e pasta fatta in casa. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Semolina from the ancient Senatore Cappelli wheat grown on the farm, for bread and homemade pasta. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Hartweizengrieß aus der alten Sorte Senatore Cappelli aus eigenem Anbau, für Brot und hausgemachte Pasta. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          },
+          "c": [
+            "Grano antico"
+          ]
+        },
+        "V-108-10": {
+          "d": {
+            "it": "Farina integrale dal grano antico Senatore Cappelli coltivato in azienda. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Wholemeal flour from the ancient Senatore Cappelli wheat grown on the farm. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Vollkornmehl aus der alten Hartweizensorte Senatore Cappelli aus eigenem Anbau. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          },
+          "c": [
+            "Grano antico"
+          ]
+        },
+        "V-108-11": {
+          "d": {
+            "it": "Farina integrale ottenuta dalle cicerchie dell'azienda. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Wholemeal flour from the farm's grass peas. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Vollkornmehl aus den Platterbsen des Betriebs. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-12": {
+          "d": {
+            "it": "Farina integrale di ceci, per panelle, farinate e impasti. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Wholemeal chickpea flour, for panelle, farinata and doughs. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Vollkorn-Kichererbsenmehl für Panelle, Farinata und Teige. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-13": {
+          "d": {
+            "it": "Mandorle siciliane sgusciate e non pelate, in confezione sottovuoto. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Sicilian almonds, shelled but unpeeled, vacuum packed. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Sizilianische Mandeln, geschält, aber nicht enthäutet, vakuumverpackt. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-14": {
+          "d": {
+            "it": "Carrube siciliane intere, snack naturale e sano. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Whole Sicilian carobs, a natural and healthy snack. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Ganze sizilianische Johannisbrotschoten, ein natürlicher, gesunder Snack. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-15": {
+          "d": {
+            "it": "Farina dalla polpa delle carrube dell'azienda, per dolci e impasti. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Flour from the pulp of the farm's carobs, for cakes and doughs. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Mehl aus dem Fruchtfleisch der Johannisbrotschoten des Betriebs, für Kuchen und Teige. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        },
+        "V-108-16": {
+          "d": {
+            "it": "Sciroppo di carrube siciliano, da abbinare a crespelle, zeppole, carni rosse al sangue e formaggi stagionati. Prodotto dall'Azienda Agricola La Pira a Canicattini Bagni (SR).",
+            "en": "Sicilian carob syrup, to pair with crêpes, zeppole, rare red meat and aged cheeses. Made by Azienda Agricola La Pira in Canicattini Bagni (SR).",
+            "de": "Sizilianischer Johannisbrotsirup zu Crespelle, Zeppole, blutig gebratenem rotem Fleisch und gereiften Käsen. Hergestellt von der Azienda Agricola La Pira in Canicattini Bagni (SR)."
+          }
+        }
+      },
+      "fonti": [
+        "https://aziendaagricolalapira.it/",
+        "https://www.instagram.com/aziendaagricolalapira/"
+      ],
+      "gal": [
+        "gal-V-108-1",
+        "gal-V-108-2",
+        "gal-V-108-3",
+        "gal-V-108-4",
+        "gal-V-108-5"
+      ]
     }
   ],
   "IMG": {
@@ -41289,6 +41602,29 @@ window.VETRINE = {
     "logo-V-107": "img/v107-logo.png",
     "gal-V-107-1": "img/v107-g1.jpg",
     "gal-V-107-2": "img/v107-g2.jpg",
-    "gal-V-107-3": "img/v107-g3.jpg"
+    "gal-V-107-3": "img/v107-g3.jpg",
+    "prod-V-108-0": "img/v108-olio1l.jpg",
+    "prod-V-108-1": "img/v108-bib3l.jpg",
+    "prod-V-108-2": "img/v108-bib5l.jpg",
+    "prod-V-108-3": "img/v108-ceci.jpg",
+    "prod-V-108-4": "img/v108-lenticchie.jpg",
+    "prod-V-108-5": "img/v108-cicerchia.jpg",
+    "prod-V-108-6": "img/v108-fave.jpg",
+    "prod-V-108-7": "img/v108-favedec.jpg",
+    "prod-V-108-8": "img/v108-cicerchiadec.jpg",
+    "prod-V-108-9": "img/v108-semola.jpg",
+    "prod-V-108-10": "img/v108-integrale.jpg",
+    "prod-V-108-11": "img/v108-farcicerchia.jpg",
+    "prod-V-108-12": "img/v108-farceci.jpg",
+    "prod-V-108-13": "img/v108-mandorle.jpg",
+    "prod-V-108-14": "img/v108-carrube.jpg",
+    "prod-V-108-15": "img/v108-farcarruba.jpg",
+    "prod-V-108-16": "img/v108-sciroppo.jpg",
+    "logo-V-108": "img/v108-logo.png",
+    "gal-V-108-1": "img/v108-g1.jpg",
+    "gal-V-108-2": "img/v108-g2.jpg",
+    "gal-V-108-3": "img/v108-g3.jpg",
+    "gal-V-108-4": "img/v108-g4.jpg",
+    "gal-V-108-5": "img/v108-g5.jpg"
   }
 };
