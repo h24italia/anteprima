@@ -39339,6 +39339,74 @@ window.VETRINE = {
         "gal-V-106-2",
         "gal-V-106-3"
       ]
+    },
+    {
+      "id": "V-107",
+      "n": "Jugale - Azienda Agricola Salvatore Carvelli",
+      "cat": "olio",
+      "reg": "Calabria",
+      "city": "Mesoraca (KR)",
+      "lat": 39.08,
+      "lng": 16.79,
+      "y": null,
+      "certs": [
+        "Biologico",
+        "IGP Calabria"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Jugale è l'olio extravergine di oliva dell'Azienda Agricola Salvatore Carvelli, realtà a gestione familiare di Mesoraca, in provincia di Crotone. Il nome è un tributo al nonno Salvatore Carvelli, fondatore dell'azienda, che in paese tutti chiamavano \"Jugale\": un uomo semplice e autentico, legato alla terra e al lavoro. L'azienda coltiva con metodo biologico certificato, senza pesticidi chimici né OGM, secondo una filiera integrata e tutta locale: oltre agli ulivi ci sono cereali come frumento, orzo, avena e mais, agrumi, erba medica e un allevamento di ovini biologici. Jugale è un monocultivar Carolea biologico a denominazione IGP Calabria, da olive selezionate e raccolte a mano, estratto a freddo, con acidità sotto l'1%. Ha ottenuto la Silver Medal 2026 all'EVO International Olive Oil Contest (IOOC) e il riconoscimento al Premio Oleario di San Vincenzo La Costa.",
+        "en": "Jugale is the extra virgin olive oil of Azienda Agricola Salvatore Carvelli, a family-run farm in Mesoraca, in the province of Crotone. The name pays tribute to grandfather Salvatore Carvelli, the farm's founder, whom everyone in town called \"Jugale\": a simple, genuine man devoted to the land and to work. The farm is certified organic, with no chemical pesticides or GMOs, and runs an integrated, fully local supply chain: besides the olive trees it grows cereals such as wheat, barley, oats and maize, citrus fruit and alfalfa, and raises organic sheep. Jugale is an organic Carolea monocultivar with the PGI Calabria designation, from selected hand-picked olives, cold extracted, with acidity below 1%. It won a Silver Medal 2026 at the EVO International Olive Oil Contest (IOOC) and an award at the Premio Oleario in San Vincenzo La Costa.",
+        "de": "Jugale ist das native Olivenöl extra der Azienda Agricola Salvatore Carvelli, eines Familienbetriebs in Mesoraca in der Provinz Crotone. Der Name ist eine Hommage an Großvater Salvatore Carvelli, den Gründer des Betriebs, den im Ort alle \"Jugale\" nannten: ein einfacher, aufrichtiger Mann, der Land und Arbeit verbunden war. Der Betrieb ist biologisch zertifiziert, ohne chemische Pestizide und GVO, mit einer integrierten, ganz lokalen Lieferkette: Neben den Olivenbäumen werden Getreide wie Weizen, Gerste, Hafer und Mais, Zitrusfrüchte und Luzerne angebaut und Bio-Schafe gehalten. Jugale ist ein biologisches Monocultivar-Öl aus Carolea mit der g.g.A. Calabria, aus ausgewählten, handgepflückten Oliven, kalt extrahiert, mit einer Säure unter 1 %. Es erhielt die Silver Medal 2026 beim EVO International Olive Oil Contest (IOOC) und eine Auszeichnung beim Premio Oleario in San Vincenzo La Costa."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Jugale, Olio extravergine di oliva biologico IGP Calabria",
+          "bottiglia · 500 ml",
+          "olio"
+        ]
+      ],
+      "pd": {
+        "V-107-0": {
+          "d": {
+            "it": "Monocultivar Carolea 100% calabrese da agricoltura biologica, da olive selezionate e raccolte a mano, estratto a freddo, con acidità inferiore all'1%. Ideale a crudo su bruschette e insalate e per la cucina degli chef. Silver Medal 2026 all'EVO IOOC. Prodotto dall'Azienda Agricola Salvatore Carvelli a Mesoraca (KR).",
+            "en": "100% Calabrian Carolea monocultivar from organic farming, from selected hand-picked olives, cold extracted, with acidity below 1%. Ideal raw on bruschetta and salads and in chefs' cooking. Silver Medal 2026 at EVO IOOC. Made by Azienda Agricola Salvatore Carvelli in Mesoraca (KR).",
+            "de": "Monocultivar aus 100 % kalabrischer Carolea aus biologischem Anbau, aus ausgewählten, handgepflückten Oliven, kalt extrahiert, mit einer Säure unter 1 %. Ideal roh auf Bruschetta und Salaten und in der Profiküche. Silver Medal 2026 beim EVO IOOC. Hergestellt von der Azienda Agricola Salvatore Carvelli in Mesoraca (KR)."
+          },
+          "c": [
+            "Biologico",
+            "IGP Calabria",
+            "Estratto a freddo",
+            "Silver Medal EVO IOOC 2026"
+          ]
+        }
+      },
+      "fonti": [
+        "https://www.aziendaagricolasalvatorecarvelli.it/",
+        "https://www.instagram.com/oliojugale/"
+      ],
+      "gal": [
+        "gal-V-107-1",
+        "gal-V-107-2",
+        "gal-V-107-3"
+      ]
     }
   ],
   "IMG": {
@@ -41216,6 +41284,11 @@ window.VETRINE = {
     "logo-V-106": "img/v106-logo.png",
     "gal-V-106-1": "img/v106-g1.jpg",
     "gal-V-106-2": "img/v106-g2.jpg",
-    "gal-V-106-3": "img/v106-g3.jpg"
+    "gal-V-106-3": "img/v106-g3.jpg",
+    "prod-V-107-0": "img/v107-jugale.jpg",
+    "logo-V-107": "img/v107-logo.png",
+    "gal-V-107-1": "img/v107-g1.jpg",
+    "gal-V-107-2": "img/v107-g2.jpg",
+    "gal-V-107-3": "img/v107-g3.jpg"
   }
 };
