@@ -39259,6 +39259,86 @@ window.VETRINE = {
         "gal-V-105-3",
         "gal-V-105-4"
       ]
+    },
+    {
+      "id": "V-106",
+      "n": "Podere Colle",
+      "cat": "olio",
+      "reg": "Toscana",
+      "city": "Scandicci (FI)",
+      "lat": 43.735,
+      "lng": 11.163,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#bfcf70",
+      "d": {
+        "it": "Podere Colle produce olio extravergine di oliva sulle colline fiorentine, a San Martino alla Palma, nel comune di Scandicci. Gli olivi sono coltivati con metodo biologico, le olive si raccolgono a mano e ogni fase della lavorazione segue il rispetto della terra, della biodiversità e della qualità. Le cultivar sono quelle della tradizione toscana: Frantoio, Moraiolo, Leccino, Leccio del Corno e Pendolino. Dalla stessa terra nascono due oli dal carattere diverso: Luce del Colle, da olive verdi a raccolta precoce, frante entro poche ore ed estratte sotto i 25 °C, e Olio Novo, dalla raccolta tradizionale, disponibile filtrato o non filtrato. L'olio riposa in serbatoi di acciaio inox, al riparo da luce e calore, e le analisi di laboratorio della raccolta 2026 sono pubblicate per intero. L'etichetta è stata disegnata da Ferruccio Fontanelli, pittore fiorentino del Novecento vicino ai pittori di San Frediano e nonno della famiglia: un pezzo di storia familiare che unisce arte, terra e lavoro.",
+        "en": "Podere Colle produces extra virgin olive oil in the hills of Florence, at San Martino alla Palma in the municipality of Scandicci. The olive trees are grown organically, the olives are picked by hand and every stage of production respects the land, biodiversity and quality. The cultivars are those of the Tuscan tradition: Frantoio, Moraiolo, Leccino, Leccio del Corno and Pendolino. The same land gives two oils of different character: Luce del Colle, from green olives picked early, milled within a few hours and extracted below 25 °C, and Olio Novo, from the traditional harvest, available filtered or unfiltered. The oil rests in stainless steel tanks away from light and heat, and the full laboratory analysis of the 2026 harvest is published. The label was designed by Ferruccio Fontanelli, a twentieth-century Florentine painter close to the San Frediano painters and the family's grandfather: a piece of family history bringing together art, land and work.",
+        "de": "Podere Colle erzeugt natives Olivenöl extra in den Hügeln von Florenz, in San Martino alla Palma in der Gemeinde Scandicci. Die Olivenbäume werden biologisch bewirtschaftet, die Oliven von Hand gepflückt, und jeder Arbeitsschritt achtet auf Boden, Artenvielfalt und Qualität. Die Sorten sind die der toskanischen Tradition: Frantoio, Moraiolo, Leccino, Leccio del Corno und Pendolino. Aus demselben Land entstehen zwei Öle mit unterschiedlichem Charakter: Luce del Colle aus früh geernteten grünen Oliven, innerhalb weniger Stunden gemahlen und unter 25 °C extrahiert, und Olio Novo aus der traditionellen Ernte, filtriert oder unfiltriert erhältlich. Das Öl lagert in Edelstahltanks, geschützt vor Licht und Wärme, und die vollständige Laboranalyse der Ernte 2026 ist veröffentlicht. Das Etikett entwarf Ferruccio Fontanelli, Florentiner Maler des 20. Jahrhunderts aus dem Umfeld der Maler von San Frediano und Großvater der Familie: ein Stück Familiengeschichte, das Kunst, Land und Arbeit verbindet."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Podere Colle, Luce del Colle Olio EVO Premium 2026",
+          "bottiglia · 1 l",
+          "olio"
+        ],
+        [
+          "Podere Colle, Olio Novo 2026 Olio EVO Toscano",
+          "latta · 5 l",
+          "olio"
+        ]
+      ],
+      "pd": {
+        "V-106-0": {
+          "d": {
+            "it": "Extravergine filtrato prodotto in quantità limitata, da olive verdi a raccolta precoce di Frantoio, Moraiolo, Leccino, Leccio del Corno e Pendolino, frante entro poche ore ed estratte sotto i 25 °C. Intenso e deciso, da gustare a crudo su pane caldo, verdure e zuppe di legumi. Analisi Olivolab 2026: acidità 0,21%. Prodotto da Podere Colle a San Martino alla Palma, Scandicci (FI).",
+            "en": "A filtered extra virgin oil made in limited quantities, from early-harvested green olives of Frantoio, Moraiolo, Leccino, Leccio del Corno and Pendolino, milled within a few hours and extracted below 25 °C. Intense and bold, to enjoy raw on warm bread, vegetables and legume soups. Olivolab 2026 analysis: acidity 0.21%. Made by Podere Colle at San Martino alla Palma, Scandicci (FI).",
+            "de": "Filtriertes natives Olivenöl extra in begrenzter Menge, aus früh geernteten grünen Oliven der Sorten Frantoio, Moraiolo, Leccino, Leccio del Corno und Pendolino, innerhalb weniger Stunden gemahlen und unter 25 °C extrahiert. Intensiv und kräftig, roh auf warmem Brot, Gemüse und Hülsenfruchtsuppen. Analyse Olivolab 2026: Säure 0,21 %. Hergestellt von Podere Colle in San Martino alla Palma, Scandicci (FI)."
+          },
+          "c": [
+            "Raccolta precoce",
+            "Estratto a freddo",
+            "Metodo biologico"
+          ]
+        },
+        "V-106-1": {
+          "d": {
+            "it": "L'extravergine per la tavola di ogni giorno, dalla raccolta tradizionale delle olive degli oliveti di famiglia, estratto a freddo e disponibile filtrato o non filtrato. Gusto toscano con nota piccante e sentori erbacei e di carciofo fresco. Prodotto da Podere Colle a San Martino alla Palma, Scandicci (FI).",
+            "en": "The extra virgin oil for everyday cooking, from the traditional harvest of the family's olive groves, cold extracted and available filtered or unfiltered. Tuscan taste with a peppery note and hints of grass and fresh artichoke. Made by Podere Colle at San Martino alla Palma, Scandicci (FI).",
+            "de": "Das native Olivenöl extra für den Alltag, aus der traditionellen Ernte der familieneigenen Olivenhaine, kalt extrahiert, filtriert oder unfiltriert erhältlich. Toskanischer Geschmack mit pikanter Note und Anklängen von Gras und frischer Artischocke. Hergestellt von Podere Colle in San Martino alla Palma, Scandicci (FI)."
+          },
+          "c": [
+            "Estratto a freddo",
+            "Metodo biologico"
+          ]
+        }
+      },
+      "fonti": [
+        "https://poderecolle.com/",
+        "https://www.instagram.com/poderecolle/"
+      ],
+      "gal": [
+        "gal-V-106-1",
+        "gal-V-106-2",
+        "gal-V-106-3"
+      ]
     }
   ],
   "IMG": {
@@ -41130,6 +41210,12 @@ window.VETRINE = {
     "gal-V-105-1": "img/v105-g1.jpg",
     "gal-V-105-2": "img/v105-g2.jpg",
     "gal-V-105-3": "img/v105-g3.jpg",
-    "gal-V-105-4": "img/v105-g4.jpg"
+    "gal-V-105-4": "img/v105-g4.jpg",
+    "prod-V-106-0": "img/v106-luce.jpg",
+    "prod-V-106-1": "img/v106-novo.jpg",
+    "logo-V-106": "img/v106-logo.png",
+    "gal-V-106-1": "img/v106-g1.jpg",
+    "gal-V-106-2": "img/v106-g2.jpg",
+    "gal-V-106-3": "img/v106-g3.jpg"
   }
 };
