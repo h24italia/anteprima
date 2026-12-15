@@ -39721,6 +39721,286 @@ window.VETRINE = {
         "gal-V-108-4",
         "gal-V-108-5"
       ]
+    },
+    {
+      "id": "V-109",
+      "n": "Frantoio di Sant'Agata d'Oneglia",
+      "cat": "olio",
+      "cat2": "conserve",
+      "reg": "Liguria",
+      "city": "Imperia (IM)",
+      "lat": 43.896,
+      "lng": 7.996,
+      "y": 1827,
+      "certs": [
+        "Riviera Ligure DOP",
+        "Biologico"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Il Frantoio di Sant'Agata d'Oneglia è il frantoio della famiglia Mela a Sant'Agata, sulle colline alle spalle di Imperia, nella Riviera di Ponente. La famiglia produce olio dal 1827, quando i Mela cominciarono a frangere le olive taggiasche con la pressa in pietra del paese, che si può vedere ancora oggi. Negli anni Ottanta il frantoio è stato ripreso da Antonio e Paola Mela e oggi lo guidano le figlie Cristiana e Serena. La famiglia coltiva parcelle a quote diverse, tra 200 e 600 metri, sui terrazzamenti e i muretti a secco tipici della Liguria, per avere olive dal carattere diverso a seconda dell'altitudine. Le olive arrivano al frantoio poche ore dopo la raccolta, si lavano solo con acqua, si frangono a freddo e l'olio riposa in acciaio inox, al buio e a temperatura costante. Accanto agli extravergini monocultivar Taggiasca, dal Riviera Ligure DOP ai Gran Cru da un solo uliveto, il frantoio prepara olive taggiasche in salamoia e denocciolate, paté e dolci delle feste, alcuni nati dalla collaborazione con lo chef Enrico Marmo.",
+        "en": "Frantoio di Sant'Agata d'Oneglia is the Mela family's olive mill in Sant'Agata, in the hills behind Imperia on the Riviera di Ponente. The family has been making oil since 1827, when the Melas began milling Taggiasca olives with the village stone press, which can still be seen today. In the 1980s the mill was taken over by Antonio and Paola Mela, and today it is run by their daughters Cristiana and Serena. The family farms plots at different altitudes, between 200 and 600 metres, on the terraces and dry stone walls typical of Liguria, to obtain olives whose character changes with the altitude. The olives reach the mill a few hours after picking, are washed with water only and cold-milled, and the oil rests in stainless steel, in the dark and at a constant temperature. Alongside the Taggiasca single-variety extra virgin oils, from the Riviera Ligure PDO to the Gran Cru from a single grove, the mill prepares Taggiasca olives in brine and pitted, pâté and festive sweets, some created with chef Enrico Marmo.",
+        "de": "Der Frantoio di Sant'Agata d'Oneglia ist die Ölmühle der Familie Mela in Sant'Agata, in den Hügeln hinter Imperia an der Riviera di Ponente. Die Familie stellt seit 1827 Öl her, als die Melas begannen, Taggiasca-Oliven mit der steinernen Dorfpresse zu mahlen, die man noch heute sehen kann. In den 1980er-Jahren übernahmen Antonio und Paola Mela die Mühle, heute führen sie ihre Töchter Cristiana und Serena. Die Familie bewirtschaftet Parzellen in verschiedenen Höhen zwischen 200 und 600 Metern, auf den für Ligurien typischen Terrassen und Trockenmauern, um Oliven mit je nach Höhenlage unterschiedlichem Charakter zu erhalten. Die Oliven kommen wenige Stunden nach der Ernte in die Mühle, werden nur mit Wasser gewaschen und kalt gemahlen, und das Öl ruht in Edelstahl, im Dunkeln und bei konstanter Temperatur. Neben den sortenreinen nativen Olivenölen extra aus Taggiasca, vom Riviera Ligure g.U. bis zu den Gran Cru aus einem einzigen Hain, bereitet die Mühle Taggiasca-Oliven in Salzlake und entsteint, Pâté und Festtagssüßigkeiten zu, einige gemeinsam mit Küchenchef Enrico Marmo entwickelt."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        },
+        {
+          "k": "conserve",
+          "cat": "conserve",
+          "n": {
+            "it": "Olive taggiasche e conserve",
+            "en": "Taggiasca olives and preserves",
+            "de": "Taggiasca-Oliven und Konserven"
+          }
+        },
+        {
+          "k": "dolci",
+          "cat": "dolci",
+          "n": {
+            "it": "Dolci delle feste",
+            "en": "Festive sweets",
+            "de": "Festtagssüßigkeiten"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Frantoio di Sant'Agata, Cru Musicale Olio EVO",
+          "bottiglia · 0,5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Riviera Ligure DOP Riviera dei Fiori",
+          "bottiglia · 0,1 l / 0,25 l / 0,5 l / 0,75 l / 3 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Oro Taggiasco Sant'Agata",
+          "bottiglia · 0,1 l / 0,25 l / 0,5 l / 0,75 l / 3 l / 5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Gran Cru Taggiasco di Montagna",
+          "bottiglia · 0,5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Gran Cru Taggiasco Damare",
+          "bottiglia · 0,5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Taggiasco Biologico",
+          "bottiglia · 0,5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Olio Novello monocultivar Taggiasca",
+          "bottiglia · 0,5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Buon Frutto",
+          "bottiglia · 0,1 l / 0,25 l / 0,5 l / 0,75 l / 1 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, I Clivi",
+          "bottiglia · 0,25 l / 0,5 l / 0,75 l / 1 l / 3 l / 5 l",
+          "olio"
+        ],
+        [
+          "Frantoio di Sant'Agata, Olive Taggiasca in salamoia",
+          "vasetto · 300 g / 500 g",
+          "conserve"
+        ],
+        [
+          "Frantoio di Sant'Agata, Olive Taggiasca denocciolate",
+          "vasetto · 90 g / 180 g",
+          "conserve"
+        ],
+        [
+          "Frantoio di Sant'Agata, Patè di olive Taggiasca",
+          "vasetto",
+          "conserve"
+        ],
+        [
+          "Frantoio di Sant'Agata, Olive Taggiasca candite denocciolate",
+          "vasetto",
+          "dolci"
+        ],
+        [
+          "Frantoio di Sant'Agata, Pandolce Ligure dello chef Enrico Marmo",
+          "confezione · 500 g",
+          "dolci"
+        ],
+        [
+          "Frantoio di Sant'Agata, Torrone Taggiasco",
+          "astuccio · 150 g",
+          "dolci"
+        ],
+        [
+          "Frantoio di Sant'Agata, La Giardiniera dello chef Enrico Marmo",
+          "vasetto · 300 g / 570 g",
+          "conserve"
+        ],
+        [
+          "Frantoio di Sant'Agata, Fiore del Frantoio",
+          "confezione · 1 kg",
+          "dolci"
+        ]
+      ],
+      "pd": {
+        "V-109-0": {
+          "d": {
+            "it": "Edizione speciale studiata dal mastro oleario Antonio Mela: un extravergine che unisce olive Taggiasca e Frantoio in un olio complesso e bilanciato, con note di fruttato, dolce, piccante, amaro, carciofo e mandorla. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Special edition created by master miller Antonio Mela: an extra virgin oil blending Taggiasca and Frantoio olives into a complex, balanced oil with fruity, sweet, spicy, bitter, artichoke and almond notes. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Sonderedition von Ölmeister Antonio Mela: ein natives Olivenöl extra aus Taggiasca- und Frantoio-Oliven, komplex und ausgewogen, mit fruchtigen, süßen, scharfen, bitteren Noten sowie Artischocke und Mandel. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-1": {
+          "d": {
+            "it": "Il vanto della famiglia Mela: DOP Riviera Ligure Riviera dei Fiori, lavorato a freddo da sole olive taggiasche selezionate e raccolte a mano tra 200 e 600 metri. Fruttato delicato, rotondo, dolce di mandorla e pinolo, appena percettibili amaro e piccante. Acidità inferiore a 0,4%. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "The Mela family's pride: Riviera Ligure PDO Riviera dei Fiori, cold-pressed from hand-picked, selected Taggiasca olives grown between 200 and 600 metres. Delicately fruity and round, sweet with almond and pine nut, with barely noticeable bitterness and spice. Acidity below 0.4%. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Der Stolz der Familie Mela: Riviera Ligure g.U. Riviera dei Fiori, kalt gewonnen aus ausgewählten, handgepflückten Taggiasca-Oliven aus 200 bis 600 Metern Höhe. Zart fruchtig und rund, süß nach Mandel und Pinienkern, mit kaum spürbarer Bitterkeit und Schärfe. Säure unter 0,4 %. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          },
+          "c": [
+            "Riviera Ligure DOP"
+          ]
+        },
+        "V-109-2": {
+          "d": {
+            "it": "Uno dei fiori all'occhiello della famiglia: solo olive taggiasche raccolte a mano intorno a Sant'Agata e lavorate a freddo al frantoio. Gusto delicato, raffinato e aromatico, per i piatti più eleganti. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "One of the family's flagship oils: only Taggiasca olives hand-picked around Sant'Agata and cold-milled at the mill. Delicate, refined and aromatic, for the most elegant dishes. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Eines der Aushängeschilder der Familie: nur Taggiasca-Oliven, von Hand rund um Sant'Agata gepflückt und in der Mühle kalt verarbeitet. Zart, fein und aromatisch, für die elegantesten Gerichte. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-3": {
+          "d": {
+            "it": "Produzione limitata da olive taggiasche di un unico uliveto dell'entroterra. Extravergine fresco e armonioso, fruttato elegante e persistente, note di mandorla fresca e una piccantezza finale ben calibrata. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Limited production from Taggiasca olives of a single inland grove. A fresh, harmonious extra virgin oil, elegantly and persistently fruity, with notes of fresh almond and a well-balanced peppery finish. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Limitierte Produktion aus Taggiasca-Oliven eines einzigen Hains im Hinterland. Frisch und harmonisch, elegant und anhaltend fruchtig, mit Noten frischer Mandel und einer ausgewogenen Schärfe im Abgang. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-4": {
+          "d": {
+            "it": "Solo olive taggiasche raccolte a mano sui terrazzamenti affacciati sul mare. Dolce, morbido e rotondo, con sentori di mandorla e pinolo: ideale a crudo sul pesce. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Only Taggiasca olives hand-picked on terraces overlooking the sea. Sweet, soft and round, with hints of almond and pine nut: ideal raw on fish. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Nur Taggiasca-Oliven, von Hand auf Terrassen mit Meerblick gepflückt. Süß, weich und rund, mit Anklängen von Mandel und Pinienkern: ideal roh zu Fisch. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-5": {
+          "d": {
+            "it": "Extravergine monocultivar Taggiasca da olive coltivate in biologico, prodotto in poche bottiglie con una selezione attentissima del frutto e una lavorazione che ne preserva il profilo sensoriale. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Single-variety Taggiasca extra virgin oil from organically grown olives, made in a few bottles with careful fruit selection and processing that preserves its sensory profile. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Sortenreines natives Olivenöl extra aus biologisch angebauten Taggiasca-Oliven, in kleiner Menge abgefüllt, mit sorgfältiger Auswahl der Früchte und schonender Verarbeitung. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-109-6": {
+          "d": {
+            "it": "Il primo extravergine della nuova annata, dalle primissime olive raccolte tra ottobre e novembre, lavorate entro poche ore, non filtrato e imbottigliato subito. Profumi intensi e colore vivo, da gustare a crudo. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "The first extra virgin oil of the new season, from the very first olives picked between October and November, milled within hours, unfiltered and bottled straight away. Intense aromas and bright colour, best enjoyed raw. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Das erste native Olivenöl extra der neuen Ernte, aus den allerersten Oliven von Oktober und November, innerhalb weniger Stunden verarbeitet, unfiltriert und sofort abgefüllt. Intensive Aromen und leuchtende Farbe, am besten roh. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-7": {
+          "d": {
+            "it": "Extravergine 100% italiano lavorato a freddo da cultivar taggiasche e italiane selezionate. Sapore rotondo e leggermente fruttato, disponibile mosto o filtrato. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "100% Italian extra virgin olive oil, cold-pressed from selected Taggiasca and other Italian cultivars. Round and lightly fruity, available unfiltered or filtered. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Natives Olivenöl extra aus 100 % italienischen Oliven, kalt gewonnen aus ausgewählten Taggiasca- und weiteren italienischen Sorten. Rund und leicht fruchtig, naturtrüb oder filtriert erhältlich. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-8": {
+          "d": {
+            "it": "Extravergine 100% italiano lavorato a freddo da cultivar taggiasche e italiane selezionate. Sapore erbaceo, fresco e leggermente piccante, con la delicatezza tipica degli oli del frantoio. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "100% Italian extra virgin olive oil, cold-pressed from selected Taggiasca and other Italian cultivars. Grassy, fresh and slightly peppery, with the delicacy typical of the mill's oils. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Natives Olivenöl extra aus 100 % italienischen Oliven, kalt gewonnen aus ausgewählten Taggiasca- und weiteren italienischen Sorten. Grasig, frisch und leicht scharf, mit der typischen Feinheit der Öle der Mühle. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-9": {
+          "d": {
+            "it": "Olive taggiasche intere, preparate in salamoia secondo il metodo della tradizione. Gusto morbido ed equilibrato, per aperitivi, taglieri, antipasti e insalate. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Whole Taggiasca olives prepared in brine following the traditional method. Soft, balanced flavour for aperitifs, platters, starters and salads. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Ganze Taggiasca-Oliven, nach traditioneller Methode in Salzlake eingelegt. Weicher, ausgewogener Geschmack für Aperitif, Platten, Vorspeisen und Salate. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-10": {
+          "d": {
+            "it": "Olive taggiasche selezionate, messe in salamoia, denocciolate e conservate in olio extravergine di oliva. Pronte da servire per aperitivi e antipasti o da usare in cucina. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Selected Taggiasca olives, brined, pitted and preserved in extra virgin olive oil. Ready to serve as an aperitif or starter, or to use in cooking. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Ausgewählte Taggiasca-Oliven, in Salzlake eingelegt, entsteint und in nativem Olivenöl extra konserviert. Servierfertig zu Aperitif und Vorspeisen oder zum Kochen. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-11": {
+          "d": {
+            "it": "Patè di olive taggiasche preparato secondo la tradizione ligure e conservato in olio extravergine di oliva. Cremoso e pieno, su crostini o per condire la pasta. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Taggiasca olive pâté made the Ligurian way and preserved in extra virgin olive oil. Creamy and full-flavoured, on crostini or to dress pasta. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Pâté aus Taggiasca-Oliven nach ligurischer Tradition, in nativem Olivenöl extra konserviert. Cremig und vollmundig, auf Crostini oder zu Pasta. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-12": {
+          "d": {
+            "it": "Da una ricetta esclusiva del frantoio, olive taggiasche denocciolate e candite: una proposta originale in cui la dolcezza incontra il carattere dell'oliva, per abbinamenti oltre la cucina tradizionale. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "From an exclusive recipe of the mill, pitted candied Taggiasca olives: an original product where sweetness meets the character of the olive, for pairings beyond traditional cooking. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Nach einem exklusiven Rezept der Mühle: entsteinte, kandierte Taggiasca-Oliven, bei denen Süße auf den Charakter der Olive trifft, für Kombinationen jenseits der klassischen Küche. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-13": {
+          "d": {
+            "it": "Lo chef Enrico Marmo reinterpreta il classico della pasticceria ligure: un pandolce che conserva la bontà della tradizione, arricchito con olive taggiasche candite. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Chef Enrico Marmo reinterprets the Ligurian pastry classic: a pandolce that keeps its traditional goodness, enriched with candied Taggiasca olives. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Küchenchef Enrico Marmo interpretiert den ligurischen Gebäckklassiker neu: ein Pandolce mit traditionellem Geschmack, verfeinert mit kandierten Taggiasca-Oliven. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-14": {
+          "d": {
+            "it": "Torrone con mandorle e olive taggiasche candite, in cui la dolcezza del miele incontra la sapidità dell'oliva. Senza glutine. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Nougat with almonds and candied Taggiasca olives, where the sweetness of honey meets the savoury character of the olive. Gluten free. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Torrone mit Mandeln und kandierten Taggiasca-Oliven, bei dem die Süße des Honigs auf die Würze der Olive trifft. Glutenfrei. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-15": {
+          "d": {
+            "it": "Giardiniera di verdure in agrodolce nata dalla creatività dello chef Enrico Marmo: vivace e croccante, in equilibrio tra acidità, dolcezza e profumi vegetali. Per antipasti e aperitivi. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "Sweet and sour vegetable giardiniera created by chef Enrico Marmo: lively and crunchy, balancing acidity, sweetness and vegetal aromas. For starters and aperitifs. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Süßsaure Gemüse-Giardiniera von Küchenchef Enrico Marmo: lebendig und knackig, im Gleichgewicht zwischen Säure, Süße und Gemüsearomen. Für Vorspeisen und Aperitif. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        },
+        "V-109-16": {
+          "d": {
+            "it": "Il dolce di Natale della famiglia Mela, preparato dalle donne di casa dal 1827: lievitato con lievito madre, olio extravergine monocultivar Taggiasca e uva sultanina, senza canditi. Prodotto dal Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "en": "The Mela family's Christmas cake, made by the women of the house since 1827: leavened with sourdough starter, single-variety Taggiasca extra virgin olive oil and sultanas, without candied fruit. Made by Frantoio di Sant'Agata d'Oneglia, Imperia (IM).",
+            "de": "Der Weihnachtskuchen der Familie Mela, seit 1827 von den Frauen des Hauses gebacken: mit Sauerteig, sortenreinem nativem Olivenöl extra aus Taggiasca und Sultaninen, ohne kandierte Früchte. Hergestellt vom Frantoio di Sant'Agata d'Oneglia, Imperia (IM)."
+          }
+        }
+      },
+      "fonti": [
+        "https://frantoiosantagata.com/",
+        "https://www.instagram.com/frantoio_santagatadoneglia/"
+      ],
+      "gal": [
+        "gal-V-109-1",
+        "gal-V-109-2",
+        "gal-V-109-3",
+        "gal-V-109-4"
+      ]
     }
   ],
   "IMG": {
@@ -41626,6 +41906,28 @@ window.VETRINE = {
     "gal-V-108-2": "img/v108-g2.jpg",
     "gal-V-108-3": "img/v108-g3.jpg",
     "gal-V-108-4": "img/v108-g4.jpg",
-    "gal-V-108-5": "img/v108-g5.jpg"
+    "gal-V-108-5": "img/v108-g5.jpg",
+    "prod-V-109-0": "img/v109-0.jpg",
+    "prod-V-109-1": "img/v109-1.jpg",
+    "prod-V-109-2": "img/v109-2.jpg",
+    "prod-V-109-3": "img/v109-3.jpg",
+    "prod-V-109-4": "img/v109-4.jpg",
+    "prod-V-109-5": "img/v109-5.jpg",
+    "prod-V-109-6": "img/v109-6.jpg",
+    "prod-V-109-7": "img/v109-7.jpg",
+    "prod-V-109-8": "img/v109-8.jpg",
+    "prod-V-109-9": "img/v109-9.jpg",
+    "prod-V-109-10": "img/v109-10.jpg",
+    "prod-V-109-11": "img/v109-11.jpg",
+    "prod-V-109-12": "img/v109-12.jpg",
+    "prod-V-109-13": "img/v109-13.jpg",
+    "prod-V-109-14": "img/v109-14.jpg",
+    "prod-V-109-15": "img/v109-15.jpg",
+    "prod-V-109-16": "img/v109-16.jpg",
+    "logo-V-109": "img/v109-logo.png",
+    "gal-V-109-1": "img/v109-g1.jpg",
+    "gal-V-109-2": "img/v109-g2.jpg",
+    "gal-V-109-3": "img/v109-g3.jpg",
+    "gal-V-109-4": "img/v109-g4.jpg"
   }
 };
