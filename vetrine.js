@@ -40001,6 +40001,624 @@ window.VETRINE = {
         "gal-V-109-3",
         "gal-V-109-4"
       ]
+    },
+    {
+      "id": "V-110",
+      "n": "4 Madonne Caseificio dell'Emilia",
+      "cat": "formaggi",
+      "cat2": "conserve",
+      "reg": "Emilia-Romagna",
+      "city": "Lesignana, Modena (MO)",
+      "lat": 44.663,
+      "lng": 10.968,
+      "y": 1967,
+      "certs": [
+        "Parmigiano Reggiano DOP",
+        "Biologico",
+        "Prodotto di Montagna"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en",
+        "de"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Il 4 Madonne Caseificio dell'Emilia è una cooperativa nata nel 1967 a Lesignana, alle porte di Modena, che produce Parmigiano Reggiano DOP. Negli anni ha unito a sé diversi caseifici della zona e oggi è l'unico, tra i circa 300 caseifici del Consorzio, a produrre in sette stabilimenti, nelle province di Modena, Bologna e Reggio Emilia. Il latte arriva da 75 soci allevatori della zona di produzione, e la sua qualità fa sì che tra il 95 e il 100% delle forme ottenga il marchio Parmigiano Reggiano. Ogni giorno si producono in media 380 forme, circa 140.000 all'anno. Accanto al Parmigiano Reggiano classico, stagionato dai 12 ai 48 mesi, il caseificio produce le linee Prodotto di Montagna, Vacche Rosse, Vacche Brune e Biologico, premiate con medaglie Super Gold e Gold e con il Casello d'Oro, e propone con il proprio marchio aceto balsamico di Modena IGP, creme spalmabili di Parmigiano e ragù.",
+        "en": "4 Madonne Caseificio dell'Emilia is a cooperative founded in 1967 in Lesignana, just outside Modena, that produces Parmigiano Reggiano PDO. Over the years it has merged with several local dairies, and today it is the only one of the Consortium's roughly 300 dairies to produce in seven plants, in the provinces of Modena, Bologna and Reggio Emilia. The milk comes from 75 member farmers in the production area, and its quality means that between 95 and 100% of the wheels earn the Parmigiano Reggiano mark. On average 380 wheels are made every day, around 140,000 a year. Alongside classic Parmigiano Reggiano, aged from 12 to 48 months, the dairy makes the Mountain Product, Vacche Rosse, Vacche Brune and Organic lines, awarded Super Gold and Gold medals and the Casello d'Oro, and offers under its own brand Balsamic Vinegar of Modena PGI, Parmigiano spreads and ragù.",
+        "de": "Die 4 Madonne Caseificio dell'Emilia ist eine 1967 in Lesignana vor den Toren Modenas gegründete Genossenschaft, die Parmigiano Reggiano g.U. herstellt. Im Laufe der Jahre hat sie sich mit mehreren Käsereien der Gegend zusammengeschlossen und ist heute als einzige der rund 300 Käsereien des Konsortiums in sieben Betrieben in den Provinzen Modena, Bologna und Reggio Emilia tätig. Die Milch stammt von 75 Mitgliedsbetrieben aus dem Produktionsgebiet, und dank ihrer Qualität erhalten zwischen 95 und 100 % der Laibe das Parmigiano-Reggiano-Siegel. Täglich entstehen durchschnittlich 380 Laibe, rund 140.000 im Jahr. Neben dem klassischen Parmigiano Reggiano, 12 bis 48 Monate gereift, stellt die Käserei die Linien Bergprodukt, Vacche Rosse, Vacche Brune und Bio her, ausgezeichnet mit Super-Gold- und Gold-Medaillen und dem Casello d'Oro, und bietet unter eigener Marke Aceto Balsamico di Modena g.g.A., Parmigiano-Aufstriche und Ragù an."
+      },
+      "sub": [
+        {
+          "k": "parmigiano",
+          "cat": "formaggi",
+          "n": {
+            "it": "Parmigiano Reggiano DOP",
+            "en": "Parmigiano Reggiano PDO",
+            "de": "Parmigiano Reggiano g.U."
+          }
+        },
+        {
+          "k": "speciali",
+          "cat": "formaggi",
+          "n": {
+            "it": "Montagna, Vacche Rosse, Vacche Brune, Biologico",
+            "en": "Mountain, Vacche Rosse, Vacche Brune, Organic",
+            "de": "Berg, Vacche Rosse, Vacche Brune, Bio"
+          }
+        },
+        {
+          "k": "condimenti",
+          "cat": "conserve",
+          "n": {
+            "it": "Balsamico, creme e ragù",
+            "en": "Balsamic, spreads and ragù",
+            "de": "Balsamico, Cremes und Ragù"
+          }
+        }
+      ],
+      "p": [
+        [
+          "4 Madonne, Parmigiano Reggiano DOP oltre 12 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano DOP oltre 18 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano DOP oltre 24 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano DOP oltre 30 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano DOP oltre 36 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano DOP oltre 40 mesi",
+          "punta sottovuoto · 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano DOP 48 mesi",
+          "punta sottovuoto · 1 kg",
+          "parmigiano"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Prodotto di Montagna oltre 24 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Prodotto di Montagna oltre 30 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Vacche Brune oltre 24 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Vacche Brune oltre 40 mesi",
+          "punta sottovuoto · 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Vacche Rosse oltre 24 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Vacche Rosse oltre 30 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Biologico oltre 24 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Parmigiano Reggiano Biologico oltre 50 mesi",
+          "punta sottovuoto · 0,5 kg / 1 kg",
+          "speciali"
+        ],
+        [
+          "4 Madonne, Aceto Balsamico di Modena IGP",
+          "bottiglia · 250 ml",
+          "condimenti"
+        ],
+        [
+          "4 Madonne, Crema di Balsamico",
+          "bottiglia · 100 ml",
+          "condimenti"
+        ],
+        [
+          "4 Madonne, Delizia del Casaro spalmabile di Parmigiano Reggiano",
+          "vasetto · naturale, funghi porcini, peperoncino, tartufo",
+          "condimenti"
+        ],
+        [
+          "4 Madonne, Ragù 4M",
+          "vasetto · 210 g",
+          "condimenti"
+        ]
+      ],
+      "pd": {
+        "V-110-0": {
+          "d": {
+            "it": "Il più giovane: gusto delicato con profumi di latte fresco ed erba, granulosità bassa, colore giallo paglierino e consistenza tenera. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "The youngest: delicate flavour with aromas of fresh milk and grass, low graininess, straw-yellow colour and a tender texture. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Der jüngste: zarter Geschmack mit Aromen von frischer Milch und Gras, geringe Körnigkeit, strohgelbe Farbe und zarte Konsistenz. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-1": {
+          "d": {
+            "it": "Stagionatura breve-media: dolce e armonioso, ancora morbido, con le prime note di frutta secca. Ideale a tavola e grattugiato. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Short-to-medium ageing: sweet and harmonious, still soft, with the first notes of dried fruit. Ideal at the table and grated. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Kurze bis mittlere Reifung: süß und harmonisch, noch weich, mit ersten Noten von Trockenfrüchten. Ideal pur und gerieben. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-2": {
+          "d": {
+            "it": "Tra i più amati: più friabile e sapido, con un gusto ancora bilanciato, agrodolce, adatto a ogni uso. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "One of the most popular: more crumbly and savoury, with a still balanced, sweet and sour taste, suitable for every use. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Einer der beliebtesten: bröckeliger und würziger, mit noch ausgewogenem, süßsäuerlichem Geschmack, für jede Verwendung. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-3": {
+          "d": {
+            "it": "Stagionatura lunga: pasta friabile e cristalli di tirosina, sapore intenso con note di brodo e frutta secca. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Long ageing: crumbly paste with tyrosine crystals, intense flavour with notes of broth and dried fruit. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Lange Reifung: bröckeliger Teig mit Tyrosinkristallen, intensiver Geschmack mit Noten von Brühe und Trockenfrüchten. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-4": {
+          "d": {
+            "it": "Per gli intenditori: gusto deciso e persistente, aromi di spezie e frutta secca, ottimo in degustazione e con vini strutturati. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "For connoisseurs: bold, persistent flavour, aromas of spices and dried fruit, excellent for tasting and with full-bodied wines. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Für Kenner: kräftiger, anhaltender Geschmack, Aromen von Gewürzen und Trockenfrüchten, hervorragend zur Verkostung und zu kräftigen Weinen. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-5": {
+          "d": {
+            "it": "Stagionatura estrema dalla struttura molto friabile e dal sapore intenso e complesso. Premiato Super Gold per il Parmigiano Reggiano oltre 40 mesi. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Extreme ageing with a very crumbly structure and an intense, complex flavour. Awarded Super Gold for Parmigiano Reggiano over 40 months. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Extreme Reifung mit sehr bröckeliger Struktur und intensivem, komplexem Geschmack. Mit Super Gold für Parmigiano Reggiano über 40 Monate ausgezeichnet. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-6": {
+          "d": {
+            "it": "Una rarità a lunghissima stagionatura: aromi potenti, pasta asciutta e ricca di cristalli, per la degustazione pura. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "A rarity aged for a very long time: powerful aromas, a dry paste rich in crystals, for tasting on its own. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Eine sehr lang gereifte Rarität: kräftige Aromen, trockener, kristallreicher Teig, pur zu genießen. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Parmigiano Reggiano DOP"
+          ]
+        },
+        "V-110-7": {
+          "d": {
+            "it": "Parmigiano Reggiano che porta il marchio Prodotto di Montagna per la sua provenienza, con latte e stagionatura in zona di montagna. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Parmigiano Reggiano bearing the Mountain Product mark for its origin, with milk and ageing in the mountain area. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Parmigiano Reggiano mit dem Siegel Bergprodukt für seine Herkunft, mit Milch und Reifung im Berggebiet. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Prodotto di Montagna"
+          ]
+        },
+        "V-110-8": {
+          "d": {
+            "it": "La versione più stagionata del Prodotto di Montagna: sapore pieno e profumato, pasta friabile. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "The longer-aged version of the Mountain Product: full, fragrant flavour and a crumbly paste. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Die länger gereifte Version des Bergprodukts: voller, duftender Geschmack und bröckeliger Teig. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Prodotto di Montagna"
+          ]
+        },
+        "V-110-9": {
+          "d": {
+            "it": "Dal latte di vacca bruna, razza ideale per il Parmigiano Reggiano: un formaggio gustoso e fine, dal sapore intenso. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "From the milk of Brown Swiss cows, an ideal breed for Parmigiano Reggiano: a tasty, refined cheese with an intense flavour. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Aus der Milch von Braunvieh, einer idealen Rasse für Parmigiano Reggiano: ein schmackhafter, feiner Käse mit intensivem Geschmack. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        },
+        "V-110-10": {
+          "d": {
+            "it": "Il latte di vacca bruna per una lunga stagionatura: aromi intensi e struttura friabile. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Brown Swiss milk for a long ageing: intense aromas and a crumbly structure. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Braunviehmilch für eine lange Reifung: intensive Aromen und bröckelige Struktur. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        },
+        "V-110-11": {
+          "d": {
+            "it": "Formaggio unico e raro, dal latte della vacca Reggiana, la razza storica del Parmigiano Reggiano: dolce, aromatico e persistente. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "A unique, rare cheese from the milk of the Reggiana cow, the historic Parmigiano Reggiano breed: sweet, aromatic and persistent. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Ein einzigartiger, seltener Käse aus der Milch der Reggiana-Kuh, der historischen Rasse des Parmigiano Reggiano: süß, aromatisch und anhaltend. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        },
+        "V-110-12": {
+          "d": {
+            "it": "Vacche Rosse a stagionatura più lunga: gusto ricco e complesso, con note di frutta secca e spezie. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Vacche Rosse aged longer: rich, complex flavour with notes of dried fruit and spice. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Länger gereifter Vacche Rosse: reicher, komplexer Geschmack mit Noten von Trockenfrüchten und Gewürzen. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        },
+        "V-110-13": {
+          "d": {
+            "it": "Stagionato oltre due anni, si fregia del marchio prodotto biologico riconosciuto dal Consorzio del Parmigiano Reggiano. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Aged over two years, it carries the organic product mark recognised by the Parmigiano Reggiano Consortium. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Über zwei Jahre gereift, trägt es das vom Konsortium des Parmigiano Reggiano anerkannte Bio-Siegel. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-110-14": {
+          "d": {
+            "it": "Il biologico alla stagionatura più estrema: aromi profondi e pasta ricca di cristalli. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "The organic cheese at its most extreme ageing: deep aromas and a paste rich in crystals. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Der Bio-Käse in seiner extremsten Reifung: tiefe Aromen und kristallreicher Teig. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-110-15": {
+          "d": {
+            "it": "Condimento a base di mosti d'uva e aceto di vino, per verdure cotte e crude o da usare in cottura. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "A condiment made from grape must and wine vinegar, for cooked and raw vegetables or for cooking. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Würze aus Traubenmost und Weinessig, für gekochtes und rohes Gemüse oder zum Kochen. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          },
+          "c": [
+            "IGP"
+          ]
+        },
+        "V-110-16": {
+          "d": {
+            "it": "Condimento a base di mosto d'uva concentrato e Aceto Balsamico di Modena IGP, ideale per risotti, insalate, gelato e frutta fresca. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "A condiment made from concentrated grape must and Balsamic Vinegar of Modena PGI, ideal for risotto, salads, ice cream and fresh fruit. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Würze aus konzentriertem Traubenmost und Aceto Balsamico di Modena g.g.A., ideal zu Risotto, Salaten, Eis und frischem Obst. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        },
+        "V-110-17": {
+          "d": {
+            "it": "Crema spalmabile con oltre il 40% di Parmigiano Reggiano, al naturale o con funghi porcini, peperoncino o tartufo. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Spreadable cream with over 40% Parmigiano Reggiano, plain or with porcini mushrooms, chilli or truffle. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Streichcreme mit über 40 % Parmigiano Reggiano, natur oder mit Steinpilzen, Chili oder Trüffel. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        },
+        "V-110-18": {
+          "d": {
+            "it": "Ragù con il marchio del caseificio, in sei varianti: capriolo, cervo, anatra, cinghiale, lepre e manzo di razza grigia alpina. Prodotto da 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "en": "Ragù under the dairy's brand, in six versions: roe deer, venison, duck, wild boar, hare and Grey Alpine beef. Made by 4 Madonne Caseificio dell'Emilia, Lesignana (MO).",
+            "de": "Ragù unter der Marke der Käserei in sechs Sorten: Reh, Hirsch, Ente, Wildschwein, Hase und Rind der Grauvieh-Rasse. Hergestellt von 4 Madonne Caseificio dell'Emilia, Lesignana (MO)."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.caseificio4madonne.it/",
+        "https://www.instagram.com/4madonnecaseificiodellemilia/"
+      ],
+      "gal": [
+        "gal-V-110-1",
+        "gal-V-110-2",
+        "gal-V-110-3"
+      ]
+    },
+    {
+      "id": "V-111",
+      "n": "Agricola Piano",
+      "cat": "pasta",
+      "cat2": "olio",
+      "reg": "Puglia",
+      "city": "Apricena (FG)",
+      "lat": 41.785,
+      "lng": 15.444,
+      "y": 1966,
+      "certs": [
+        "Residuo zero"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en",
+        "fr",
+        "de"
+      ],
+      "moq": null,
+      "logoBg": "#d9d4cc",
+      "d": {
+        "it": "Agricola Piano è un'azienda agricola di famiglia di Apricena, in provincia di Foggia, nell'Alta Daunia, che dal 1966 coltiva grano e olivi e li trasforma direttamente. Oggi alla terza generazione, segue in azienda tutta la filiera, dalla semina alla confezione: i campi di terra rossa, gli uliveti, la macinazione e la pastificazione. Con il marchio èViva produce farine di grano 100% pugliese, anche da grani antichi come il Senatore Cappelli, macinate per conservare il germe di grano vivo, senza additivi e coltivate in agricoltura integrata a residuo zero, senza glifosato. Dalla stessa materia prima nasce la pasta èViva, trafilata al bronzo ed essiccata lentamente. Con Olio Piano e Olive Piano porta in tavola l'extravergine monovarietale di Peranzana, spremuto a freddo entro 6 ore dalla raccolta, le olive Peranzana deamarizzate in acqua di mare per 12-18 mesi e una serie di sottoli e creme. Tra i valori dell'azienda ci sono la filiera corta, il giusto compenso a collaboratori e fornitori e il rispetto della biodiversità e delle varietà autoctone.",
+        "en": "Agricola Piano is a family farm in Apricena, in the province of Foggia in northern Apulia's Alta Daunia, which has been growing wheat and olives and processing them itself since 1966. Now in its third generation, it handles the whole supply chain on the farm, from sowing to packaging: the red-earth fields, the olive groves, milling and pasta making. Under the èViva brand it produces flours from 100% Apulian wheat, including ancient grains such as Senatore Cappelli, milled to keep the live wheat germ, with no additives and grown with integrated, zero-residue farming, without glyphosate. The same raw material becomes èViva pasta, bronze-drawn and slowly dried. With Olio Piano and Olive Piano it brings to the table single-variety Peranzana extra virgin olive oil, cold-pressed within 6 hours of harvest, Peranzana olives debittered in sea water for 12-18 months, and a range of vegetables in oil and creams. The farm's values include a short supply chain, fair pay for staff and suppliers, and respect for biodiversity and native varieties.",
+        "de": "Agricola Piano ist ein Familienbetrieb in Apricena in der Provinz Foggia, in der Alta Daunia im Norden Apuliens, der seit 1966 Weizen und Oliven anbaut und selbst verarbeitet. Heute in dritter Generation, deckt er die gesamte Kette im eigenen Betrieb ab, von der Aussaat bis zur Verpackung: die Felder mit roter Erde, die Olivenhaine, das Mahlen und die Nudelherstellung. Unter der Marke èViva entstehen Mehle aus 100 % apulischem Weizen, auch aus alten Sorten wie Senatore Cappelli, so gemahlen, dass der lebende Weizenkeim erhalten bleibt, ohne Zusätze und im integrierten Anbau ohne Rückstände und ohne Glyphosat. Aus demselben Rohstoff entsteht die bronzegezogene, langsam getrocknete èViva-Pasta. Mit Olio Piano und Olive Piano kommen sortenreines natives Olivenöl extra aus Peranzana, innerhalb von 6 Stunden nach der Ernte kalt gepresst, 12-18 Monate in Meerwasser entbitterte Peranzana-Oliven sowie eingelegtes Gemüse und Cremes auf den Tisch. Zu den Werten des Betriebs gehören kurze Wege, faire Bezahlung von Mitarbeitern und Lieferanten sowie der Schutz der Artenvielfalt und heimischer Sorten."
+      },
+      "sub": [
+        {
+          "k": "farine",
+          "cat": "pasta",
+          "n": {
+            "it": "Farine èViva",
+            "en": "èViva flours",
+            "de": "èViva-Mehle"
+          }
+        },
+        {
+          "k": "pasta",
+          "cat": "pasta",
+          "n": {
+            "it": "Pasta èViva",
+            "en": "èViva pasta",
+            "de": "èViva-Pasta"
+          }
+        },
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine Peranzana",
+            "en": "Peranzana extra virgin olive oil",
+            "de": "Natives Olivenöl extra Peranzana"
+          }
+        },
+        {
+          "k": "olive",
+          "cat": "conserve",
+          "n": {
+            "it": "Olive e sottoli",
+            "en": "Olives and vegetables in oil",
+            "de": "Oliven und eingelegtes Gemüse"
+          }
+        }
+      ],
+      "p": [
+        [
+          "èViva, Mediterranea farina Tipo 0",
+          "sacco · 5 kg",
+          "farine"
+        ],
+        [
+          "èViva, Antica 2000 farina di grani antichi",
+          "sacco · 5 kg",
+          "farine"
+        ],
+        [
+          "èViva, Senatore Cappelli semola rimacinata",
+          "sacco · 5 kg",
+          "farine"
+        ],
+        [
+          "èViva, Profumata 290 farina Tipo 1",
+          "sacco · 5 kg",
+          "farine"
+        ],
+        [
+          "èViva, Autentica farina integrale",
+          "sacco · 5 kg",
+          "farine"
+        ],
+        [
+          "èViva, Suprema 410 farina Tipo 0",
+          "sacco · 5 kg",
+          "farine"
+        ],
+        [
+          "Olio Piano, Olio EVO Peranzana",
+          "bottiglia · 500 ml",
+          "olio"
+        ],
+        [
+          "Olio Piano, Olio EVO Peranzana Bag-in-Box",
+          "bag-in-box · 3 l",
+          "olio"
+        ],
+        [
+          "Olio Piano, Condimento al limone",
+          "bottiglia · 250 ml",
+          "olio"
+        ],
+        [
+          "èViva, Spaghetti",
+          "pacco · 500 g",
+          "pasta"
+        ],
+        [
+          "èViva, Paccheri",
+          "pacco · 500 g",
+          "pasta"
+        ],
+        [
+          "èViva, Fusilli",
+          "pacco · 500 g",
+          "pasta"
+        ],
+        [
+          "Olive Piano, Olive Peranzana in acqua di mare",
+          "vasetto · 314 ml",
+          "olive"
+        ],
+        [
+          "Olive Piano, Olive Peranzana denocciolate in acqua di mare",
+          "vasetto · 314 ml",
+          "olive"
+        ],
+        [
+          "Olio Piano, Crema di olive Peranzana",
+          "vasetto · 212 ml",
+          "olive"
+        ],
+        [
+          "Olio Piano, Salicornia sott'olio",
+          "vasetto · 212 ml",
+          "olive"
+        ],
+        [
+          "Olio Piano, Carciofini alla brace in olio EVO",
+          "vasetto · 212 ml",
+          "olive"
+        ]
+      ],
+      "pd": {
+        "V-111-0": {
+          "d": {
+            "it": "Farina di grano tenero Tipo 0 per pizza, forza W 270-290, con germe di grano vivo, senza additivi. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Type 0 soft wheat flour for pizza, strength W 270-290, with live wheat germ, no additives. Made by Agricola Piano, Apricena (FG).",
+            "de": "Weichweizenmehl Type 0 für Pizza, Stärke W 270-290, mit lebendem Weizenkeim, ohne Zusätze. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-1": {
+          "d": {
+            "it": "Farina Tipo 0 da un miscuglio evolutivo di grani teneri antichi (W 160-190), con germe vivo, ideale per pani rustici. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Type 0 flour from an evolutionary mix of ancient soft wheats (W 160-190), with live germ, ideal for rustic breads. Made by Agricola Piano, Apricena (FG).",
+            "de": "Mehl Type 0 aus einer evolutionären Mischung alter Weichweizensorten (W 160-190), mit lebendem Keim, ideal für rustikale Brote. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-2": {
+          "d": {
+            "it": "Semola rimacinata di grano duro antico Senatore Cappelli, con germe vivo, per pane, focaccia e pasta all'uovo. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Re-milled semolina from the ancient durum wheat Senatore Cappelli, with live germ, for bread, focaccia and egg pasta. Made by Agricola Piano, Apricena (FG).",
+            "de": "Doppelt gemahlener Hartweizengrieß aus der alten Sorte Senatore Cappelli, mit lebendem Keim, für Brot, Focaccia und Eiernudeln. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-3": {
+          "d": {
+            "it": "Farina Tipo 1 forte (W 270-290) con germe vivo, per pizza ad alta idratazione e lievitazioni lunghe fino a 72 ore. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Strong Type 1 flour (W 270-290) with live germ, for high-hydration pizza and long rising up to 72 hours. Made by Agricola Piano, Apricena (FG).",
+            "de": "Starkes Mehl Type 1 (W 270-290) mit lebendem Keim, für Pizza mit hoher Hydration und langer Gare bis 72 Stunden. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-4": {
+          "d": {
+            "it": "Farina integrale di grano tenero da grani antichi: chicco intero con crusca e germe vivo, 6,4% di fibre, per pane integrale. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Wholemeal soft wheat flour from ancient grains: the whole kernel with bran and live germ, 6.4% fibre, for wholemeal bread. Made by Agricola Piano, Apricena (FG).",
+            "de": "Vollkornmehl aus alten Weichweizensorten: ganzes Korn mit Kleie und lebendem Keim, 6,4 % Ballaststoffe, für Vollkornbrot. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-5": {
+          "d": {
+            "it": "Farina Tipo 0 ad altissima forza (W 380-410) con germe vivo, per panettone, pandoro, colomba e rinfresco del lievito madre. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Very strong Type 0 flour (W 380-410) with live germ, for panettone, pandoro, colomba and refreshing sourdough starter. Made by Agricola Piano, Apricena (FG).",
+            "de": "Sehr starkes Mehl Type 0 (W 380-410) mit lebendem Keim, für Panettone, Pandoro, Colomba und zum Auffrischen von Sauerteig. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-6": {
+          "d": {
+            "it": "Extravergine monovarietale 100% Peranzana, raccolto a fine ottobre dagli uliveti di Apricena e spremuto a freddo entro 6 ore. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "100% Peranzana single-variety extra virgin olive oil, harvested at the end of October from the Apricena groves and cold-pressed within 6 hours. Made by Agricola Piano, Apricena (FG).",
+            "de": "Sortenreines natives Olivenöl extra aus 100 % Peranzana, Ende Oktober in den Hainen von Apricena geerntet und innerhalb von 6 Stunden kalt gepresst. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-7": {
+          "d": {
+            "it": "Lo stesso extravergine Peranzana, fruttato medio e pluripremiato, nel formato pratico per la cucina di tutti i giorni. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "The same medium-fruity, award-winning Peranzana extra virgin oil in a practical format for everyday cooking. Made by Agricola Piano, Apricena (FG).",
+            "de": "Dasselbe mittelfruchtige, mehrfach ausgezeichnete Peranzana-Öl im praktischen Format für die tägliche Küche. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-8": {
+          "d": {
+            "it": "Condimento a base di olio EVO Peranzana (98%) aromatizzato a freddo con scorza di limone. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "A condiment made with Peranzana extra virgin olive oil (98%), cold-flavoured with lemon zest. Made by Agricola Piano, Apricena (FG).",
+            "de": "Würzöl aus nativem Olivenöl extra Peranzana (98 %), kalt mit Zitronenschale aromatisiert. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-9": {
+          "d": {
+            "it": "Spaghetti trafilati al bronzo ed essiccati lentamente, da semola di grano duro italiano con germe di grano naturale. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Bronze-drawn, slowly dried spaghetti from Italian durum wheat semolina with natural wheat germ. Made by Agricola Piano, Apricena (FG).",
+            "de": "Bronzegezogene, langsam getrocknete Spaghetti aus italienischem Hartweizengrieß mit natürlichem Weizenkeim. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-10": {
+          "d": {
+            "it": "Paccheri trafilati al bronzo, semola di grano duro 100% italiano con germe vivo: ottima tenuta, per ragù, pescatora e ripieni al forno. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Bronze-drawn paccheri, 100% Italian durum wheat semolina with live germ: firm when cooked, for ragù, seafood sauces and baked fillings. Made by Agricola Piano, Apricena (FG).",
+            "de": "Bronzegezogene Paccheri aus 100 % italienischem Hartweizengrieß mit lebendem Keim: bissfest, für Ragù, Meeresfrüchte und gefüllt aus dem Ofen. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-11": {
+          "d": {
+            "it": "Fusilli trafilati al bronzo da semola di grano duro italiano con germe vivo: spirali ruvide che trattengono ogni sugo. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Bronze-drawn fusilli from Italian durum wheat semolina with live germ: rough spirals that hold every sauce. Made by Agricola Piano, Apricena (FG).",
+            "de": "Bronzegezogene Fusilli aus italienischem Hartweizengrieß mit lebendem Keim: raue Spiralen, die jede Soße halten. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-12": {
+          "d": {
+            "it": "Olive Peranzana intere 100% pugliesi, deamarizzate naturalmente in acqua di mare depurata per 12-18 mesi, senza additivi. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Whole 100% Apulian Peranzana olives, naturally debittered in purified sea water for 12-18 months, no additives. Made by Agricola Piano, Apricena (FG).",
+            "de": "Ganze Peranzana-Oliven aus 100 % Apulien, 12-18 Monate natürlich in gereinigtem Meerwasser entbittert, ohne Zusätze. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-13": {
+          "d": {
+            "it": "Olive Peranzana denocciolate dopo 12-18 mesi in acqua di mare depurata, pronte per antipasti, paté e sughi. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Pitted Peranzana olives after 12-18 months in purified sea water, ready for starters, pâtés and sauces. Made by Agricola Piano, Apricena (FG).",
+            "de": "Entsteinte Peranzana-Oliven nach 12-18 Monaten in gereinigtem Meerwasser, bereit für Vorspeisen, Pasten und Soßen. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-14": {
+          "d": {
+            "it": "Crema di olive Peranzana in olio extravergine, da spalmare sui crostini o per arricchire primi e secondi. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Peranzana olive cream in extra virgin olive oil, to spread on crostini or enrich pasta and main dishes. Made by Agricola Piano, Apricena (FG).",
+            "de": "Peranzana-Olivencreme in nativem Olivenöl extra, für Crostini oder zum Verfeinern von Pasta und Hauptgerichten. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-15": {
+          "d": {
+            "it": "Salicornia selvatica locale, fresca e croccante, conservata nell'olio extravergine di oliva dell'azienda. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Local wild samphire, fresh and crunchy, preserved in the farm's extra virgin olive oil. Made by Agricola Piano, Apricena (FG).",
+            "de": "Wilder lokaler Queller, frisch und knackig, im nativen Olivenöl extra des Betriebs eingelegt. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        },
+        "V-111-16": {
+          "d": {
+            "it": "Carciofini pugliesi grigliati alla brace e conservati in olio extravergine di oliva. Prodotto da Agricola Piano, Apricena (FG).",
+            "en": "Apulian baby artichokes, grilled over embers and preserved in extra virgin olive oil. Made by Agricola Piano, Apricena (FG).",
+            "de": "Apulische Artischockenherzen, über Glut gegrillt und in nativem Olivenöl extra eingelegt. Hergestellt von Agricola Piano, Apricena (FG)."
+          }
+        }
+      },
+      "fonti": [
+        "https://www.agricolapiano.com/",
+        "https://www.instagram.com/agricola_piano/"
+      ],
+      "gal": [
+        "gal-V-111-1",
+        "gal-V-111-2",
+        "gal-V-111-3"
+      ]
     }
   ],
   "IMG": {
@@ -41928,6 +42546,50 @@ window.VETRINE = {
     "gal-V-109-1": "img/v109-g1.jpg",
     "gal-V-109-2": "img/v109-g2.jpg",
     "gal-V-109-3": "img/v109-g3.jpg",
-    "gal-V-109-4": "img/v109-g4.jpg"
+    "gal-V-109-4": "img/v109-g4.jpg",
+    "prod-V-110-0": "img/v110-0.jpg",
+    "prod-V-110-1": "img/v110-1.jpg",
+    "prod-V-110-2": "img/v110-2.jpg",
+    "prod-V-110-3": "img/v110-3.jpg",
+    "prod-V-110-4": "img/v110-4.jpg",
+    "prod-V-110-5": "img/v110-5.jpg",
+    "prod-V-110-6": "img/v110-6.jpg",
+    "prod-V-110-7": "img/v110-7.jpg",
+    "prod-V-110-8": "img/v110-8.jpg",
+    "prod-V-110-9": "img/v110-9.jpg",
+    "prod-V-110-10": "img/v110-10.jpg",
+    "prod-V-110-11": "img/v110-11.jpg",
+    "prod-V-110-12": "img/v110-12.jpg",
+    "prod-V-110-13": "img/v110-13.jpg",
+    "prod-V-110-14": "img/v110-14.jpg",
+    "prod-V-110-15": "img/v110-15.jpg",
+    "prod-V-110-16": "img/v110-16.jpg",
+    "prod-V-110-17": "img/v110-17.jpg",
+    "prod-V-110-18": "img/v110-18.jpg",
+    "logo-V-110": "img/v110-logo.png",
+    "gal-V-110-1": "img/v110-g1.jpg",
+    "gal-V-110-2": "img/v110-g2.jpg",
+    "gal-V-110-3": "img/v110-g3.jpg",
+    "prod-V-111-0": "img/v111-0.jpg",
+    "prod-V-111-1": "img/v111-1.jpg",
+    "prod-V-111-2": "img/v111-2.jpg",
+    "prod-V-111-3": "img/v111-3.jpg",
+    "prod-V-111-4": "img/v111-4.jpg",
+    "prod-V-111-5": "img/v111-5.jpg",
+    "prod-V-111-6": "img/v111-6.jpg",
+    "prod-V-111-7": "img/v111-7.jpg",
+    "prod-V-111-8": "img/v111-8.jpg",
+    "prod-V-111-9": "img/v111-9.jpg",
+    "prod-V-111-10": "img/v111-10.jpg",
+    "prod-V-111-11": "img/v111-11.jpg",
+    "prod-V-111-12": "img/v111-12.jpg",
+    "prod-V-111-13": "img/v111-13.jpg",
+    "prod-V-111-14": "img/v111-14.jpg",
+    "prod-V-111-15": "img/v111-15.jpg",
+    "prod-V-111-16": "img/v111-16.jpg",
+    "logo-V-111": "img/v111-logo.png",
+    "gal-V-111-1": "img/v111-g1.jpg",
+    "gal-V-111-2": "img/v111-g2.jpg",
+    "gal-V-111-3": "img/v111-g3.jpg"
   }
 };
