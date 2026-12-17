@@ -40619,6 +40619,317 @@ window.VETRINE = {
         "gal-V-111-2",
         "gal-V-111-3"
       ]
+    },
+    {
+      "id": "V-112",
+      "n": "Latterie Vicentine",
+      "cat": "formaggi",
+      "reg": "Veneto",
+      "city": "Bressanvido (VI)",
+      "lat": 45.649,
+      "lng": 11.635,
+      "y": 2001,
+      "certs": [
+        "Asiago DOP",
+        "Grana Padano DOP",
+        "Montasio DOP",
+        "Biologico",
+        "Made Green in Italy"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Latterie Vicentine nasce nel 2001 a Bressanvido, in provincia di Vicenza, dalla fusione di due storiche cooperative dell'Alto Vicentino, Alvi e la Cooperativa Produttori Latte Schio. Oggi è la più grande cooperativa lattiero-casearia del Veneto e il più grande produttore italiano di Asiago DOP: 200 aziende agricole associate tra Vicenza, Padova, Treviso e Trento conferiscono ogni giorno circa 3.500 quintali di latte, lavorato in due stabilimenti. Ogni anno escono circa 400.000 forme di Asiago DOP Fresco, 76.000 di Asiago DOP Stagionato e 98.000 di Grana Padano DOP, prodotto nel nuovo polo di Bressanvido inaugurato nel 2026. Accanto all'Asiago, dal Fresco allo Stravecchio, la cooperativa produce formaggi del territorio come il Montasio DOP, il Morlacco e il Bastardo del Grappa, l'Oro di Malga dal latte d'alpeggio e il Brenta Oro, affinato in una grotta naturale e premiato ai World Cheese Awards e ai Great Taste. L'Asiago DOP Fresco e Stagionato ha ottenuto la certificazione Made Green in Italy in classe A per impatto ambientale.",
+        "en": "Latterie Vicentine was founded in 2001 in Bressanvido, in the province of Vicenza, from the merger of two historic Alto Vicentino cooperatives, Alvi and Cooperativa Produttori Latte Schio. Today it is the largest dairy cooperative in Veneto and Italy's largest producer of Asiago PDO: 200 member farms around Vicenza, Padua, Treviso and Trento deliver about 350 tonnes of milk a day, processed in two plants. Each year it produces around 400,000 wheels of Asiago PDO Fresco, 76,000 of aged Asiago PDO and 98,000 of Grana Padano PDO, made in the new Bressanvido site opened in 2026. Alongside Asiago, from Fresco to Stravecchio, the cooperative makes local cheeses such as Montasio PDO, Morlacco and Bastardo del Grappa, Oro di Malga from alpine-pasture milk, and Brenta Oro, refined in a natural cave and awarded at the World Cheese Awards and Great Taste. Its fresh and aged Asiago PDO holds the Made Green in Italy certification in class A for environmental impact.",
+        "de": "Latterie Vicentine entstand 2001 in Bressanvido in der Provinz Vicenza aus dem Zusammenschluss zweier traditionsreicher Genossenschaften des Alto Vicentino, Alvi und Cooperativa Produttori Latte Schio. Heute ist sie die größte Molkereigenossenschaft Venetiens und Italiens größter Hersteller von Asiago g.U.: 200 Mitgliedsbetriebe rund um Vicenza, Padua, Treviso und Trient liefern täglich etwa 350 Tonnen Milch, die in zwei Werken verarbeitet werden. Jährlich entstehen rund 400.000 Laibe Asiago g.U. Fresco, 76.000 gereifter Asiago g.U. und 98.000 Grana Padano g.U., hergestellt im 2026 eröffneten neuen Werk in Bressanvido. Neben dem Asiago, vom Fresco bis zum Stravecchio, stellt die Genossenschaft regionale Käse wie Montasio g.U., Morlacco und Bastardo del Grappa her, den Oro di Malga aus Almmilch und den Brenta Oro, der in einer natürlichen Höhle reift und bei den World Cheese Awards und Great Taste ausgezeichnet wurde. Ihr frischer und gereifter Asiago g.U. trägt die Zertifizierung Made Green in Italy der Klasse A für Umweltauswirkungen."
+      },
+      "sub": [
+        {
+          "k": "fresco",
+          "cat": "formaggi",
+          "n": {
+            "it": "Asiago DOP Fresco",
+            "en": "Asiago PDO Fresco",
+            "de": "Asiago g.U. Fresco"
+          }
+        },
+        {
+          "k": "stagionato",
+          "cat": "formaggi",
+          "n": {
+            "it": "Asiago DOP Stagionato",
+            "en": "Aged Asiago PDO",
+            "de": "Gereifter Asiago g.U."
+          }
+        },
+        {
+          "k": "specialita",
+          "cat": "formaggi",
+          "n": {
+            "it": "Formaggi del territorio",
+            "en": "Local cheeses",
+            "de": "Regionale Käse"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Latterie Vicentine, Asiago DOP Fresco",
+          "forma intera o porzioni",
+          "fresco"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Fresco Riserva",
+          "forma intera o porzioni",
+          "fresco"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Fresco Vacca Bruna",
+          "forma intera o porzioni",
+          "fresco"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Fresco 7 Malghe",
+          "forma intera o porzioni",
+          "fresco"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Fresco Biologico",
+          "forma intera o porzioni",
+          "fresco"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Stagionato Mezzano 4-6 mesi",
+          "forma intera o porzioni",
+          "stagionato"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Stagionato Vecchio oltre 10 mesi",
+          "forma intera o porzioni",
+          "stagionato"
+        ],
+        [
+          "Latterie Vicentine, Asiago DOP Stagionato Stravecchio oltre 15 mesi",
+          "forma intera o porzioni",
+          "stagionato"
+        ],
+        [
+          "Latterie Vicentine, Oro di Malga",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Brenta Oro",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Cuor di Vezzena",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Pan di Formaggio",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Latteria",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Morlacco del Grappa",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Bastardo del Grappa",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Montasio DOP Fresco",
+          "forma intera o porzioni",
+          "specialita"
+        ],
+        [
+          "Latterie Vicentine, Gallo Nero Asiago DOP Fresco",
+          "forma intera o porzioni",
+          "fresco"
+        ]
+      ],
+      "pd": {
+        "V-112-0": {
+          "d": {
+            "it": "Formaggio semimolle stagionato oltre 20 giorni, dal latte fresco delle aziende agricole associate tra Vicenza e Padova: dolce, delicato, con occhiatura marcata. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "A semi-soft cheese aged over 20 days, from the fresh milk of member farms around Vicenza and Padua: sweet and delicate, with marked eyes. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Halbweicher Käse, über 20 Tage gereift, aus frischer Milch der Mitgliedsbetriebe zwischen Vicenza und Padua: mild und zart, mit ausgeprägter Lochung. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-1": {
+          "d": {
+            "it": "Stagionato 40 giorni, da latte intero pastorizzato raccolto solo nelle stalle dei soci in Veneto: pasta semicotta morbida, bianco paglierina, occhiatura marcata. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Aged 40 days, from pasteurised whole milk collected only from members' farms in Veneto: soft semi-cooked paste, straw-white, with marked eyes. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "40 Tage gereift, aus pasteurisierter Vollmilch, nur von Mitgliedsbetrieben in Venetien: weicher halbgekochter Teig, strohweiß, ausgeprägte Lochung. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-2": {
+          "d": {
+            "it": "Dal latte intero di vacca di razza Bruna raccolto in provincia di Vicenza, stagionato oltre 40 giorni: pasta morbida e gusto pieno. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "From the whole milk of Brown Swiss cows collected in the province of Vicenza, aged over 40 days: soft paste and a full flavour. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Aus der Vollmilch von Braunvieh aus der Provinz Vicenza, über 40 Tage gereift: weicher Teig und voller Geschmack. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-3": {
+          "d": {
+            "it": "Dal latte raccolto ogni giorno da giugno a settembre nelle malghe e nei pascoli dei soci, in gran parte sull'Altopiano di Asiago. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "From milk collected daily from June to September at the members' mountain pastures, mostly on the Asiago Plateau. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Aus Milch, die von Juni bis September täglich auf den Almen der Mitglieder gesammelt wird, großteils auf der Hochebene von Asiago. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-4": {
+          "d": {
+            "it": "Asiago DOP Fresco da latte biologico: dolce e fragrante, per chi cerca la certificazione bio. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Asiago PDO Fresco from organic milk: sweet and fragrant, for buyers who need organic certification. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Asiago g.U. Fresco aus Biomilch: mild und duftend, für Käufer mit Bio-Anspruch. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP",
+            "Biologico"
+          ]
+        },
+        "V-112-5": {
+          "d": {
+            "it": "Da latte parzialmente scremato, stagionato almeno 4 mesi: pasta compatta giallo paglierino con occhiatura sparsa piccola e media. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "From partially skimmed milk, aged at least 4 months: compact straw-yellow paste with scattered small and medium eyes. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Aus teilentrahmter Milch, mindestens 4 Monate gereift: kompakter strohgelber Teig mit verstreuter kleiner und mittlerer Lochung. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-6": {
+          "d": {
+            "it": "Asiago stagionato oltre 10 mesi: pasta più asciutta e granulosa, sapore deciso, da tavola e da grattugia. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Asiago aged over 10 months: drier, grainier paste and a bold flavour, for the table and for grating. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Über 10 Monate gereifter Asiago: trockener, körniger Teig und kräftiger Geschmack, pur und zum Reiben. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-7": {
+          "d": {
+            "it": "La stagionatura più lunga dell'Asiago: gusto intenso e leggermente piccante, pasta friabile. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Asiago's longest ageing: intense, slightly spicy taste and a crumbly paste. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Die längste Reifung des Asiago: intensiver, leicht pikanter Geschmack und bröckeliger Teig. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        },
+        "V-112-8": {
+          "d": {
+            "it": "Solo latte raccolto d'estate nelle malghe dei soci, stagionato circa 12 mesi: pasta giallo intenso, sentori erbacei e floreali dei pascoli. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Only milk collected in summer at the members' mountain pastures, aged about 12 months: deep yellow paste with grassy and floral notes from the pastures. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Nur im Sommer auf den Almen der Mitglieder gesammelte Milch, rund 12 Monate gereift: intensiv gelber Teig mit grasigen und blumigen Noten der Weiden. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          }
+        },
+        "V-112-9": {
+          "d": {
+            "it": "Formaggio da tavola a pasta semicotta stagionato e affinato in una grotta naturale nel Vicentino: profumo delicato, note erbacee. Great Taste 3 stelle 2025 e oro ai World Cheese Awards. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "A semi-cooked table cheese aged and refined in a natural cave near Vicenza: delicate aroma, grassy notes. Great Taste 3 stars 2025 and gold at the World Cheese Awards. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Halbgekochter Tafelkäse, in einer natürlichen Höhle bei Vicenza gereift und veredelt: zartes Aroma, grasige Noten. Great Taste 3 Sterne 2025 und Gold bei den World Cheese Awards. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Great Taste 2025",
+            "World Cheese Awards Gold"
+          ]
+        },
+        "V-112-10": {
+          "d": {
+            "it": "Da latte parzialmente scremato, stagionato oltre 8 mesi: pasta soda con piccolissime occhiature, sapore intenso che ricorda gli alpeggi. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "From partially skimmed milk, aged over 8 months: firm paste with tiny eyes and an intense flavour reminiscent of alpine pastures. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Aus teilentrahmter Milch, über 8 Monate gereift: fester Teig mit sehr kleiner Lochung und intensivem Geschmack, der an Almen erinnert. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          }
+        },
+        "V-112-11": {
+          "d": {
+            "it": "Formaggio affumicato a pasta filata da latte 100% italiano: profumo e gusto unici, si esprime al meglio in cottura. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Smoked pasta filata cheese from 100% Italian milk: a unique aroma and taste, at its best when cooked. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Geräucherter Filata-Käse aus 100 % italienischer Milch: einzigartiges Aroma, am besten erhitzt. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          }
+        },
+        "V-112-12": {
+          "d": {
+            "it": "Formaggio fresco e giovane dal latte dei soci, crosta sottile e pasta morbida, per la tavola di tutti i giorni. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "A young fresh cheese from members' milk, with a thin rind and soft paste, for everyday eating. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Junger Frischkäse aus der Milch der Mitglieder, dünne Rinde und weicher Teig, für jeden Tag. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          }
+        },
+        "V-112-13": {
+          "d": {
+            "it": "Da latte vaccino crudo, stagionato almeno due mesi: pasta morbida e compatta, gusto sapido e intenso che si arricchisce con la maturazione. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "From raw cow's milk, aged at least two months: soft, compact paste with a savoury, intense taste that deepens with maturity. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Aus roher Kuhmilch, mindestens zwei Monate gereift: weicher, kompakter Teig, würziger, intensiver Geschmack, der mit der Reife zunimmt. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          }
+        },
+        "V-112-14": {
+          "d": {
+            "it": "Formaggio da tavola tipico del massiccio del Grappa, a pasta semicotta: paglierino, leggermente elastico, crosta ruvida. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "A typical table cheese of the Grappa massif, semi-cooked: straw-coloured, slightly elastic, with a rough rind. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Typischer Tafelkäse des Grappa-Massivs, halbgekocht: strohfarben, leicht elastisch, mit rauer Rinde. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          }
+        },
+        "V-112-15": {
+          "d": {
+            "it": "Formaggio a pasta semidura stagionato almeno 60 giorni: gusto dolce e fresco, odore intenso. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Semi-hard cheese aged at least 60 days: sweet, fresh taste and an intense aroma. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Halbfester Käse, mindestens 60 Tage gereift: süßer, frischer Geschmack und intensiver Duft. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Montasio DOP"
+          ]
+        },
+        "V-112-16": {
+          "d": {
+            "it": "Asiago DOP Fresco stagionato almeno 40 giorni, riconoscibile dalla crosta nera, sottile ed elastica: pasta morbida e dolce. Prodotto da Latterie Vicentine, Bressanvido (VI).",
+            "en": "Asiago PDO Fresco aged at least 40 days, recognisable by its thin, elastic black rind: soft, sweet paste. Made by Latterie Vicentine, Bressanvido (VI).",
+            "de": "Asiago g.U. Fresco, mindestens 40 Tage gereift, erkennbar an der dünnen, elastischen schwarzen Rinde: weicher, milder Teig. Hergestellt von Latterie Vicentine, Bressanvido (VI)."
+          },
+          "c": [
+            "Asiago DOP"
+          ]
+        }
+      },
+      "fonti": [
+        "https://www.latterievicentine.it/",
+        "https://www.instagram.com/latterievicentine/"
+      ],
+      "gal": [
+        "gal-V-112-1",
+        "gal-V-112-2",
+        "gal-V-112-3",
+        "gal-V-112-4"
+      ]
     }
   ],
   "IMG": {
@@ -42590,6 +42901,28 @@ window.VETRINE = {
     "logo-V-111": "img/v111-logo.png",
     "gal-V-111-1": "img/v111-g1.jpg",
     "gal-V-111-2": "img/v111-g2.jpg",
-    "gal-V-111-3": "img/v111-g3.jpg"
+    "gal-V-111-3": "img/v111-g3.jpg",
+    "prod-V-112-0": "img/v112-0.jpg",
+    "prod-V-112-1": "img/v112-1.jpg",
+    "prod-V-112-2": "img/v112-2.jpg",
+    "prod-V-112-3": "img/v112-3.jpg",
+    "prod-V-112-4": "img/v112-4.jpg",
+    "prod-V-112-5": "img/v112-5.jpg",
+    "prod-V-112-6": "img/v112-6.jpg",
+    "prod-V-112-7": "img/v112-7.jpg",
+    "prod-V-112-8": "img/v112-8.jpg",
+    "prod-V-112-9": "img/v112-9.jpg",
+    "prod-V-112-10": "img/v112-10.jpg",
+    "prod-V-112-11": "img/v112-11.jpg",
+    "prod-V-112-12": "img/v112-12.jpg",
+    "prod-V-112-13": "img/v112-13.jpg",
+    "prod-V-112-14": "img/v112-14.jpg",
+    "prod-V-112-15": "img/v112-15.jpg",
+    "prod-V-112-16": "img/v112-16.jpg",
+    "logo-V-112": "img/v112-logo.png",
+    "gal-V-112-1": "img/v112-g1.jpg",
+    "gal-V-112-2": "img/v112-g2.jpg",
+    "gal-V-112-3": "img/v112-g3.jpg",
+    "gal-V-112-4": "img/v112-g4.jpg"
   }
 };
