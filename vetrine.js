@@ -41240,6 +41240,413 @@ window.VETRINE = {
         "gal-V-114-3",
         "gal-V-114-4"
       ]
+    },
+    {
+      "id": "V-115",
+      "n": "Savigni",
+      "cat": "salumi",
+      "reg": "Toscana",
+      "city": "Pavana, Sambuca Pistoiese (PT)",
+      "lat": 44.115,
+      "lng": 10.99,
+      "y": 1985,
+      "certs": [
+        "Cinta Senese DOP",
+        "Finocchiona IGP",
+        "Biologico"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#eebcc8",
+      "d": {
+        "it": "Savigni è la macelleria agricola della famiglia Savigni a Pavana, nel comune di Sambuca Pistoiese, sull'Appennino tosco-emiliano. La storia comincia nel 1985 sulla strada Porrettana, dove apre la prima bottega; oggi al banco ci sono Fausto e i figli Nicolò e Mileto, mentre Paola segue il laboratorio e la qualità. I Savigni allevano in prima persona, con un ciclo chiuso che si svolge il più possibile all'aperto: suini di Cinta Senese e grigi Sambucani, bovini Chianina, Piemontese e Limousine, polli di razze rustiche. A 60-90 giorni i suini nati in azienda vengono lasciati liberi nell'oasi WWF di Dynamo Camp, dove si nutrono di ghiande, castagne e bacche. Dal laboratorio di famiglia escono i salumi da Cinta Senese DOP, la Finocchiona IGP, i prosciutti stagionati e cotti, la mortadella Pavanese e le carni bovine biologiche. Le botteghe sono a Pavana, Porretta Terme e Pistoia.",
+        "en": "Savigni is the farm butcher's shop of the Savigni family in Pavana, in the municipality of Sambuca Pistoiese, in the Tuscan-Emilian Apennines. The story begins in 1985 on the Porrettana road, where the first shop opened; today Fausto and his sons Nicolò and Mileto are behind the counter, while Paola oversees the workshop and quality. The Savignis raise their own animals in a closed cycle that takes place outdoors as much as possible: Cinta Senese and grey Sambucano pigs, Chianina, Piedmontese and Limousin cattle, and hardy chicken breeds. At 60 to 90 days the pigs born on the farm roam free in the WWF oasis at Dynamo Camp, feeding on acorns, chestnuts and berries. The family workshop produces cured meats from Cinta Senese PDO pork, Finocchiona PGI, aged and cooked hams, Pavanese mortadella and organic beef. The shops are in Pavana, Porretta Terme and Pistoia.",
+        "de": "Savigni ist die Hofmetzgerei der Familie Savigni in Pavana, Gemeinde Sambuca Pistoiese, im toskanisch-emilianischen Apennin. Die Geschichte beginnt 1985 an der Straße Porrettana mit dem ersten Laden; heute stehen Fausto und seine Söhne Nicolò und Mileto an der Theke, während Paola die Produktion und die Qualität betreut. Die Familie hält ihre Tiere selbst, in einem geschlossenen Kreislauf und so viel wie möglich im Freien: Cinta-Senese- und graue Sambucano-Schweine, Chianina-, Piemonteser und Limousin-Rinder sowie robuste Hühnerrassen. Mit 60 bis 90 Tagen laufen die auf dem Hof geborenen Schweine frei in der WWF-Oase Dynamo Camp und fressen Eicheln, Kastanien und Beeren. Aus der eigenen Produktion kommen Wurstwaren vom Cinta-Senese-Schwein g.U., Finocchiona g.g.A., gereifte und gekochte Schinken, Mortadella Pavanese und Bio-Rindfleisch. Die Läden sind in Pavana, Porretta Terme und Pistoia."
+      },
+      "sub": [
+        {
+          "k": "salumi",
+          "cat": "salumi",
+          "n": {
+            "it": "Salumi",
+            "en": "Cured meats",
+            "de": "Wurst und Schinken"
+          }
+        },
+        {
+          "k": "carni",
+          "cat": "salumi",
+          "n": {
+            "it": "Carni",
+            "en": "Meat",
+            "de": "Fleisch"
+          }
+        },
+        {
+          "k": "confezioni",
+          "cat": "salumi",
+          "n": {
+            "it": "Confezioni",
+            "en": "Gift sets",
+            "de": "Sets"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Savigni, Prosciutto da Cinta Senese DOP",
+          "affettato sottovuoto · 80 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Finocchiona IGP da Cinta Senese DOP",
+          "intera 3 kg · metà 1,5 kg · affettata 80 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Salame toscano da Cinta Senese DOP",
+          "intero 3 kg · metà 1,5 kg · affettato 80 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Salsiccia passita da Cinta Senese DOP",
+          "pezzo · 200 g / 400 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Guanciale stagionato da Cinta Senese DOP",
+          "pezzo · 400 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Pancetta tesa da Cinta Senese DOP",
+          "pezzo · 400 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Crema di lardo da Cinta Senese DOP",
+          "vasetto · 110 g, anche in confezione da 500 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Prosciutto Sambucano Bio stagionato",
+          "disossato · 8 kg / 3 kg / 1,8 kg · affettato 80 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Salame piccante",
+          "pezzo · 240 g / 500 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Prosciutto cotto nostrano S.S.64",
+          "intero 7,8 kg · metà 3,9 kg · quarto 1,95 kg · affettato",
+          "salumi"
+        ],
+        [
+          "Savigni, Mortadella Pavanese",
+          "intera 10 kg · mezza 5 kg, anche mini da 490 g / 950 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Prosciutto stagionato Val Limentra",
+          "disossato · 6 kg / 3 kg / 1,8 kg · affettato 80 g",
+          "salumi"
+        ],
+        [
+          "Savigni, Bistecca in costata da bovino adulto Bio",
+          "pezzo · 0,5 / 1 / 1,5 / 2 kg",
+          "carni"
+        ],
+        [
+          "Savigni, Box con prodotti da Cinta Senese DOP",
+          "confezione · 4 prodotti",
+          "confezioni"
+        ]
+      ],
+      "pd": {
+        "V-115-0": {
+          "d": {
+            "it": "Prosciutto da suini Cinta Senese DOP, tagliato al coltello per non scaldare la fetta. Da gustare su pane fresco toscano, senza sale. Prodotto da Savigni, Pavana (PT).",
+            "en": "Ham from Cinta Senese PDO pigs, cut by knife so the slice does not warm up. Best on fresh, unsalted Tuscan bread. Made by Savigni, Pavana (PT).",
+            "de": "Schinken vom Cinta-Senese-Schwein g.U., mit dem Messer geschnitten, damit sich die Scheibe nicht erwärmt. Am besten auf frischem, ungesalzenem toskanischem Brot. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-1": {
+          "d": {
+            "it": "Finocchiona IGP con suino Cinta Senese DOP e punte di finocchietto selvatico, diametro circa 10 cm. Per taglieri, panini e schiacciate. Prodotto da Savigni, Pavana (PT).",
+            "en": "Finocchiona PGI with Cinta Senese PDO pork and wild fennel tips, about 10 cm in diameter. For charcuterie boards, sandwiches and schiacciata. Made by Savigni, Pavana (PT).",
+            "de": "Finocchiona g.g.A. mit Cinta-Senese-Schwein g.U. und wildem Fenchel, Durchmesser etwa 10 cm. Für Aufschnittplatten, Panini und Schiacciata. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Finocchiona IGP",
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-2": {
+          "d": {
+            "it": "Salame toscano lardellato con suino da Cinta Senese DOP, diametro circa 10 cm. Per antipasti e per accompagnare il pane sciapo toscano. Prodotto da Savigni, Pavana (PT).",
+            "en": "Tuscan salami with diced lard, made with Cinta Senese PDO pork, about 10 cm in diameter. For starters and with unsalted Tuscan bread. Made by Savigni, Pavana (PT).",
+            "de": "Toskanische Salami mit Speckwürfeln vom Cinta-Senese-Schwein g.U., Durchmesser etwa 10 cm. Als Vorspeise und zu ungesalzenem toskanischem Brot. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-3": {
+          "d": {
+            "it": "Salsiccia stagionata da Cinta Senese DOP, con una miscela di spezie della casa e stagionatura controllata. Ideale per l'aperitivo, con pane e formaggi. Prodotto da Savigni, Pavana (PT).",
+            "en": "Cured sausage from Cinta Senese PDO pork, with a house spice blend and controlled ageing. Ideal as an aperitif with bread and cheese. Made by Savigni, Pavana (PT).",
+            "de": "Gereifte Wurst vom Cinta-Senese-Schwein g.U., mit hauseigener Gewürzmischung und kontrollierter Reifung. Ideal zum Aperitif mit Brot und Käse. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-4": {
+          "d": {
+            "it": "Guanciale stagionato da Cinta Senese DOP: a fette su una bruschetta calda, oppure a cubetti per sughi e zuppe. Prodotto da Savigni, Pavana (PT).",
+            "en": "Aged pork cheek from Cinta Senese PDO pigs: sliced on warm bruschetta, or diced for sauces and soups. Made by Savigni, Pavana (PT).",
+            "de": "Gereifte Schweinebacke vom Cinta-Senese-Schwein g.U.: in Scheiben auf warmer Bruschetta oder gewürfelt für Saucen und Suppen. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-5": {
+          "d": {
+            "it": "Pancetta tesa da Cinta Senese DOP, soda e saporita. Sottile sul pane caldo, a cubetti nei primi piatti o per fasciare gli arrosti. Prodotto da Savigni, Pavana (PT).",
+            "en": "Flat pancetta from Cinta Senese PDO pork, firm and full of flavour. Thinly sliced on warm bread, diced in pasta dishes or wrapped around roasts. Made by Savigni, Pavana (PT).",
+            "de": "Flache Pancetta vom Cinta-Senese-Schwein g.U., fest und würzig. Dünn auf warmem Brot, gewürfelt in Pastagerichten oder um Braten gewickelt. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-6": {
+          "d": {
+            "it": "Lardo da Cinta Senese DOP lavorato in crema, da spalmare sul pane caldo o in una crescentina. Prodotto da Savigni, Pavana (PT).",
+            "en": "Lard from Cinta Senese PDO pork worked into a cream, to spread on warm bread or in a crescentina flatbread. Made by Savigni, Pavana (PT).",
+            "de": "Speck vom Cinta-Senese-Schwein g.U., zu einer Creme verarbeitet, für warmes Brot oder Crescentina. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        },
+        "V-115-7": {
+          "d": {
+            "it": "Prosciutto da suino grigio Sambucano, stagionato in osso e poi disossato, dalla carne soda e saporita. Facile da affettare al banco o in cucina. Prodotto da Savigni, Pavana (PT).",
+            "en": "Ham from the grey Sambucano pig, aged on the bone and then boned, with firm, flavourful meat. Easy to slice at the counter or in the kitchen. Made by Savigni, Pavana (PT).",
+            "de": "Schinken vom grauen Sambucano-Schwein, am Knochen gereift und dann entbeint, mit festem, aromatischem Fleisch. Leicht aufzuschneiden, an der Theke wie in der Küche. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-115-8": {
+          "d": {
+            "it": "Salame di carni scelte, spezie e sale, a stagionatura controllata, con una piccantezza equilibrata. Per panini, focacce, pizza e formaggi a pasta molle. Prodotto da Savigni, Pavana (PT).",
+            "en": "Salami made with selected meat, spices and salt, with controlled ageing and balanced heat. For sandwiches, focaccia, pizza and soft cheeses. Made by Savigni, Pavana (PT).",
+            "de": "Salami aus ausgewähltem Fleisch, Gewürzen und Salz, kontrolliert gereift und ausgewogen scharf. Für Panini, Focaccia, Pizza und Weichkäse. Hergestellt von Savigni, Pavana (PT)."
+          }
+        },
+        "V-115-9": {
+          "d": {
+            "it": "Prosciutto cotto disossato a mano e lavorato con metodo tradizionale, che conserva la forma naturale della coscia. Prodotto da Savigni, Pavana (PT).",
+            "en": "Cooked ham boned by hand and made with a traditional method, keeping the natural shape of the leg. Made by Savigni, Pavana (PT).",
+            "de": "Kochschinken, von Hand entbeint und nach traditioneller Methode hergestellt, in der natürlichen Form der Keule. Hergestellt von Savigni, Pavana (PT)."
+          }
+        },
+        "V-115-10": {
+          "d": {
+            "it": "Mortadella preparata con una ricetta di famiglia, nell'equilibrio tra carne e spezie. Ottima all'aperitivo con i frutti del cappero sottaceto. Prodotto da Savigni, Pavana (PT).",
+            "en": "Mortadella made to a family recipe, balancing meat and spices. Excellent as an aperitif with pickled caper berries. Made by Savigni, Pavana (PT).",
+            "de": "Mortadella nach Familienrezept, ausgewogen zwischen Fleisch und Gewürzen. Hervorragend zum Aperitif mit eingelegten Kapernäpfeln. Hergestellt von Savigni, Pavana (PT)."
+          }
+        },
+        "V-115-11": {
+          "d": {
+            "it": "Prosciutto da suino nazionale, stagionato in osso e poi disossato, dalla carne soda e saporita. Prodotto da Savigni, Pavana (PT).",
+            "en": "Ham from Italian pigs, aged on the bone and then boned, with firm, flavourful meat. Made by Savigni, Pavana (PT).",
+            "de": "Schinken vom italienischen Schwein, am Knochen gereift und dann entbeint, mit festem, aromatischem Fleisch. Hergestellt von Savigni, Pavana (PT)."
+          }
+        },
+        "V-115-12": {
+          "d": {
+            "it": "Tagliata dal carré dei bovini adulti biologici Savigni. Da cuocere a fuoco vivace pochi minuti per lato, con sale e un filo d'olio a fine cottura. Prodotto da Savigni, Pavana (PT).",
+            "en": "Cut from the rib of Savigni's organic adult cattle. Cook over high heat for a few minutes per side, then finish with salt and a drizzle of oil. Made by Savigni, Pavana (PT).",
+            "de": "Aus dem Rippenstück der ökologisch gehaltenen Rinder von Savigni geschnitten. Bei starker Hitze wenige Minuten pro Seite garen, mit Salz und etwas Öl vollenden. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-115-13": {
+          "d": {
+            "it": "Un salame da 450 g, una salsiccia passita da 400 g, 80 g di prosciutto affettato e un vaso di crema di lardo, tutti da Cinta Senese DOP. Prodotto da Savigni, Pavana (PT).",
+            "en": "A 450 g salami, a 400 g cured sausage, 80 g of sliced ham and a jar of lard cream, all from Cinta Senese PDO pork. Made by Savigni, Pavana (PT).",
+            "de": "Eine Salami zu 450 g, eine gereifte Wurst zu 400 g, 80 g geschnittener Schinken und ein Glas Speckcreme, alles vom Cinta-Senese-Schwein g.U. Hergestellt von Savigni, Pavana (PT)."
+          },
+          "c": [
+            "Cinta Senese DOP"
+          ]
+        }
+      },
+      "fonti": [
+        "https://savigni.com/",
+        "https://savigni.com/pages/azienda",
+        "https://savigni.com/pages/produzione"
+      ],
+      "gal": [
+        "gal-V-115-1",
+        "gal-V-115-2",
+        "gal-V-115-3",
+        "gal-V-115-4"
+      ]
+    },
+    {
+      "id": "V-116",
+      "n": "Masseria Zenobio",
+      "cat": "olio",
+      "cat2": "conserve",
+      "reg": "Lazio",
+      "city": "Minturno (LT)",
+      "lat": 41.285,
+      "lng": 13.75,
+      "y": 1690,
+      "certs": [
+        "Colline Pontine DOP",
+        "Biologico"
+      ],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Masseria Zenobio si trova a Santa Maria Infante, sulle colline di Minturno, in provincia di Latina, ed è legata alla famiglia Zenobio dal 1690. Oggi la guida Francesco Zenobio, che ha ripreso l'azienda agricola del nonno, di cui porta il nome, insieme al padre Lino, ad Angela e ai fratelli Ottavia e Gabriele. Gli oltre 800 ulivi, molti secolari, sono tutti di cultivar Itrana e coltivati in biologico. Le olive si raccolgono a mano con agevolatori e si molgono a ciclo continuo a freddo nel frantoio Genesio Mancini di Itri: ne nasce un extravergine Colline Pontine DOP premiato con le Tre Foglie del Gambero Rosso nel 2025 e nel 2026 e con le Cinque Gocce Bibenda nel 2026, anno in cui la Masseria ha aderito al Presidio Slow Food degli olivi secolari. All'olio si affiancano le olive Itrana bianche e nere in salamoia e il miele. L'antico frantoio del Settecento, con le sue macine in pietra, è stato restaurato ed è aperto alle visite.",
+        "en": "Masseria Zenobio lies in Santa Maria Infante, on the hills of Minturno in the province of Latina, and has been tied to the Zenobio family since 1690. Today it is run by Francesco Zenobio, who revived the farm of the grandfather whose name he bears, together with his father Lino, Angela and his siblings Ottavia and Gabriele. The more than 800 olive trees, many of them centuries old, are all of the Itrana variety and organically grown. The olives are hand-harvested with mechanical aids and cold-milled in a continuous cycle at the Genesio Mancini mill in Itri, giving a Colline Pontine PDO extra virgin olive oil awarded Tre Foglie by Gambero Rosso in 2025 and 2026 and Cinque Gocce by Bibenda in 2026, the year the Masseria joined the Slow Food Presidium for centuries-old olive trees. Alongside the oil come white and black Itrana olives in brine and honey. The old eighteenth-century mill, with its millstones, has been restored and is open to visitors.",
+        "de": "Die Masseria Zenobio liegt in Santa Maria Infante auf den Hügeln von Minturno in der Provinz Latina und ist seit 1690 mit der Familie Zenobio verbunden. Heute führt sie Francesco Zenobio, der den Hof seines gleichnamigen Großvaters wiederbelebt hat, gemeinsam mit seinem Vater Lino, Angela und seinen Geschwistern Ottavia und Gabriele. Die mehr als 800 Olivenbäume, viele davon jahrhundertealt, gehören alle zur Sorte Itrana und werden biologisch bewirtschaftet. Die Oliven werden von Hand mit Erntehilfen gepflückt und in der Ölmühle Genesio Mancini in Itri im kontinuierlichen Verfahren kalt verarbeitet: So entsteht ein natives Olivenöl extra Colline Pontine g.U., ausgezeichnet mit den Tre Foglie des Gambero Rosso 2025 und 2026 und den Cinque Gocce von Bibenda 2026, dem Jahr, in dem die Masseria dem Slow-Food-Presidio für jahrhundertealte Olivenbäume beitrat. Dazu kommen helle und schwarze Itrana-Oliven in Salzlake und Honig. Die alte Mühle aus dem 18. Jahrhundert mit ihren Mahlsteinen wurde restauriert und kann besichtigt werden."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine d'oliva",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        },
+        {
+          "k": "olive",
+          "cat": "conserve",
+          "n": {
+            "it": "Olive in salamoia",
+            "en": "Olives in brine",
+            "de": "Oliven in Salzlake"
+          }
+        },
+        {
+          "k": "miele",
+          "cat": "dolci",
+          "n": {
+            "it": "Miele",
+            "en": "Honey",
+            "de": "Honig"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Masseria Zenobio, Fruttato Verde Olio EVO biologico Colline Pontine DOP",
+          "bottiglia · 100 ml / 250 ml / 500 ml",
+          "olio"
+        ],
+        [
+          "Masseria Zenobio, Fruttato Verde Olio EVO biologico, bag in box",
+          "bag in box · 3 l / 5 l",
+          "olio"
+        ],
+        [
+          "Masseria Zenobio, Olive Bianche Itrana in salamoia",
+          "vaso · 720 g (400 g sgocciolato)",
+          "olive"
+        ],
+        [
+          "Masseria Zenobio, Olive Nere Itrana in salamoia",
+          "vaso · 720 g (400 g sgocciolato)",
+          "olive"
+        ],
+        [
+          "Masseria Zenobio, Miele Millefiori primaverile ed estivo",
+          "vaso · 500 g",
+          "miele"
+        ]
+      ],
+      "pd": {
+        "V-116-0": {
+          "d": {
+            "it": "Extravergine biologico 100% Itrana, da olive raccolte a mano con agevolatori e molite a freddo a Itri. Fruttato intenso, con pomodoro verde, erba appena tagliata, mandorla e un lieve carciofo; amaro e piccante in equilibrio. Per carni alla griglia, carpacci, pesce, crostacei e verdure. Tre Foglie Gambero Rosso 2025 e 2026, Cinque Gocce Bibenda 2026. Prodotto da Masseria Zenobio, Minturno (LT).",
+            "en": "Organic 100% Itrana extra virgin olive oil, from olives hand-harvested with mechanical aids and cold-milled in Itri. Intensely fruity, with green tomato, freshly cut grass, almond and a hint of artichoke; bitterness and pepperiness in balance. For grilled meat, carpaccio, fish, shellfish and vegetables. Tre Foglie Gambero Rosso 2025 and 2026, Cinque Gocce Bibenda 2026. Made by Masseria Zenobio, Minturno (LT).",
+            "de": "Natives Bio-Olivenöl extra aus 100 % Itrana, von Hand mit Erntehilfen gepflückt und in Itri kalt verarbeitet. Intensiv fruchtig, mit grüner Tomate, frisch geschnittenem Gras, Mandel und einem Hauch Artischocke; Bitterkeit und Schärfe im Gleichgewicht. Zu gegrilltem Fleisch, Carpaccio, Fisch, Krustentieren und Gemüse. Tre Foglie Gambero Rosso 2025 und 2026, Cinque Gocce Bibenda 2026. Hergestellt von Masseria Zenobio, Minturno (LT)."
+          },
+          "c": [
+            "Colline Pontine DOP",
+            "Biologico"
+          ]
+        },
+        "V-116-1": {
+          "d": {
+            "it": "L'extravergine biologico monovarietale Itrana nel formato con rubinetto, pratico per la cucina di casa e per la ristorazione. Prodotto da Masseria Zenobio, Minturno (LT).",
+            "en": "The organic single-variety Itrana extra virgin olive oil in a box with a tap, practical for home kitchens and food service. Made by Masseria Zenobio, Minturno (LT).",
+            "de": "Das sortenreine native Bio-Olivenöl extra aus Itrana im Karton mit Zapfhahn, praktisch für die Küche zu Hause und die Gastronomie. Hergestellt von Masseria Zenobio, Minturno (LT)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-116-2": {
+          "d": {
+            "it": "Olive Itrana raccolte tra novembre e dicembre e messe in salamoia senza additivi o conservanti. Croccanti, leggermente sapide e fruttate, per aperitivi, insalate e antipasti. Prodotto da Masseria Zenobio, Minturno (LT).",
+            "en": "Itrana olives harvested in November and December and brined without additives or preservatives. Crunchy, lightly savoury and fruity, for aperitifs, salads and starters. Made by Masseria Zenobio, Minturno (LT).",
+            "de": "Itrana-Oliven, im November und Dezember geerntet und ohne Zusatz- oder Konservierungsstoffe in Salzlake eingelegt. Knackig, leicht salzig und fruchtig, für Aperitif, Salate und Vorspeisen. Hergestellt von Masseria Zenobio, Minturno (LT)."
+          }
+        },
+        "V-116-3": {
+          "d": {
+            "it": "Olive Itrana raccolte a marzo a piena maturazione, con lavorazione tradizionale in salamoia, senza additivi o conservanti. Polpa carnosa e gusto intenso, per insalate, bruschette e piatti mediterranei. Prodotto da Masseria Zenobio, Minturno (LT).",
+            "en": "Itrana olives picked fully ripe in March and traditionally brined, without additives or preservatives. Fleshy and intense, for salads, bruschetta and Mediterranean dishes. Made by Masseria Zenobio, Minturno (LT).",
+            "de": "Itrana-Oliven, im März vollreif geerntet und traditionell in Salzlake eingelegt, ohne Zusatz- oder Konservierungsstoffe. Fleischig und intensiv, für Salate, Bruschetta und mediterrane Gerichte. Hergestellt von Masseria Zenobio, Minturno (LT)."
+          }
+        },
+        "V-116-4": {
+          "d": {
+            "it": "Miele del Parco Naturale dei Monti Aurunci, nato dalla collaborazione con Apicoltura Lioni di Formia, che lo produce. Il primaverile è delicato e floreale, con note di sulla; l'estivo è più corposo, con eucalipto e melata.",
+            "en": "Honey from the Monti Aurunci Nature Park, born of the collaboration with Apicoltura Lioni of Formia, which produces it. The spring honey is delicate and floral, with sulla notes; the summer one is fuller, with eucalyptus and honeydew.",
+            "de": "Honig aus dem Naturpark Monti Aurunci, entstanden in Zusammenarbeit mit Apicoltura Lioni aus Formia, die ihn herstellt. Der Frühlingshonig ist zart und blumig mit Sulla-Noten, der Sommerhonig kräftiger mit Eukalyptus und Honigtau."
+          }
+        }
+      },
+      "fonti": [
+        "https://masseriazenobio.it/it_it/",
+        "https://masseriazenobio.it/it_it/chi-siamo/",
+        "https://masseriazenobio.it/it_it/prodotti/"
+      ],
+      "gal": [
+        "gal-V-116-1",
+        "gal-V-116-2",
+        "gal-V-116-3",
+        "gal-V-116-4"
+      ]
     }
   ],
   "IMG": {
@@ -43256,6 +43663,35 @@ window.VETRINE = {
     "gal-V-114-1": "img/v114-g1.jpg",
     "gal-V-114-2": "img/v114-g2.jpg",
     "gal-V-114-3": "img/v114-g3.jpg",
-    "gal-V-114-4": "img/v114-g4.jpg"
+    "gal-V-114-4": "img/v114-g4.jpg",
+    "prod-V-115-0": "img/v115-0.jpg",
+    "prod-V-115-1": "img/v115-1.jpg",
+    "prod-V-115-2": "img/v115-2.jpg",
+    "prod-V-115-3": "img/v115-3.jpg",
+    "prod-V-115-4": "img/v115-4.jpg",
+    "prod-V-115-5": "img/v115-5.jpg",
+    "prod-V-115-6": "img/v115-6.jpg",
+    "prod-V-115-7": "img/v115-7.jpg",
+    "prod-V-115-8": "img/v115-8.jpg",
+    "prod-V-115-9": "img/v115-9.jpg",
+    "prod-V-115-10": "img/v115-10.jpg",
+    "prod-V-115-11": "img/v115-11.jpg",
+    "prod-V-115-12": "img/v115-12.jpg",
+    "prod-V-115-13": "img/v115-13.jpg",
+    "logo-V-115": "img/v115-logo.png",
+    "gal-V-115-1": "img/v115-g1.jpg",
+    "gal-V-115-2": "img/v115-g2.jpg",
+    "gal-V-115-3": "img/v115-g3.jpg",
+    "gal-V-115-4": "img/v115-g4.jpg",
+    "prod-V-116-0": "img/v116-0.jpg",
+    "prod-V-116-1": "img/v116-1.jpg",
+    "prod-V-116-2": "img/v116-2.jpg",
+    "prod-V-116-3": "img/v116-3.jpg",
+    "prod-V-116-4": "img/v116-4.jpg",
+    "logo-V-116": "img/v116-logo.png",
+    "gal-V-116-1": "img/v116-g1.jpg",
+    "gal-V-116-2": "img/v116-g2.jpg",
+    "gal-V-116-3": "img/v116-g3.jpg",
+    "gal-V-116-4": "img/v116-g4.jpg"
   }
 };
