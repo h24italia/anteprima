@@ -40930,6 +40930,316 @@ window.VETRINE = {
         "gal-V-112-3",
         "gal-V-112-4"
       ]
+    },
+    {
+      "id": "V-113",
+      "n": "Terre Nicolazzi",
+      "cat": "olio",
+      "cat2": "pasta",
+      "reg": "Calabria",
+      "city": "Petilia Policastro (KR)",
+      "lat": 39.113,
+      "lng": 16.783,
+      "y": 1870,
+      "certs": [
+        "Biologico",
+        "Olio di Calabria IGP"
+      ],
+      "exp": [],
+      "lg": [
+        "it"
+      ],
+      "moq": null,
+      "logoBg": "#ffffff",
+      "d": {
+        "it": "Terre Nicolazzi è un'azienda agricola biologica di famiglia a Petilia Policastro, in provincia di Crotone, con quasi 600 ettari di proprietà nelle valli del Marchesato, tra Petilia Policastro, Mesoraca e Marcedusa, a un'altitudine tra i 200 e gli oltre 400 metri. La storia comincia nel 1870 con Amedeo Nicolazzi e un frantoio in pietra trainato dai muli; nel 1940 il figlio Pietro Antonio passa alle presse e affianca all'olio la coltivazione dei cereali, poi Domenico Vincenzo introduce negli anni Ottanta il primo frantoio a ciclo continuo. Oggi la guidano i suoi figli Pietro Antonio, Adalgisa, Monica e Amedeo. Circa 300 ettari sono a uliveto, 200 a grano duro e orzo in rotazione con ceci e lenticchie, 30 ad arance e clementine. Le olive arrivano al frantoio aziendale entro sei ore dalla raccolta e l'olio si estrae a freddo. Il risultato è una gamma che va dall'extravergine Olio di Calabria IGP ai legumi, fino alla pasta trafilata al bronzo fatta con il grano dell'azienda.",
+        "en": "Terre Nicolazzi is a family-run organic farm in Petilia Policastro, in the province of Crotone, with almost 600 hectares of its own land in the Marchesato valleys, between Petilia Policastro, Mesoraca and Marcedusa, at 200 to over 400 metres above sea level. The story begins in 1870 with Amedeo Nicolazzi and a stone mill drawn by mules; in 1940 his son Pietro Antonio moved to presses and added cereals alongside oil, then in the 1980s Domenico Vincenzo brought in the first continuous-cycle mill. Today it is run by his children Pietro Antonio, Adalgisa, Monica and Amedeo. About 300 hectares are olive groves, 200 are durum wheat and barley in rotation with chickpeas and lentils, and 30 are oranges and clementines. The olives reach the farm's own mill within six hours of harvest and the oil is cold-extracted. The result is a range that runs from Olio di Calabria PGI extra virgin olive oil to pulses and bronze-drawn pasta made with the farm's own wheat.",
+        "de": "Terre Nicolazzi ist ein biologischer Familienbetrieb in Petilia Policastro in der Provinz Crotone, mit fast 600 Hektar eigenem Land in den Tälern des Marchesato zwischen Petilia Policastro, Mesoraca und Marcedusa, auf 200 bis über 400 Metern Höhe. Die Geschichte beginnt 1870 mit Amedeo Nicolazzi und einer von Maultieren gezogenen Steinmühle; 1940 stellte sein Sohn Pietro Antonio auf Pressen um und nahm den Getreideanbau hinzu, in den 1980er-Jahren führte Domenico Vincenzo die erste kontinuierlich arbeitende Ölmühle ein. Heute leiten seine Kinder Pietro Antonio, Adalgisa, Monica und Amedeo den Betrieb. Rund 300 Hektar sind Olivenhaine, 200 Hartweizen und Gerste in Fruchtfolge mit Kichererbsen und Linsen, 30 Orangen und Clementinen. Die Oliven erreichen die eigene Mühle innerhalb von sechs Stunden nach der Ernte, das Öl wird kalt extrahiert. So entsteht ein Sortiment vom nativen Olivenöl extra Olio di Calabria g.g.A. über Hülsenfrüchte bis zur bronzegezogenen Pasta aus eigenem Weizen."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine biologico",
+            "en": "Organic extra virgin olive oil",
+            "de": "Natives Bio-Olivenöl extra"
+          }
+        },
+        {
+          "k": "legumi",
+          "cat": "pasta",
+          "n": {
+            "it": "Legumi biologici",
+            "en": "Organic pulses",
+            "de": "Bio-Hülsenfrüchte"
+          }
+        },
+        {
+          "k": "pasta",
+          "cat": "pasta",
+          "n": {
+            "it": "Pasta artigianale",
+            "en": "Artisan pasta",
+            "de": "Handwerkliche Pasta"
+          }
+        },
+        {
+          "k": "confezioni",
+          "cat": "olio",
+          "n": {
+            "it": "Confezioni e regali",
+            "en": "Gift boxes",
+            "de": "Geschenkboxen"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Terre Nicolazzi, Radici Olio EVO biologico Olio di Calabria IGP",
+          "bottiglia · 250 ml / 500 ml, anche in cartoni da 6",
+          "olio"
+        ],
+        [
+          "Terre Nicolazzi, Superior Olio EVO biologico",
+          "bottiglia · 250 ml / 500 ml, anche in cartoni da 6",
+          "olio"
+        ],
+        [
+          "Terre Nicolazzi, Superior Olio EVO biologico, formato dispensa",
+          "latta · 3 l / 5 l",
+          "olio"
+        ],
+        [
+          "Terre Nicolazzi, Classic Olio EVO biologico",
+          "bottiglia · 250 ml / 500 ml / 750 ml / 1 l, anche in cartoni da 6",
+          "olio"
+        ],
+        [
+          "Terre Nicolazzi, Luxury Box con olio Superior",
+          "cofanetto in legno · bottiglia 250 ml / 500 ml",
+          "confezioni"
+        ],
+        [
+          "Terre Nicolazzi, Ceci biologici",
+          "confezione · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "Terre Nicolazzi, Lenticchie biologiche",
+          "confezione · 500 g / 1 kg",
+          "legumi"
+        ],
+        [
+          "Terre Nicolazzi, Busiata artigianale",
+          "confezione · 500 g",
+          "pasta"
+        ],
+        [
+          "Terre Nicolazzi, Spaghetti artigianali",
+          "confezione · 500 g",
+          "pasta"
+        ],
+        [
+          "Terre Nicolazzi, Box Degustazione",
+          "confezione · olio 500 ml e 250 ml, pasta 2 x 500 g, legumi 2 x 1 kg",
+          "confezioni"
+        ]
+      ],
+      "pd": {
+        "V-113-0": {
+          "d": {
+            "it": "Extravergine biologico 100% Carolea, con olive raccolte e lavorate in Calabria ed estratte a freddo nel frantoio aziendale entro sei ore dalla raccolta. Fruttato medio e armonico, note di amaro e piccante e retrogusto di mandorla: a crudo su zuppe di legumi, verdure grigliate e carni. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Organic 100% Carolea extra virgin olive oil, from olives grown and milled in Calabria and cold-extracted in the farm's own mill within six hours of harvest. Medium fruity and harmonious, with bitter and peppery notes and an almond finish: drizzle raw over pulse soups, grilled vegetables and meat. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Natives Bio-Olivenöl extra aus 100 % Carolea, in Kalabrien geerntet und verarbeitet und innerhalb von sechs Stunden in der eigenen Mühle kalt extrahiert. Mittelfruchtig und harmonisch, mit bitteren und scharfen Noten und Mandel im Nachgeschmack: roh zu Hülsenfruchtsuppen, gegrilltem Gemüse und Fleisch. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          },
+          "c": [
+            "Olio di Calabria IGP",
+            "Biologico"
+          ]
+        },
+        "V-113-1": {
+          "d": {
+            "it": "Extravergine biologico da raccolta precoce di olive Carolea e Nocellara Messinese, estratto a freddo entro sei ore. Gusto armonico e prevalentemente dolce, note leggere di amaro e piccante e un delicato retrogusto di mandorla: a crudo su pesce, carni bianche, insalate e legumi. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Organic extra virgin olive oil from early-harvested Carolea and Nocellara Messinese olives, cold-extracted within six hours. Harmonious and mostly sweet, with light bitter and peppery notes and a delicate almond finish: raw on fish, white meat, salads and pulses. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Natives Bio-Olivenöl extra aus früh geernteten Oliven der Sorten Carolea und Nocellara Messinese, innerhalb von sechs Stunden kalt extrahiert. Harmonisch und überwiegend mild, mit leicht bitteren und scharfen Noten und feinem Mandelton: roh zu Fisch, hellem Fleisch, Salaten und Hülsenfrüchten. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-113-2": {
+          "d": {
+            "it": "L'extravergine biologico Superior da olive Carolea nel formato pensato per la cucina di tutti i giorni e per la ristorazione. Estratto a freddo entro sei ore dalla raccolta, armonico e prevalentemente dolce. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "The organic Superior extra virgin olive oil from Carolea olives in a format designed for everyday kitchens and food service. Cold-extracted within six hours of harvest, harmonious and mostly sweet. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Das native Bio-Olivenöl extra Superior aus Carolea-Oliven im Format für die tägliche Küche und die Gastronomie. Innerhalb von sechs Stunden nach der Ernte kalt extrahiert, harmonisch und überwiegend mild. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-113-3": {
+          "d": {
+            "it": "Extravergine biologico da olive Leccino e Frantoio, lavorate entro sei ore ed estratte a freddo. Gusto delicato con note leggere di amaro e piccante, per la cucina di ogni giorno: pesce, carni bianche, verdure e formaggi freschi. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Organic extra virgin olive oil from Leccino and Frantoio olives, milled within six hours and cold-extracted. Delicate, with light bitter and peppery notes, for everyday cooking: fish, white meat, vegetables and fresh cheeses. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Natives Bio-Olivenöl extra aus Leccino- und Frantoio-Oliven, innerhalb von sechs Stunden verarbeitet und kalt extrahiert. Zart, mit leicht bitteren und scharfen Noten, für die tägliche Küche: Fisch, helles Fleisch, Gemüse und Frischkäse. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-113-4": {
+          "d": {
+            "it": "Cofanetto in legno inciso, con chiusura a incastro, che custodisce una bottiglia di extravergine biologico Superior: una proposta da regalo per occasioni speciali. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "An engraved wooden case with an interlocking lid holding a bottle of organic Superior extra virgin olive oil: a gift for special occasions. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Gravierte Holzkassette mit Steckverschluss und einer Flasche nativem Bio-Olivenöl extra Superior: ein Geschenk für besondere Anlässe. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          }
+        },
+        "V-113-5": {
+          "d": {
+            "it": "Ceci coltivati con metodo biologico sui terreni dell'azienda in Calabria, senza diserbanti e in rotazione con i cereali, raccolti tra luglio e agosto. Per zuppe, vellutate e piatti unici. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Chickpeas grown organically on the farm's own land in Calabria, without herbicides and in rotation with cereals, harvested between July and August. For soups, creams and main dishes. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Kichererbsen aus biologischem Anbau auf den eigenen Feldern in Kalabrien, ohne Herbizide und in Fruchtfolge mit Getreide, zwischen Juli und August geerntet. Für Suppen, Cremes und Hauptgerichte. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-113-6": {
+          "d": {
+            "it": "Lenticchie dalla buccia sottile, coltivate con metodo biologico sui terreni dell'azienda in Calabria, senza diserbanti e in rotazione con i cereali. Per zuppe, minestre e contorni. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Thin-skinned lentils grown organically on the farm's own land in Calabria, without herbicides and in rotation with cereals. For soups and side dishes. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Dünnschalige Linsen aus biologischem Anbau auf den eigenen Feldern in Kalabrien, ohne Herbizide und in Fruchtfolge mit Getreide. Für Suppen, Eintöpfe und Beilagen. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          },
+          "c": [
+            "Biologico"
+          ]
+        },
+        "V-113-7": {
+          "d": {
+            "it": "Pasta artigianale a spirale da grano 100% italiano, coltivato da Terre Nicolazzi nelle valli del Marchesato. Trafilata al bronzo ed essiccata lentamente, dalla consistenza rustica. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Artisan spiral pasta from 100% Italian wheat grown by Terre Nicolazzi in the Marchesato valleys. Bronze-drawn and slowly dried, with a rustic texture. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Handwerkliche Spiralnudeln aus 100 % italienischem Weizen, von Terre Nicolazzi in den Tälern des Marchesato angebaut. Bronzegezogen und langsam getrocknet, mit rustikaler Textur. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          }
+        },
+        "V-113-8": {
+          "d": {
+            "it": "Spaghetti artigianali da grano 100% italiano, coltivato dall'azienda tra i 200 e oltre i 400 metri di altitudine. La trafilatura al bronzo dà una superficie porosa che trattiene sughi e condimenti. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "Artisan spaghetti from 100% Italian wheat grown by the farm at 200 to over 400 metres above sea level. Bronze drawing gives a porous surface that holds sauces well. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Handwerkliche Spaghetti aus 100 % italienischem Weizen, vom Betrieb auf 200 bis über 400 Metern Höhe angebaut. Durch die Bronzeformen entsteht eine poröse Oberfläche, die Saucen gut aufnimmt. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          }
+        },
+        "V-113-9": {
+          "d": {
+            "it": "Una selezione dell'azienda in un'unica box: due bottiglie di extravergine Superior, due confezioni di pasta artigianale, ceci e lenticchie. Prodotto da Terre Nicolazzi, Petilia Policastro (KR).",
+            "en": "A selection of the farm's products in one box: two bottles of Superior extra virgin olive oil, two packs of artisan pasta, chickpeas and lentils. Made by Terre Nicolazzi, Petilia Policastro (KR).",
+            "de": "Eine Auswahl des Betriebs in einer Box: zwei Flaschen natives Olivenöl extra Superior, zwei Packungen handwerkliche Pasta, Kichererbsen und Linsen. Hergestellt von Terre Nicolazzi, Petilia Policastro (KR)."
+          }
+        }
+      },
+      "fonti": [
+        "https://terrenicolazzi.com/",
+        "https://terrenicolazzi.com/shop/"
+      ],
+      "gal": [
+        "gal-V-113-1",
+        "gal-V-113-2",
+        "gal-V-113-3",
+        "gal-V-113-4"
+      ]
+    },
+    {
+      "id": "V-114",
+      "n": "Crisolia",
+      "cat": "olio",
+      "reg": "Sicilia",
+      "city": "Noto (SR)",
+      "lat": 36.811,
+      "lng": 15.0,
+      "y": null,
+      "certs": [],
+      "exp": [],
+      "lg": [
+        "it",
+        "en"
+      ],
+      "moq": null,
+      "logoBg": "#f4efe9",
+      "d": {
+        "it": "Crisolia è l'olio extravergine d'oliva di Vittorio, nato nelle campagne di Noto, in provincia di Siracusa, dal desiderio di restare vicino alla propria terra e raccontarla con uno sguardo nuovo. La tenuta si trova nella zona marittima vicino a Noto, con più di 15.000 piante di olivo; le olive si raccolgono presto, da agosto a ottobre, quando sono ancora verdi, e si frangono entro 4-6 ore, con un'acidità libera dichiarata sotto lo 0,18%. L'olio viene prodotto e imbottigliato in Contrada Casale. Dalle cultivar siciliane nascono due blend: la Linea Intensa, con Tonda Iblea, Nocellara del Belice e Biancolilla, e la Linea Delicata, con Moresca e Verdese. Il marchio si ispira alla leggenda di Atena e al dono dell'ulivo, e la bottiglia dall'etichetta argentata è pensata per restare in tavola. Crisolia lavora anche con ristoranti, hotel, gastronomie e negozi, con campioni gratuiti da 100 ml e la possibilità di private label nei formati da 250 e 500 ml.",
+        "en": "Crisolia is Vittorio's extra virgin olive oil, born in the countryside of Noto, in the province of Syracuse, from the wish to stay close to his land and tell its story in a new way. The estate lies in the coastal area near Noto, with more than 15,000 olive trees; the olives are picked early, from August to October, while still green, and milled within 4 to 6 hours, with a declared free acidity below 0.18%. The oil is produced and bottled in Contrada Casale. Sicilian cultivars give two blends: Linea Intensa, with Tonda Iblea, Nocellara del Belice and Biancolilla, and Linea Delicata, with Moresca and Verdese. The brand is inspired by the legend of Athena and the gift of the olive tree, and the bottle with its silver label is designed to stay on the table. Crisolia also works with restaurants, hotels, delicatessens and shops, offering free 100 ml samples and private label in 250 and 500 ml formats.",
+        "de": "Crisolia ist das native Olivenöl extra von Vittorio, entstanden auf dem Land bei Noto in der Provinz Syrakus aus dem Wunsch, der eigenen Heimat nah zu bleiben und sie neu zu erzählen. Das Gut liegt im Küstengebiet bei Noto und zählt mehr als 15.000 Olivenbäume; die Oliven werden früh geerntet, von August bis Oktober, solange sie noch grün sind, und innerhalb von 4 bis 6 Stunden gemahlen, mit einer angegebenen freien Säure unter 0,18 %. Das Öl wird in der Contrada Casale hergestellt und abgefüllt. Aus sizilianischen Sorten entstehen zwei Blends: die Linea Intensa mit Tonda Iblea, Nocellara del Belice und Biancolilla und die Linea Delicata mit Moresca und Verdese. Die Marke ist von der Legende der Athene und dem Geschenk des Olivenbaums inspiriert, und die Flasche mit dem silbernen Etikett ist dafür gemacht, auf dem Tisch zu bleiben. Crisolia arbeitet auch mit Restaurants, Hotels, Feinkostläden und Geschäften, mit kostenlosen 100-ml-Proben und Private Label in 250 und 500 ml."
+      },
+      "sub": [
+        {
+          "k": "olio",
+          "cat": "olio",
+          "n": {
+            "it": "Olio extravergine d'oliva",
+            "en": "Extra virgin olive oil",
+            "de": "Natives Olivenöl extra"
+          }
+        },
+        {
+          "k": "confezioni",
+          "cat": "olio",
+          "n": {
+            "it": "Confezioni",
+            "en": "Gift sets",
+            "de": "Sets"
+          }
+        }
+      ],
+      "p": [
+        [
+          "Crisolia, Linea Intensa Olio EVO",
+          "bottiglia · 250 ml / 500 ml",
+          "olio"
+        ],
+        [
+          "Crisolia, Linea Delicata Olio EVO",
+          "bottiglia · 250 ml / 500 ml",
+          "olio"
+        ],
+        [
+          "Crisolia, Il Duo Linea Intensa e Linea Delicata",
+          "confezione · 2 x 500 ml",
+          "confezioni"
+        ]
+      ],
+      "pd": {
+        "V-114-0": {
+          "d": {
+            "it": "Blend di Tonda Iblea, Nocellara del Belice e Biancolilla: profumato, vivo, con un finale leggermente pepato. Da versare a crudo o a fine cottura su pane caldo, legumi e zuppe, verdure alla griglia, carni alla brace e formaggi freschi. Prodotto da Crisolia, Noto (SR).",
+            "en": "A blend of Tonda Iblea, Nocellara del Belice and Biancolilla: fragrant and lively, with a slightly peppery finish. Pour it raw or at the end of cooking over warm bread, pulses and soups, grilled vegetables, barbecued meat and fresh cheeses. Made by Crisolia, Noto (SR).",
+            "de": "Blend aus Tonda Iblea, Nocellara del Belice und Biancolilla: duftend und lebendig, mit leicht pfeffrigem Abgang. Roh oder am Ende des Garens über warmes Brot, Hülsenfrüchte und Suppen, gegrilltes Gemüse, Grillfleisch und Frischkäse. Hergestellt von Crisolia, Noto (SR)."
+          }
+        },
+        "V-114-1": {
+          "d": {
+            "it": "Blend di Moresca e Verdese: fresco, morbido e armonioso, accompagna i piatti senza coprirli. L'olio di ogni giorno, a crudo e in cottura, con pesce e crostacei, insalate, verdure al vapore e uova. Prodotto da Crisolia, Noto (SR).",
+            "en": "A blend of Moresca and Verdese: fresh, soft and harmonious, it accompanies dishes without covering them. An everyday oil, raw or for cooking, with fish and shellfish, salads, steamed vegetables and eggs. Made by Crisolia, Noto (SR).",
+            "de": "Blend aus Moresca und Verdese: frisch, weich und harmonisch, begleitet Speisen, ohne sie zu überdecken. Das Öl für jeden Tag, roh und zum Kochen, zu Fisch und Krustentieren, Salaten, gedämpftem Gemüse und Eiern. Hergestellt von Crisolia, Noto (SR)."
+          }
+        },
+        "V-114-2": {
+          "d": {
+            "it": "Le due linee insieme, una bottiglia da 500 ml ciascuna: per conoscere Crisolia, come regalo di gusto o per i ristoranti che vogliono offrire due esperienze diverse con un solo produttore. Prodotto da Crisolia, Noto (SR).",
+            "en": "Both lines together, one 500 ml bottle each: to get to know Crisolia, as a gift, or for restaurants that want to offer two different experiences from a single producer. Made by Crisolia, Noto (SR).",
+            "de": "Beide Linien zusammen, je eine 500-ml-Flasche: zum Kennenlernen, als Geschenk oder für Restaurants, die zwei verschiedene Erlebnisse von einem einzigen Erzeuger anbieten möchten. Hergestellt von Crisolia, Noto (SR)."
+          }
+        }
+      },
+      "fonti": [
+        "https://crisolia.it/",
+        "https://crisolia.it/pages/blend"
+      ],
+      "gal": [
+        "gal-V-114-1",
+        "gal-V-114-2",
+        "gal-V-114-3",
+        "gal-V-114-4"
+      ]
     }
   ],
   "IMG": {
@@ -42923,6 +43233,29 @@ window.VETRINE = {
     "gal-V-112-1": "img/v112-g1.jpg",
     "gal-V-112-2": "img/v112-g2.jpg",
     "gal-V-112-3": "img/v112-g3.jpg",
-    "gal-V-112-4": "img/v112-g4.jpg"
+    "gal-V-112-4": "img/v112-g4.jpg",
+    "prod-V-113-0": "img/v113-0.jpg",
+    "prod-V-113-1": "img/v113-1.jpg",
+    "prod-V-113-2": "img/v113-2.jpg",
+    "prod-V-113-3": "img/v113-3.jpg",
+    "prod-V-113-4": "img/v113-4.jpg",
+    "prod-V-113-5": "img/v113-5.jpg",
+    "prod-V-113-6": "img/v113-6.jpg",
+    "prod-V-113-7": "img/v113-7.jpg",
+    "prod-V-113-8": "img/v113-8.jpg",
+    "prod-V-113-9": "img/v113-9.jpg",
+    "logo-V-113": "img/v113-logo.png",
+    "gal-V-113-1": "img/v113-g1.jpg",
+    "gal-V-113-2": "img/v113-g2.jpg",
+    "gal-V-113-3": "img/v113-g3.jpg",
+    "gal-V-113-4": "img/v113-g4.jpg",
+    "prod-V-114-0": "img/v114-0.jpg",
+    "prod-V-114-1": "img/v114-1.jpg",
+    "prod-V-114-2": "img/v114-2.jpg",
+    "logo-V-114": "img/v114-logo.png",
+    "gal-V-114-1": "img/v114-g1.jpg",
+    "gal-V-114-2": "img/v114-g2.jpg",
+    "gal-V-114-3": "img/v114-g3.jpg",
+    "gal-V-114-4": "img/v114-g4.jpg"
   }
 };
