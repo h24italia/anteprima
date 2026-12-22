@@ -33990,8 +33990,7 @@ window.VETRINE = {
         "https://www.sosol.it/_files/ugd/3353f1_6ff417b03da944148dcf8a96316ec594.pdf"
       ],
       "gal": [
-        "gal-V-87-1",
-        "gal-V-87-2"
+        "gal-V-87-1"
       ]
     },
     {
@@ -43167,7 +43166,6 @@ window.VETRINE = {
     "prod-V-84-4": "https://www.faustofalcone.com/wp-content/uploads/2026/04/Scazzitt-vino-pecorino.png",
     "logo-V-87": "https://static.wixstatic.com/media/3353f1_fff5ebf930c44d89957d7c625a509f60~mv2.png",
     "gal-V-87-1": "https://static.wixstatic.com/media/3353f1_5ff3576496ac40dfaff57a1e1c6b46b5~mv2.jpg/v1/fill/w_1400,h_788,al_c,q_85/sosol-oslavia.jpg",
-    "gal-V-87-2": "https://static.wixstatic.com/media/3353f1_c86041d2853a4590ae8ddc553d78be06~mv2.jpg",
     "prod-V-87-0": "https://static.wixstatic.com/media/3353f1_88cdd3f2254e42338d13c1feee62993e~mv2.png",
     "prod-V-87-1": "https://static.wixstatic.com/media/3353f1_c95f7cfb3ba64a3a9f1849bf47a5d5c1~mv2.png",
     "prod-V-87-2": "https://static.wixstatic.com/media/3353f1_942eab6f70d5443683e81ec95800b69d~mv2.png",
